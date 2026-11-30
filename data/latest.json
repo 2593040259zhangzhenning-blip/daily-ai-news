@@ -1,37 +1,37 @@
 {
- "date": "2026-11-28",
- "headline": "OpenAI 反诉苹果窃取硬件机密",
- "updatedAt": "2026-11-28T12:16:32+08:00",
- "count": 10,
+ "date": "2026-11-30",
+ "headline": "SpaceX 与特斯拉接近达成合并协议",
+ "updatedAt": "2026-11-30T11:43:54+08:00",
+ "count": 9,
  "lead": {
   "cat": "biz",
-  "title": "OpenAI 反诉苹果窃密并施压硬件供应商",
-  "summary": "OpenAI 反诉苹果窃取 AI 硬件机密并威胁共同供应商，双方正面交锋。"
+  "title": "WSJ：SpaceX 与特斯拉接近达成合并协议",
+  "summary": "WSJ 称 SpaceX 与特斯拉接近全股票合并，总估值约 3.4 万亿美元。"
  },
  "items": [
   {
-   "cat": "policy",
-   "title": "新进展：彭博称涉黄仁勋方关联上海机房现 GB300 机柜",
+   "cat": "research",
+   "title": "21 位顶级密码学者成立 CIRG，回应 AI 破译传闻",
+   "tier": "must"
+  },
+  {
+   "cat": "model",
+   "title": "谷歌 DeepMind 称自我改进助推 Gemini 4",
+   "tier": "must"
+  },
+  {
+   "cat": "research",
+   "title": "Axiom 开源全实域广义黎曼猜想 Lean 证明",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "洛杉矶学区用第三方过滤屏蔽学生端谷歌 AI 摘要",
-   "tier": "must"
-  },
-  {
-   "cat": "policy",
-   "title": "英议会要求 Anthropic 交出未删节 AI 加速报告",
-   "tier": "must"
-  },
-  {
-   "cat": "product",
-   "title": "Anthropic 否认 Claude 破坏科研，称系过度谨慎",
+   "title": "新进展：白宫淡化黄仁勋风波风险，美议员斥其涉谍",
    "tier": "brief"
   },
   {
    "cat": "policy",
-   "title": "加拿大拟推 2027 学签提速试点，联合高校降低拒签",
+   "title": "SpaceX 否认伊朗军方曾用星链对美军发动袭击",
    "tier": "brief"
   }
  ]

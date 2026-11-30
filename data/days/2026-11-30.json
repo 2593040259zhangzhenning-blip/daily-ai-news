@@ -1,0 +1,250 @@
+{
+ "date": "2026-11-30",
+ "issues": [
+  {
+   "key": "2026-11-30-1morning",
+   "date": "2026-11-30",
+   "edition": "morning",
+   "createdAt": "2026-11-30T11:43:54+08:00",
+   "headline": "SpaceX 与特斯拉接近达成合并协议",
+   "items": [
+    {
+     "cat": "biz",
+     "title": "WSJ：SpaceX 与特斯拉接近达成合并协议",
+     "body": "据《华尔街日报》11 月 29 日援引知情人士报道，马斯克旗下的 SpaceX（市值约 1.8 万亿美元）与特斯拉（市值约 1.6 万亿美元）正接近达成全股票合并协议，最快有望在年底或明年初敲定，一旦落地将成为史上最大规模企业合并。因马斯克同时执掌两家公司且持股比例高，双方均已设立由独立董事组成的特别委员会并聘请投行在马斯克回避的情况下谈判，核心分歧在于换股比例及特斯拉股东或需至少 20% 的溢价。此举旨在整合双方在 AI 模型、芯片设计与数据中心等领域的重合业务，但仍需获得超半数特斯拉全部股份赞成，并面临欧盟与中国监管审查。",
+     "score": 8,
+     "tier": "lead",
+     "summary": "WSJ 称 SpaceX 与特斯拉接近全股票合并，总估值约 3.4 万亿美元。",
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIpVe4PfIE0ZTXsLAuIxZMGZJ1o7Kl1ieAumDq5MSkgLkp8s7h9f3ZlxXrcULzrqoZTAYnzVHagTP2wKvGHQkp-pN3ZHeDdaxdeybSjfZO44ZGeB4JAupjNXH-r9GszVaHEyzO9Qdpy-4kSFc5TmJZao4-EgzZIr0g60lX_nFh6n6RqyJhPRA3ZUcnM0wB6Uqvy0WkORTno2Zqk1VwLwstxw0LsFHZLkbOkKS7ZnfyVH9Ncw2bFwsBAljM3NK_gXEf"
+      },
+      {
+       "name": "Mint（华尔街日报）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP6ChVyHvceFg56p5RVtftRbhKGjRvfhqmKWhjFN0q7Uie4_sfZxfOl5T3IlKt0-EAPtAUGu1mG8k__fVqNINYT_pRc094lG9k24aRaEs1vWeM7Is5ibO-7zZb5_uhv5Kv79JYzkRL1tSeTGxPOsZ-T1QYiT7Pn5Fx_CKy24AeIgTAyNLpx7_i4POQIUWP7HZ8oZ9Whq6GHqMmZ4cFkrc7jX4rOx1PDnK4xw=="
+      },
+      {
+       "name": "TradingView（Cointelegraph）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGatOZxp6opfeQVJ7OgjF-Ilv6veAfDsiQdDARjEi56ZyQFlT3woAxNC7mYfHEDZAjEzbGLHNg2SST9ARx9sQu985-O9PocANP1ETU_tFdkIT7NYgYyn0BXPKPZzspv-o7PaSNg16703vHLL-2jBdyRucmTEebKaR4ekqG7id4EGcyMhr9yzflMVO4DYmj-XoVfTRIHVed9jQlwpf9m86pnRJ2rPq1XD7egDJfWQ=="
+      }
+     ]
+    },
+    {
+     "cat": "research",
+     "title": "21 位顶级密码学者成立 CIRG，回应 AI 破译传闻",
+     "body": "围绕前沿 AI 实验室可能攻破 RSA-2048 等加密算法的传闻周末持续发酵，来自斯坦福、MIT、约翰斯·霍普金斯等机构的 21 位知名密码学者正式组建独立的「密码学事件评审组织」（CIRG），负责评估密码分析进展并就漏洞披露与加密韧性提供建议，其官网挂出「即将发布声明」但尚未点名任何具体破解事件。Anthropic 工程师 Steve Weis 周日转发该网站引发超 190 万次浏览后紧急澄清，该组织与 Anthropic 无关且发帖并非突破公告；马斯克虽在 X 回复称从几人处听过相关传闻但未给证据，MIT 密码学者 Vinod Vaikuntanathan 与 Coinbase 均指出网传说法存在夸大或失实，目前没有现役加密体系面临直接威胁的实证。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "CIRG 官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkbVG-7bHiPR-IQp3XVX3Ug6-fNX9loE5KDS1W6T77cjOimEO09_bIu6sEWjqSC43svkGzhZbKQw0bvoLTetNObEqp9OHF"
+      },
+      {
+       "name": "CyberScoop",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxOe4MJlxiZHrhRbyUEUchw2ro6xeBggAV3e-GCt2vOP55XKOEzLvZAhpiFHyOx5T2ZP48Vjw0nkpdhZQdqpZvH625AM_s3PZYYeofBlI7tv1gi1cb1ipsQVhtCWaB6EvQmrMloQWJRQAlsDjVU5teoMhEqJD2IZkO5eBcnQTiOiE2qmU=="
+      },
+      {
+       "name": "The Block",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh_dyNzwbiYJdV4qpjzAh5Gerfwm6mJdF_ixz67UM2zEmJVtXTOQg3y5mVfsmGNJQc-iLIlTQidSG36BWRr1xqQB1KIPFJK5VB3vyBIU-H5C0-B7aOTuntPYXDMjM9dcJaFB2pEurIQCRDJ7H4IIA3nCSL33RrgzXhpxiWu9qdkYePnPc7DDZAvG-IoM8KQiV6s0mEkYoexpaKhSEKIRPLTNDWGZXk7sTDkgr5_1AGklW7I5UJYePsF8AycAAwNt28"
+      },
+      {
+       "name": "Coinbase 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECCLnT3TKPbrLj4FrFb_sRATGCeWxgLDiy4t1Rmg4pnW8XqP9Ya_rlWr3YfJqJH0ku_XDVLaM4MO06Or7w-rWR4xmrNqQpEkK9-9eeelxyzjvtL9_c1lYxG3G-Qn7DtSbmtf2p-O8DWrky4LtYMCXWyC45sWjLwjQ9_ZL4RvgWyW8nfWVlUWl4GoscWTdfQgL_R3IGmQ=="
+      }
+     ]
+    },
+    {
+     "cat": "model",
+     "title": "谷歌 DeepMind 称自我改进助推 Gemini 4",
+     "body": "今年 8 月接替哈萨比斯执掌谷歌 DeepMind 的高级副总裁 Koray Kavukcuoglu 在《金融时报》11 月 29 日刊发的专访中表示，谷歌近期接连推出 Argon、Carbon、Hydrogen 和 Neon 四款 Gemini 4 模型并实现能力跃升，关键动力来自递归自我改进（RSI）技术的进展，但他强调谷歌绝不会完全撤除人类监督以防失控。他透露主打性价比的中端模型 Gemini 4 Neon 已在 Gemini 应用和编程工具 Antigravity 中创下日使用量新高，并称站在前沿是谷歌的“零号优先级”，率先实现通用人工智能（AGI）仍是团队的长期目标。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYHwyIcoT_bMJYFGLa5Uma4LEXN6dtcZsJ01OAt_iO4VuVdK_kvEMlOfGFQ-kqRMCGKR8IM7g_ok19_8ofTmH2cEQspUx5DSwPV7XtKBnOpBloYv2VejC5AySn4ayLCyRjuiyRFo-365FdGafZZke4czNhadwJPtQP4Ycwo0SoFE_FIQ=="
+      },
+      {
+       "name": "PYMNTS",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvqjwIXYxFBMHxwVEupCtMZut3Utb1YQh9N-i6HZx1H6DIOZacneNJTM-sS9m6jdEh4m3N7gCGi-Xj77B-i9jYcwgp8XADh6anyo5kGqLS78zFWFRol5Z31xCsBOEW2KcfgGIJ2dXt_fytRt0j0BtNOP7aotM29_wmF3qZp6cJar_6Fsj7OrUWxkiUklZaEQQhbVu8naAu3gTX5C4EjvQ=="
+      },
+      {
+       "name": "MLQ.ai",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEsdYQjYEAvK_atVqw0CtoGQZJJE4n8zRbOZW3qD___8uylFCb5keuyV-hqkRnRLR5F9_h7gzCK_GAETBreJTcOFwty05D5J7qUXFTOzFrQVCuH7Zp9GuZX-Cq3eZuPYon0sc_VjA3fCdPhJX1jaObeYNjIu-MZLmASLV3oxtLE9Kzn0VGgCEDJovyLTG5LFY=="
+      }
+     ]
+    },
+    {
+     "cat": "research",
+     "title": "Axiom 开源全实域广义黎曼猜想 Lean 证明",
+     "body": "继 Anthropic 研究员九天前借助 Claude 完成黎曼猜想证明后，由华人数学家洪乐潼创立的 AI 数学初创公司 Axiom 于 11 月 29 日晚至 30 日凌晨在 GitHub 开源两项 Lean 4 形式化证明成果，总计 3874 个文件、超 130 万行代码。其中一项结合了自身前期成果与 Claude 证明思路，在引入三条已发表定理作为外部公理的条件下证明了全实域与 CM 域戴德金 ζ 函数的广义黎曼猜想（ERH），另一项则借助韦伊猜想开辟了广义拉马努金—彼得森猜想的新证明路径。相关证明由 Axiom 智能体集群生成并经内部数学家部分复核，目前尚未通过 Lean 社区外部独立编译认证，团队称无条件版本即将发布。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "alphaXiv（Axiom Math）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlGv7LflPI8r5qcm0AH_2bP_w_cjKPRNN4ogV6ZKyKGwTO7pMvGF1HKD_NEFnMG2WPNniw8hH9lHzQnF2mVYG_YqYGCmHtH_N7WBNnY0Kb1hB_RecCM0fILA=="
+      },
+      {
+       "name": "MLQ.ai",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkgS0L-g5I3iirt4-wGnaVFRwMKMfutt-wYHBpac5ByBh4oYXxcWTXPbANUFCWf_Pvk6-0bI-2phjKEzlpV5qOQxoZ3p4S2T42Xk1s6JKSBVZrJYatDSo5ZwU9s4ivQksS7W-CHYej9p96IQ-kajA4Op_ie8IfdZN3FOdRHU6-ajTcblNBG7sWvlabCLsR-Zj7GEeoK7Kq_HVJm54=="
+      },
+      {
+       "name": "36氪",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNTt4c0L1Z0uwY0bg7IcJUAigVQ9JpvmeV8L5jBWUG3G-aluGetqN-ALR6HGjphynyUD4QEymxQoiReRWipbhup7bITwpP5ug9ZPcV1e-pRUVNTmyaPTPqMtMzmA=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "新进展：白宫淡化黄仁勋风波风险，美议员斥其涉谍",
+     "body": "在英伟达 CEO 黄仁勋本周赴华盛顿接受国会闭门问询与公开听证前夕，白宫国家经济委员会主任 Kevin Hassett 于 11 月 29 日做客 CBS 等周日政论节目，淡化黄仁勋与疑似中国情报人员 Alice Huang 绯闻引发的芯片安全风险，强调绝大多数英伟达芯片仍销往美国，并将黄仁勋复职归为董事会职权。但国会强硬派并不买账，众议院外交事务委员会前主席、共和党众议员 Michael McCaul 同日向 ABC News 表示，该事件令先进芯片流向中国并损害美国国安，直斥此举“近乎间谍行为”。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "PBS（美联社）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGNBeokFEZjGxhfG7AaP3fbiQa8gJx6FWbsnt8LlOsixj2Vctwc8D47jeMitZoAnx-0T4dibzI1-0STcrOUTGuUPpxq9_rmUgv4Gms-PklC51mtrLQ9KuVNcby40YjZQOixeuK4_01ntsypgAstQSga5Cggz738GZ02WdrprI6kAM1XfOd8lSbuPcDG7uBZpM41pv01mbHyqBih27KZ4QgtsWhwoCgBNhrsyzdp2WXxhY6l-mT4-dxcQ=="
+      },
+      {
+       "name": "CBS News",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_kxxDcL2p40QczRTAPmy53WH-9CxgQiJYAWQSVgS6M-222bMKIyGx2MYPDxgZSC-r3rz8g_luQ612UKqARHm4rgVOqKP9nvZV0a4iwZF8U2XMmE-OSaW_MLlEhTTfIx-bfbmk_Glu3LMNPZThGwP8LS5nvDeKzoI20oZFMIh7im_DakpHCBOnQ0PR6CM9XlhWyN0mJRDGyQAmjyiqMlGz"
+      },
+      {
+       "name": "Fortune",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIpVe4PfIE0ZTXsLAuIxZMGZJ1o7Kl1ieAumDq5MSkgLkp8s7h9f3ZlxXrcULzrqoZTAYnzVHagTP2wKvGHQkp-pN3ZHeDdaxdeybSjfZO44ZGeB4JAupjNXH-r9GszVaHEyzO9Qdpy-4kSFc5TmJZao4-EgzZIr0g60lX_nFh6n6RqyJhPRA3ZUcnM0wB6Uqvy0WkORTno2Zqk1VwLwstxw0LsFHZLkbOkKS7ZnfyVH9Ncw2bFwsBAljM3NK_gXEf"
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "SpaceX 否认伊朗军方曾用星链对美军发动袭击",
+     "body": "针对《华盛顿邮报》援引知情人士称伊朗军方曾在今年 3 月冲突初期利用星链（Starlink）作为备用通信渠道指挥无人机袭击美军的报道，SpaceX 于 11 月 29 日在 X 平台发文强烈否认，斥责报道完全失实并要求撤稿道歉。SpaceX 声明公司内部及五角大楼均无任何伊朗军方使用星链的证据；一名美国国防部发言人也回应称，并不知悉存在报道所提及的那份机密简报。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRkVaKbynMiHTeZBQglWXINzTtdl_f4hEwrn7397Bpo0Eo53hJNP_yhP_Zb6srf6M6946rRHBUq5bXt1nclJXH8QsIN_QmPXCfqr94aHrjZYTs_0_r94RL-R3CLZKekRcJjfNCZudWck0ThxMMgrbnCOQCiU6MB2O8VMLm_rgSwkKy8Ojjmx4kxbnDvtuuFpxldn7miK0vHrI=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "谷歌欧美数据中心同周遇阻，比利时停工美法院否决",
+     "body": "据《财富》杂志 11 月 29 日报道，谷歌的大规模 AI 数据中心建设在同一周内于大西洋两岸双双受挫。比利时瓦隆大区监管人员因谷歌修订后的施工许可被撤销仍继续作业，责令其法尔西讷工地约 300 名工人停工；而就在几天前，美国弗吉尼亚州一名法官也裁定否决当地县政府与谷歌达成的数据中心协议。尽管华盛顿与布鲁塞尔高层都在力推加快 AI 基础设施建设，地方审批与司法阻力正成为科技巨头扩建算力的现实瓶颈。",
+     "score": 5,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGej4sq872sOswMc6rep8FTnsMDFZ-XvO3dQusS81SVrSoBBpK3BvIJEkRHmlbNRJZHQ8iQKTWtWA6AngBkMCUbhyPJ7OWjbEDuHnYcaOe-kNOLwrYXlnawnMQgg4ZXqHntQJjZ08E81rufZFCn8RA75VSDLxNzsFAgr7iksdHhSIMJvUFMOf2X"
+      }
+     ]
+    },
+    {
+     "cat": "biz",
+     "title": "AI 编程初创公司 Rocket 融资告吹，宣布年底关停",
+     "body": "据 TechCrunch 11 月 29 日报道，瞄准 Lovable 与 Replit 赛道的印度 AI 氛围编程初创公司 Rocket 已发邮件通知用户将于 12 月 31 日关闭服务，并停止接受新付费订阅、催促用户导出代码与数据。该公司去年曾获 Salesforce Ventures 领投的 1500 万美元种子轮融资，一度积累超 40 万用户及 450 万美元年经常性收入；发言人透露，由于联合创始人兼 CEO Vishal Virani 于 9 月底突发重病，投资方取消了原定新一轮融资，导致公司资金链仅剩数月而不得不清盘。",
+     "score": 5,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETam_mIODFEusSYi9pH8Tqzun7bx6A5pvXIjRhl-OKhpI1PxM0WnavfAUxQchzvv6Oe-a0X8Jpcx_zErx-F1V8vD8zvBGFdaiVgMxutpvS270MNe4MthF6NJUfpX1jDBidhYfd9lWFPQoGafgIrcCKXmmdJDG6FW29uqxIs3v6jlQOdy-DJzNpz-qLURF4z9L1CdVjvPM=="
+      }
+     ]
+    },
+    {
+     "cat": "product",
+     "title": "SpaceX 猎鹰 9 号成功发射国际空间站补给飞船",
+     "body": "美东时间 11 月 29 日上午 10 时 47 分，SpaceX 猎鹰 9 号火箭从佛罗里达州卡纳维拉尔角成功发射诺斯罗普·格鲁曼的「天鹅座 XL」货运飞船（NG-25 任务），将逾 1.1 万磅宇航员补给与科研设备送往国际空间站，其中包括 NASA 首批太空作物种植实验装置。此次执行任务的一级助推器完成了第九次飞行并在发射约八分钟后顺利返场着陆，货运飞船预计于美东时间 12 月 1 日凌晨抵达空间站对接。",
+     "score": 4,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS3ISWrchbeZ9bJn835wlgpwsFGN9bzua1fSBPzAHr29CNomDiL8U08DJ6YluYorCrbHVZGW--C7Gx8Bsn5pp2xNoBS69_WYUlAphbBxm-GpaqhxrW06-rH3dQxWoCrptsuMnkAGspTNT8WyoS-FMHwdLiVazBrQFlDQ4GCiq0vqa1YPAf-haAfKlaizoPJMe_Cw=="
+      },
+      {
+       "name": "SpaceX 官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeFzxBUDmDvrtU3ooRpuw-sVSeir1YUZ6tt6p9jUjl6oXOTeg34BUMnLMZJi5dVuF0zHMBkSi_4NKib-aH2WxrK2UuFIjh7grKXTjGGAJgoWudog2Oslv5yeE=="
+      },
+      {
+       "name": "Seeking Alpha",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDUFbLCIzZenwpArm3OpWb3klC0yWyg7jAEv2tJw4Xp9BhH1H1Jaapr6H_WslcaksXYwpDRBb7l_p-7cqh_r_Yii7BbSee-Ngj0tDtYxNSdTUJYGJ1aozNOSR29nfc0ijW1CZ3Kht6VTXwGeucxkGcw1IAQldTKej6VmL32x7b2ZjGyJy2grVk6RqntSLxLHKk6kbKJnzlT_axXEcVBKpvQpa269Rczzs=="
+      }
+     ]
+    }
+   ],
+   "scan": {
+    "checked": [
+     "OpenAI 官网与开发者文档",
+     "ChatGPT 与 Codex 更新日志（OpenAI）",
+     "Anthropic 官网与状态页",
+     "Claude 发布说明（Claude Help Center）",
+     "Claude Code 更新日志",
+     "Google DeepMind 与 Google Blog",
+     "Meta AI 博客",
+     "英伟达新闻中心",
+     "Apple Newsroom",
+     "xAI 官网",
+     "Mistral 状态页",
+     "SpaceX 官网与发射任务页",
+     "Hugging Face 博客",
+     "多邻国博客",
+     "雅思官方（IELTS）",
+     "英国签证与移民局（GOV.UK）",
+     "中华人民共和国教育部",
+     "CIRG 官网",
+     "Coinbase 官方博客",
+     "X 官方账号搜索（site:x.com）",
+     "TechCrunch AI",
+     "The Verge AI",
+     "Ars Technica AI",
+     "Wired AI",
+     "MIT Technology Review AI",
+     "The Decoder",
+     "MacRumors",
+     "9to5Mac",
+     "9to5Google",
+     "Financial Times",
+     "Fortune",
+     "CBS News",
+     "PBS（美联社）",
+     "CyberScoop",
+     "The Block",
+     "CoinDesk",
+     "PYMNTS",
+     "MLQ.ai",
+     "Mint",
+     "TradingView（Cointelegraph）",
+     "Seeking Alpha",
+     "量子位",
+     "机器之心",
+     "36氪",
+     "EdSurge",
+     "Inside Higher Ed",
+     "ICEF Monitor",
+     "The PIE News",
+     "中国教育报",
+     "AI 教育产品公告搜索",
+     "Techmeme",
+     "Hacker News",
+     "alphaXiv",
+     "Artificial Analysis 排行榜"
+    ],
+    "candidates": 156
+   },
+   "watch": [
+    "英伟达 CEO 黄仁勋本周赴美东国会听证：12/1 出席众议院三委员会闭门问询，12/3 出席参议院银行委员会出口管制公开听证会",
+    "密码学事件评审组织（CIRG）首份声明待发布，AI 破译传闻是否涉及实质理论突破仍待披露",
+    "12/1 节点临近：Character.AI 破产资产拍卖（42 州检方已申请叫停）、谷歌 Gemini 4 Argon/Carbon API 优惠价于 11/30 结束后翻倍；特斯拉年度股东大会定于 12/3 举行"
+   ]
+  }
+ ],
+ "specials": [],
+ "models": []
+}
