@@ -1,0 +1,273 @@
+{
+ "key": "2026-12-01-1morning",
+ "date": "2026-12-01",
+ "edition": "morning",
+ "createdAt": "2026-12-01T19:14:05+08:00",
+ "headline": "Anthropic 推迟新模型训练六周",
+ "items": [
+  {
+   "cat": "policy",
+   "title": "Anthropic 推迟新模型训练，OpenAI 呼吁设限",
+   "body": "Anthropic CEO Dario Amodei 于 11 月 30 日发表长文宣布，将下一代前沿模型的预训练由 11 月推迟至少六周至明年 1 月，并将超百名研发与推理人员调往对齐、安全与监控团队，同时试行新模型训练后 14 天不用于能力迭代的缓冲期，并呼吁美国国会围绕风险评估、防递归自我改进限速等五项原则立法。数小时后，恰逢 ChatGPT 发布四周年之际，OpenAI CEO Sam Altman 与总裁 Greg Brockman 联合发文提出超级智能治理两项原则，主张对超级智能相对人类的智能水平设定动态上限，并在跨越能力门槛前强制验证安全与可监控性，同时披露 OpenAI 已于今年 9 月一度暂停最前沿模型训练以强化安全。两家头部实验室均明确反对全面叫停 AI 开发，但同步呼吁建立跨厂商的行业安全底线。",
+   "score": 9,
+   "tier": "lead",
+   "summary": "Anthropic 推迟下代模型训练六周，OpenAI 同期呼吁设能力上限。",
+   "sources": [
+    {
+     "name": "Dario Amodei 个人博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAQzGCfl33XiqqQ4ZuL_9GqReJfS9fOG5epkPGzOZrkmvmn-WGg-alsVmLpH9iTLCoWnPYwTO77DftqEbiiapW1JxGwX4znc2dsrWhLiKZUSJ0PmJ19-rbcliZxhrqygJpV2rNyf_K3C3Xhq5ZEXEOHAUd"
+    },
+    {
+     "name": "OpenAI 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMBPp_-57W4jK1J_jLeG34gA9cdfrjjl7v56rijRB17NUXuTghBOskSd5dgQQXZXiOJWoJAQ-krLFwGlIzfZqKEPzKwx6W6HzEm-w2U2KW7JqtfHuBI3-Vj_cMPQPLB-F0HmMgbme2rh5u1GI6m32X5EGH-SXfqqQRFes="
+    },
+    {
+     "name": "AP News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3BoYmyld4WB7L9wnNICDz9EWG-UEZYKJc2WdereM_Os2HJ3jrYADrjIgvWkTvHcn8erUeDV0yjw71Z6b_yqhC-Ob64vyUtR56Z3YDpMm38QOQWSTTIo1GSuZFiQ1TJWzV7dGrw1zbohCvrfiBNQVOOT6yhQ4ki7731K84OK3jA-jYUEmPHDU29qpaCiCC"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS1ZeDjVWzOoHgVbnTB9-GomvlWLqKM_XT_ucul_clmmSH0N2mm6OUwkP0tAUyhwOz0Z90Ni9MwS0RIRlYAQZL0v-K_nHf9gK62BYZZOvMt-obeRB-JfJ8OEeLI0aRqmoiorqffLQI2V3qXm5LtOWESxOyhM3wlR82CGQEdZmzIhPXBrwKNojh_uCJpaeNWM0TwG_JtEeDWywiDVtoVK7RZjvu_SfSoYwi"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "title": "新进展：Claude 发现后量子加密理论弱点，暂无威胁",
+   "body": "终结周末关于 AI 攻破 RSA 加密的传闻，Anthropic 于 11 月 30 日公布四篇格密码学论文及由 AI 编写的 Lean 4 形式化证明，披露其未公开发布的内部 Claude 模型找到一种准多项式时间量子算法，可在理论上加速求解美国 NIST 后量子加密标准 ML-KEM 与 ML-DSA 所依赖的部分结构化模格难题。21 位密码学者组成的密码学事件评审组织（CIRG）同日发布初步评估指出，该算法在现实密钥规模下所需量子运算量远超已知攻击、达到天文数字级别，对现有系统及 RSA、加密货币均无实际威胁，各方应继续推进后量子加密迁移，但 Anthropic 坦言该成果降低了其对结构化格长期安全性的信心。另据 The Information 报道，OpenAI 内部已要求研究人员谨慎开展可能冲击加密体系的 AI 数学研究，警示相关突破可能动摇互联网安全基础。",
+   "score": 8,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "CIRG 官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERiE2T6M0g1JA2FrBLjb-4o8yE6lwj318EwNGdiQfV7hEKq_93VgJP7vIccAT5dRx1kNLs-7DiUV6HmJPdY0wYrWb4epGowM8I1U8O8_D7s8X0bXw="
+    },
+    {
+     "name": "CBS News（美联社）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcUgDgHNITCvPyt1xRF6sx0Ti_ZOAXg_KIsozXJ7-mLy0UCdsJO8j6j7YELDlhU-MjNbWggANEkOT7SmbtUj_VX-oGzlJwxyiTXBON3bGcghArbC0JqJJFrTQhgjdJcb4fSwa1gIxvgwQYke7JNx7elOw2Q7luKAfUUz3BNPJHvHYb4EVGpPcmtCdPDxlLfMFvAys="
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6YyDUuZBbR3CR2eEMHX8bXd3qytAZz-iX05Jg0IhOah81VOxaySn8-Tes1RPg-UfPcUrxyTPvyUGCWITQYGgUnxje7MxBzrgRvTAt8plzPMB-0zXenzjRGpm68cYso6oNItcF-wtmWE1FyMdlhPHQl3f0Jm6UtY7xGsG88UxF_Quvq5XAUHUkivNy5HL8K69uJwuk51PimHYr6HdAp-vqdeSsjfXBteDyYhz4HQ74eXt32H3g9owpcvVcGpojfXhO8V0="
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "英伟达与 SpaceX 推太空算力，联手 Cerebras",
+   "body": "在 GTC 华盛顿大会主题演讲前夕，英伟达于美东时间 12 月 1 日凌晨密集发布多项重磅合作与开源模型：其一是与 SpaceX 联合设计的轨道数据中心平台 NVIDIA Space Computing 及核心系统 Kyber Galaxy，将 Vera Rubin NVL72 压缩至地面版三分之一体积以适配火箭载荷，计划部署于 SpaceX 刚获批的太阳能 Starmind 卫星星座。其二是与晶圆级芯片对手 Cerebras 达成多年战略合作，通过英伟达开源推理框架 Dynamo 将 GB300 NVL72 的提示词处理与 Cerebras CS-3 的高速生成整合为分离式推理架构，首批客户数据中心部署已启动，明年路线图将扩展至 Vera Rubin 与 CS-4/CS-5。同日英伟达还预告了面向企业智能体的开源模型家族 Nemotron 4（主力版 Super 预计明年初发布）以及机器人动作模型 GR00T 2 与生物医药模型 CodonFM 5B。",
+   "score": 8,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "英伟达新闻中心",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEWszA3xtEIfq2mbjZvv30HHtkHeqKoGjVksPclBQcoy7dXyjDoutYOqWYNNsO6dk6iOt60wHMrD5461BbxXO1Q4GlSN9WQGn1lCnYbX9v9avCavN_dTfydcsj3SSyYnMJnqTw0FPzCBiquMFVbFZyWItRXNKvqgNteMlamtO_p2J9xBgBIh4gGIsSx4t1SHyoSqbT9c3hIKw7VtYT7UZVB1AFcWw0fX0gvYjMqA="
+    },
+    {
+     "name": "英伟达新闻中心",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6cLOqvARWKXStAxfafSLLWLj0MLjF2BBD8lCghQV-g0Qt7HsJ8cfCajvKOqJUIuWfszDjB-EDUV9i-x7cfuwvTWYQOhrx2vdBAmr9LFBMHhJG8FaAvpQTEEJTCYiU-Woyg9QQr3P5sKmdAJFl-1HTuqOfkCfB3Aj-CYnYD6c6pV7iFGe-MiEgPBdf1CsaFez_eufXuJPa8g="
+    },
+    {
+     "name": "英伟达新闻中心",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETLiDSxxfCJ2SgfL5s55-6KRJLb1cBgdX_DTNAqZ29UIuKrex2QbfC4FiaUJ0A_GwA3wT3xmPcWFVxBHdNlJpKtrjPCyYojI6iRWneyzRBsdcPPOJwe-srXXYuRsM1nkgGAfAKKpQVEdNSJKXyO96gMXkN9_AtgS6E9DW3ElVz_SzNcGNgrgzylB9Mrq-L1DfJNicSqKl9tXU7pQ="
+    },
+    {
+     "name": "StreetInsider",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF63wp1zb9y4-iYNoM_7AYWhCEL4V7INmgRJ2koXJpIZVXXZhFZgJXl5y_Tc4uaa4jA_fCa-WFeKdP-OlQoAvxV0ho48xiQWN7viGtEHgIjVgGIiZdHqxmKUNstaZZy9U-QG8tNfjvBMMloXIvDD_m46T-ORMBrdjYBWSGr0WNRYUqUE20OgoVdzlDKDCUWsGLCjVDuQQD-30MiSrqAlIXEMpllz7QqS_JsB6uzYcfU4TXU"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "新进展：Megaspeed 涉 133 亿美元英伟达交易",
+   "body": "据路透社 12 月 1 日独家查阅 110 份 2024 至 2025 年内部审批文件报道，处于英伟达芯片走私风波核心的新加坡公司 Megaspeed 涉及约 133 亿美元受美出口管制的英伟达 AI 硬件合约、押金与贷款记录，最大客户为阿里新加坡子公司 Apex（含 21.2 亿与 15.2 亿美元可退还算力押金），并向关联浪潮的加州服务器商 Aivres 采购设备；文件未显示硬件实体进入中国，阿里此前否认违规转移芯片。在 CEO 黄仁勋美东 12 月 1 日赴国会闭门作证前一天，英伟达紧急宣布升级国家安全与出口管制合规计划，强制要求美国以外的新兴云厂商部署 Fleet Intelligence 芯片位置核验工具，并增设首席合规官等三名高管向黄仁勋汇报；另据 Semafor 与 TechCrunch 报道，英伟达正评估大幅改组董事会以回应治理质疑。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "路透社（WMBD 转载）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGmNF6X-zpS1zXtRdF9tYFFZGHTlvVxyga05l3jk-huHM74oiKtTKG2F1WqBoDYDMxfGpnCTxxY2WGMlldWIX96e72-xr0C6DreIJqztv3vfdA4KuAqDTjEwBEzx3kgNlKmyIiEU4J9aRig3mCkvKlsISlRx-XmxY3D-l6tptYQMYQpjBQ9ScxzGF4Cvhvp8tuwS1x6ZdZK874jWgubSJAXdzpMesbwVZyy7IT0lP1"
+    },
+    {
+     "name": "英伟达新闻中心",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqM4jFnXeq8Ov-OC8Q82zrHHN4zLnsBu_bS3VQeb6SPX-3izvweuCAk7GG3Hhq5z6H8wfD3ND2Tg3tfa1ZoiSMMA1vXOQeb-Fscun3jm98U5fO4iyskBvOuyPqYvkgskFarJIPce6IhI62S9DS5jK6FTdFMntWaUN61aLuKQkn6s0RGGxNtd-RdlulWmHJY9G-Rd3H0IbxxhTXjkPKmp-v1vd1432ZzeZPTSrJ"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMblxLhCyxIdl2NUdGKELGjKTKDq0foZAp0YmRGjSz2l2HBnFVZEKkjKa0w1fbEaVKlV80No2LC_b0HqLMRKYpLddYMY2kik2jxfHpeJ5EDwKxps6YzRy7OCmrsJbdNlVI5PeI89Y-Vyb1wU-hEeDAb1deHUzo5tFogewPmRSOVg="
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9VdbgszkcxYygXBK_2vLIceHaUc_yhPq25FlplGnJYHaI51HSHYF9ybf6h9MmOFRm1UdSlExjZxpGTntbjSJYKjUg6wUQZKL83B3MwNiqm5H9JB8Uz_6srOiDrc9A57sz1LFb75abou8-v6n4mPH7ZbwdV6Y-Jk5ukfWt-HSWDDciyFztnDOK1FH_6U7tdAhM5I-qO0gcLA3QoAJYISN2ps7GV6mfSTAS6dqwbh0c_zTFMpok7d3QaQI="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "教育部印发中小学 AI 素养框架，纳入质量与综合评价",
+   "body": "中国教育部办公厅于 11 月 30 日正式印发《中小学生人工智能素养框架（2026年版）》，以“人机协同中的人类主导”为核心理念，构建了覆盖价值观、知识、技能与思维四个维度、共 12 项指标的素养体系。文件明确分学段培养目标，小学重感知体验、初中重理解应用、高中重综合创新，作为各地课程建设、教材编写与教学实施的统一参照。教育部同时要求将学生人工智能素养纳入教育质量评估与学生综合素质评价体系，建立常态化监测机制以防范 AI 误用与滥用，并加强师资培训。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "中华人民共和国教育部",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzMl9q9ZJcSaQBbOPwAAGbpCiMYmHLZphrhB9xyp8aq82IJo1gl2nz5j6eTJBKmCw2rae825GcLUePJpuSenN4CM4UDS2UkJjXdcxmtvvuQXJmfhW5UDM6yT44_79ESGt7d9ndvXrZFIm1ETlsu8E0RKp-z1pgubHid4kgGepGKBM="
+    },
+    {
+     "name": "中国教育报",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzsBCk6eYNIb-JK6WTBHQa2cNnYflAryMvTAyzaucYetLEnnXzdxEa0zvcr2J7Imp2ZhsS-lRCmVzKUbAaGGlnZ2QPy9GuaRQojwpd1W6US7tfhJGxeKvpx9JU7BRh8Fya1_27-5n_EDaTinXMefCnRoB2Gnkydr9Xymg="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "美国 SAT 主办方遭 AI 工具入侵，助学金系统下线",
+   "body": "据美联社、Inside Higher Ed 与 CyberScoop 11 月 30 日报道，负责 SAT 与 AP 考试的非营利机构美国大学理事会（College Board）证实，黑客借助复杂 AI 工具入侵了其账号注册与 CSS Profile 助学金申请系统，导致部分用户基础信息泄露并触发密码重置。发言人向美媒透露攻击带有近期频遭滥用的开源 AI 渗透工具 ARTEX 的特征，目前尚无证据显示考试成绩或试卷泄露，但该机构已临时关闭新账号注册和 CSS Profile 助学金系统并启用登录验证码，呼吁高校在申请季和 12 月 5 日 SAT 考试前为受影响学生提供截止期弹性。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl1C5yQaCTJFfPHFyWzCeMeOQ76jwXrRebP7a2U29zFO5diki1U0CWY3Baj1BCekfemeMR76CPsr7Bk2WeZ-IFMFenzJ74wTxtQby-OlTjkgybTUEJ42Lp_6ucqz0FmRNLhMhYhtIX-gMJVmG3SQmSLdL_zRNqWbJtb0qLhuc8Y03QSMfHj55NDPGpTPrGUyWazbKaLZz1"
+    },
+    {
+     "name": "Inside Higher Ed",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRSvXJy9gFQjHPKfomsJQz2fJ-_VdcGvTqLbZDnILBJ2GaDbDDXQy2FDJYC8vTwL8eGIy4WVv2fmr1qBRdqJyiBV0gWdvhPM-hkNXPWpenF15xi9YYwfMx990pa3RNju13xPuMLy2VPHqevV7-KrLAk2qsc2vVwsltqU5QEUIfDIUifO_9oBnR6af7mBmgLYTXrg="
+    },
+    {
+     "name": "CyberScoop",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEp8zyNQ04z-qWbi99zh8ECAbyn9bAA5CQo9tA0VandrFEDzDS4rCh-4BCB6e_YzDnq365HO0nyeWB72WZ3ccRkcnYABGh3-CtBQa2xKnNrCvN93wFJSBN8dsc9OLC_46qZokYsO32K1MLJHfYcKFWPDu1DA="
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "苹果与 BBC、美联社等媒体签约，升级 Siri AI",
+   "body": "苹果于 11 月 30 日在官方新闻室宣布，已与全球多家主流新闻出版机构达成商业授权合作，将历史及实时新闻报道整合进 Siri AI 的回答中并附带原文链接，以提升时事问答的准确性与时效性。首批合作方涵盖美联社、BBC、CNN、《大西洋月刊》、《卫报》、《华盛顿邮报》、《洛杉矶时报》、康泰纳仕、Axios、USA TODAY、澳大利亚广播公司及韩国《朝鲜日报》等，未来还将随 Siri AI 扩展语种继续扩充。同日苹果推送的 iOS 27.3 与 HomePod 27.3 第三个开发者测试版也正式为 HomePod mini 2 启用了 Siri AI 支持。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Apple Newsroom",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErH24ISFVcVPIKxdFYoQMrHwAzHMXwMrTiqpjpxLYyQugLeuJSGTZa7hjl1VW1eoiiZIRnYDoDfkEPWZG9mDBYXgOmetC8WeSW_hX7mC4dlacR7NCxhLMhyEDsU-RxtoOUjvAxhQtujmU3e0SrNx7aJIUlr-0ER-DajQT7S40DgU8BMT7goaFEYIHpXDDDJEGaISmlHp4JVrGyoNHExGXEhS0z"
+    },
+    {
+     "name": "MacRumors",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECM2fSz8IJpE7kYSvtIL8hrcbimI20FfBb2orcRQRjQ3FvYmkuesTLQn1dqd5xowPItsNdqBVWJHQaPYcaqJuHoAo2k7f5iSE5U2G9wVPsq_a0Ogz2DVQUj-TOmOYSfTE3VPhpegkCw4WiAVDUnws1-sgHLMSS5xA="
+    },
+    {
+     "name": "9to5Mac",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL7huGKPfSzAmguzfhFheVveIGZlgvB8qhGJWbKrmoBC978McIKWCm-SsFiZhCJAvjP-zZ36J9qy-XPELgWBJ5PngeBRs28NzB9TH_wjGA48OvzdrHHdF9M-HHuTAQSV_-80w4j64AOGPitv9lasNuGSiCPZKBa38b5B-pXsrMbVlfUiTR9lGFEN7xlwIotDeo"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "澳大利亚突增 1500 澳元境内学签费，高校组织谴责",
+   "body": "据 The PIE News 报道，澳大利亚联邦政府通过 11 月 27 日注册、次日即刻生效的移民条例修正案，向在澳境内递交学生签证、485 毕业生工签等九类签证的申请人突然加征每人 1500 澳元的额外费用，且叠加于首期签证申请费之上。澳大利亚高校联盟（Universities Australia）指出，此举使标准境内学生签证总费用飙升至 4000 澳元；该联盟与澳大利亚八校联盟（Go8）双双予以强烈谴责，批评政府在新生入学量已下滑之际将国际学生当成压缩净移民数字的筹码。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "The PIE News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNLPQke2sSdMtR8LgVpbP4HY7PP9RRdNk_C0GI0gnuNQBlUKdCwjT3a7iGhNaqb1k3Gws-G_4C42YF_iGvUGlg7DdFB1hHnlswXZ1Fi5prY0D1Qsb_4zUBi_KL9v9kjKLhgXey7ZT3CgytOZeH1u2lB60IDxlp3QHe9757zUDwUOB3pFwu5aDP0TQMqrP5iPo="
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "谷歌松绑搜索历史与 AI 训练，允许保留历史退出训练",
+   "body": "面对自今年 6 月起持续发酵的隐私争议及消费者保护律所调查，谷歌于 11 月 30 日在官方博客宣布推出新的搜索服务历史模型训练控制项，将在未来数月内面向全球逐步上线。新开关把搜索历史记录与 AI 模型训练解绑，用户可继续保留搜索、地图与购物等历史记录以维持个性化体验，同时单独拒绝未来相关活动被用于训练生成式 AI 模型；此前用户若想退出训练只能彻底关闭搜索历史。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Google 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEce-LWykQi3KLvkB03OMFPUv71oOFNswiRm48ByECCS6zt_uSCl7J5-9tN5SwaL7BrsZbysKQ-61Mkv-S0_dP0734M2J-pfZli-zjWCUoLG8RF0d90IV2938kQ2v2oyXiScLHVQsnMdziXx5ADIh7yDEryI0Q7Tp8sNJS7tcAzjXfxxgtC2nJPWut6DszQeka_9A="
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ7Qtg87rIE7We9mdUW3hN3jEWhLzBk84im2AfTDk1h8JhbAV5TXmyjx5nzLEKsUdO4snhdTLFF7AwiutIEd9kkoFeArrF7w5gWKstR6yr7GdNbe_dSVD1D0w6r-pgi15qXqkt0IuzQPl7L9mTfF-YYHuZ-sFDVTu72OHapFVCSgEqkREMlQiTCEZt8PWg"
+    },
+    {
+     "name": "Gizmodo",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL5fuP90mVzkvwm_XI4A6bOBNGqvAPqi5BBZggv7OWazoumdabGEiu3IUrOqSfabKjHOP0fcBBY4tvpErBoxrd3fmuJ3djmmrW939f6FsogqI4es2fQOS9a1dUgVPFKPhV8ALxnOVmi2VuPZ8h5sfQl9Xq5R_PhvqzyaUeOMhzDj1-uYHNEz08Y3sm5Qxjcur7hiYj02rPxA="
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "title": "Anthropic 模型查出固件 18 年漏洞并修复",
+   "body": "Anthropic 前沿红队（Frontier Red Team）11 月 30 日发文披露，其内部未公开发布的研究模型在今年 9 月分析广泛用于服务器固件的开源项目 TianoCore EDK II 代码时，发现了潜伏自 2008 年 4 月的远程代码执行漏洞 CVE-2026-97631，该漏洞位于操作系统加载及安全启动生效之前的网络引导驱动中。Claude 同步编写了经验证的修复补丁，已于 10 月 15 日并入 EDK II 参考代码；Anthropic 特别指出谷歌团队也在相近时间独立发现了同一漏洞，显示 AI 辅助代码审计正令“平行发现”长期隐藏漏洞成为常态。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Anthropic 官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX0GEXO9x36UDAD7P0jdiI_jfVxCXg-uv8mEyn_b-6-ybEqlRhu1Tgp2VVO1gPacYgUPYDxa3hONkOkAtkOvz9bjjQzwFUHxXSoOSFHXoNdjAZOQnc66R8esnLj5cBkQZ9SiyvvvRW42lXdjL3TGLImZRiHYfi"
+    }
+   ]
+  }
+ ],
+ "scan": {
+  "checked": [
+   "OpenAI 官网与开发者文档",
+   "OpenAI API 弃用与定价页",
+   "Anthropic 官网与前沿红队博客",
+   "Dario Amodei 个人博客",
+   "Claude 发布说明（Claude Help Center）",
+   "Claude Code 更新日志与状态页",
+   "Google 官方博客",
+   "Google DeepMind 博客",
+   "Meta AI 博客",
+   "英伟达新闻中心与 GTC 华盛顿日程",
+   "Apple Newsroom",
+   "xAI / Grok 更新日志",
+   "Mistral 官网博客与状态页",
+   "SpaceX 官网",
+   "Hugging Face 博客",
+   "Amazon News（AWS re:Invent 2026）",
+   "CIRG 官网",
+   "中华人民共和国教育部官网",
+   "中国教育报",
+   "多邻国博客与雅思官方搜索",
+   "英国签证与移民局（GOV.UK）搜索",
+   "X 官方账号搜索（site:x.com）",
+   "TechCrunch AI",
+   "The Verge AI",
+   "Ars Technica AI",
+   "The Decoder",
+   "Wired AI",
+   "MIT Technology Review AI",
+   "MacRumors",
+   "9to5Mac",
+   "AP News",
+   "CBS News",
+   "Los Angeles Times",
+   "Fortune",
+   "CyberScoop",
+   "Gizmodo",
+   "StreetInsider",
+   "Unite.AI",
+   "The Times of India（路透社）",
+   "量子位",
+   "机器之心",
+   "36氪",
+   "EdSurge",
+   "Inside Higher Ed",
+   "The PIE News",
+   "ICEF Monitor",
+   "AI 教育产品公告搜索",
+   "国内大模型动态搜索",
+   "Techmeme",
+   "Hacker News",
+   "Artificial Analysis 排行榜"
+  ],
+  "candidates": 185
+ },
+ "watch": [
+  "英伟达 GTC Washington, D.C. 主题演讲定于北京时间 12/2 03:00 举行；黄仁勋同期于美东 12/1 出席众议院闭门问询、12/3 出席参议院公开听证会",
+  "AWS re:Invent 2026 正在拉斯维加斯举行（11/30–12/4），主旨演讲及云端 AI 新品陆续发布",
+  "Character.AI 破产资产拍卖定于美东 12/1 上午举行（法院批准听证会定于 12/3–4），42 州检方反对出售 2100 万用户聊天记录；特斯拉年度股东大会定于 12/3 举行"
+ ]
+}

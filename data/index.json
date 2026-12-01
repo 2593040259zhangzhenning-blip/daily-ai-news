@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T03:48:25+00:00",
+ "generatedAt": "2026-12-01T11:18:22+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -422,6 +422,14 @@
    "headline": "SpaceX 与特斯拉接近达成合并协议",
    "updatedAt": "2026-11-30T11:43:54+08:00",
    "count": 9,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "Anthropic 推迟新模型训练六周",
+   "updatedAt": "2026-12-01T19:14:05+08:00",
+   "count": 10,
    "specials": [],
    "models": []
   }

@@ -1,37 +1,37 @@
 {
- "date": "2026-11-30",
- "headline": "SpaceX 与特斯拉接近达成合并协议",
- "updatedAt": "2026-11-30T11:43:54+08:00",
- "count": 9,
+ "date": "2026-12-01",
+ "headline": "Anthropic 推迟新模型训练六周",
+ "updatedAt": "2026-12-01T19:14:05+08:00",
+ "count": 10,
  "lead": {
-  "cat": "biz",
-  "title": "WSJ：SpaceX 与特斯拉接近达成合并协议",
-  "summary": "WSJ 称 SpaceX 与特斯拉接近全股票合并，总估值约 3.4 万亿美元。"
+  "cat": "policy",
+  "title": "Anthropic 推迟新模型训练，OpenAI 呼吁设限",
+  "summary": "Anthropic 推迟下代模型训练六周，OpenAI 同期呼吁设能力上限。"
  },
  "items": [
   {
    "cat": "research",
-   "title": "21 位顶级密码学者成立 CIRG，回应 AI 破译传闻",
+   "title": "新进展：Claude 发现后量子加密理论弱点，暂无威胁",
    "tier": "must"
   },
   {
-   "cat": "model",
-   "title": "谷歌 DeepMind 称自我改进助推 Gemini 4",
-   "tier": "must"
-  },
-  {
-   "cat": "research",
-   "title": "Axiom 开源全实域广义黎曼猜想 Lean 证明",
+   "cat": "product",
+   "title": "英伟达与 SpaceX 推太空算力，联手 Cerebras",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "新进展：白宫淡化黄仁勋风波风险，美议员斥其涉谍",
+   "title": "新进展：Megaspeed 涉 133 亿美元英伟达交易",
+   "tier": "must"
+  },
+  {
+   "cat": "policy",
+   "title": "教育部印发中小学 AI 素养框架，纳入质量与综合评价",
    "tier": "brief"
   },
   {
    "cat": "policy",
-   "title": "SpaceX 否认伊朗军方曾用星链对美军发动袭击",
+   "title": "美国 SAT 主办方遭 AI 工具入侵，助学金系统下线",
    "tier": "brief"
   }
  ]
