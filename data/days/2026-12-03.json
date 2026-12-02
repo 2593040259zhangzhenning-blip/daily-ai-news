@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-03",
+ "issues": [
+  {
+   "key": "2026-12-03-1morning",
+   "date": "2026-12-03",
+   "edition": "morning",
+   "createdAt": "2026-12-03T01:53:08+08:00",
+   "headline": "ChatGPT Plus 开放 Dots",
+   "items": [
+    {
+     "cat": "product",
+     "title": "OpenAI 向 Plus 及欧洲用户开放 Dots",
+     "body": "OpenAI 于 12 月 2 日宣布将主动式个人助手 Dots 全球推广至月费 20 美元的 ChatGPT Plus 订阅用户（此前主要限高价 Pro 档），并同步扩展至欧洲经济区、英国及瑞士的 Plus、Pro 与商业版，企业版则默认开启。Dots 拥有独立虚拟电脑，可结合 ChatGPT 与 Codex 历史上下文并调用超一万个插件，持续监控账单涨价、商品降价退款或日程冲突等任务。此次更新还加入实时任务监控面板、支持经由 1Password 等密码管理器登录网站，并向美国 Plus 用户开放 ChatGPT 钱包代购功能。",
+     "score": 9,
+     "tier": "lead",
+     "summary": "OpenAI 将主动式助手 Dots 开放至全球 Plus 及欧洲用户。",
+     "sources": [
+      {
+       "name": "OpenAI 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuu0124Ar9TuTxnHuS7GU6aGuuTHHJIBKPVplal7i6MPDbcnYnzdTlvtVDNE_ky7dz98NAVtKcPLR6BBsOQXIOy2NX8Era8wyfkRUrcCWPvYrun7awaCmmDJPEW2InIda-MPlhEKyYaxK49IyC2hdT6ZRxdqlEHA=="
+      },
+      {
+       "name": "OpenAI Help Center",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkMbUn-PJ2y4vSWIEXjMThoMyFND1XEtht7v2vssImQcx8IPw6Fi5fSNkXKY-Q0PcHOnkh7hbNBLGKd6YXt6hqPuxdok-N7MnnAhnYuZ6pvbDXQjyLWCFk__CdfL0ZZm8T7QKrYJuXPE-NHKcTN-QWnd8nIpDLpw=="
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw6sCiXARvxPhkXLPpWwRpbWL02gd49aePk3eVe7eQSYol70hjji5s9MEVpm8_AO8T5D2rfjY1yFnSZpMO6artzzzmDMYm4Q1cm0TcVsOde6ccBJD_CM3U--4hILzvGnubDztNlyj6ZFgeyi8wLPRNPhHOwMi7fyMvLigJ1ZPaSiVLmtM="
+      },
+      {
+       "name": "9to5Mac",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh8TTCWNQrJ7kJZAXmFz9ZJtCb27p3xGUnFsflCyOuc6ZTU_KOLO_mATBlSfGk5prmAMTf1DWaASWmyRsE_kEcCHw9f_XrKeKk5nhvvCLRaxG7ZEHEBMmXJkljKU3mCN57hjNI_tzQXop2Vff2x14Hz8CMsqHwxkdwQgXKdaiXQbWc26IbWr8l46W8TN0eAswQpUeSs-TGSQg1X8MQ1veFTALrgd88cYFdmDI="
+      }
+     ]
+    },
+    {
+     "cat": "model",
+     "title": "谷歌发布 Gemini 4 Live 与实时翻译模型",
+     "body": "谷歌于 12 月 2 日发布新一代实时语音模型 Gemini 4 Live 与语音同传模型 Gemini 4 Live Translate。官方披露，Gemini 4 Live 将首字语音响应延迟压低至 0.39 秒，较上代提速超三倍，支持可调节思考深度与自定义声音复刻，Tau Voice v2 评测得分由 65.1% 升至 79.6%；Live Translate 覆盖 70 余种语言，首次翻译等待时间从逾三秒缩短至两秒以内并优化了回声消除。两款模型即日起陆续登陆 Gemini 应用、Google Search Live（新增同步视觉卡片）、Google Translate、Google Meet、Antigravity 与 AI Studio，并即将支持 12 月 10 日开售的谷歌智能眼镜。",
+     "score": 8,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "Google DeepMind 模型卡",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL0msSvgqHgz0dOk_1YgrY6dljNB-EQk8ptYjbL_EGk7eiqkUrZm3EUXT2eFjEKMEupPrKVGBzg-7VY2CI7z-7yu3R3Gk_T12GmDKhg76wooAEeFomtYPBZINmZIx7MrOtjA3_pAdp_gUlcD1YpKkS"
+      },
+      {
+       "name": "Google 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIHw6wd1cqMMXWqnaBpnve_1XoE6BquCSGS1VG8Sw1b9ERW8y5L17egEG8klHmY1tvE6buA6Da7TiPNS6oqflwA3vYDewqKzbyMPeeXVrrJcGEaPJJLZf1yAJMPySnhSbHjjWInNZGZ2tt2gjvNXo3kg=="
+      },
+      {
+       "name": "Seeking Alpha",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE28nxpfqyeusUJvxJOXyZbx1gpdXfLW3x_Io5GdITPrbn45MUv292Cjmf9N1qmBfWntFimCW5lJbBT0u_ya_fyn41QTJM4fs2AecQuxWm6JUazBJ5z380k1UULjA5Wm1cc7ZVrhqQD2-sHXU-7RVEU5ySZERBvjaSi8p6CxetJVjBn8WbeVfFJw48Iv6MQiqAuNBJ9lb6WR3j2Mj2D0jUrXyPmfYpBI4j1KEjvK-1pqDpIFYeW"
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0bEZRDg-Gu_1fnB-rrq8b2aHelpKflf8rNCNiaojJmlFsjNJgDdxStvO9F67VIowvfA80OD2k7wD4W5KAu-eYlOxQxmPXqYv8Hkh-DyN4Ef1A-gi-qwGzoZhpztz5TTj8Ktvh8qR4Wq5Xb_lfiRT6nilXk9Y01qAxBCSnrxKjjIj-KQ=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "新进展：黄仁勋国会作证近 12 小时，承认芯片外流",
+     "body": "英伟达 CEO 黄仁勋于美东 12 月 1 日接受美国众议院外交事务委员会与对华特设委员会近 12 小时闭门宣誓问询，首次改口承认存在部分英伟达 AI 芯片绕道流入中国的情况，与 2025 年否认走私的表态相左。黄仁勋坚称不知悉新加坡云商 Megaspeed 前高管 Alice Huang 涉谍，但在对 Megaspeed 营收与尽调等关键问题上反复称不记得，并将合规责任指向总法律顾问 Tim Teter，遭众议院外委会主席 Brian Mast 批为“刻意视而不见”。黄仁勋 12 月 2 日意外现身 GTC 华盛顿大会，将于 12 月 3 日出席参议院公开听证会，美国商务部长卢特尼克亦已定于 12 月 17 日就英伟达出口问题闭门作证。",
+     "score": 8,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "美国众议院外交事务委员会",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE62wcuPfz9UZP72i97kVSHOObTgbHmSXskN-W1QNZvylo0KLbOixSVjwSzn_RpUXGtIf10ZtV3MyPTLaHKoL8d_ZP4TyE6WUZC9ZHX-UEpAL-Ci7Q2EeI5RECujsF_qR3fZVMJBw7taJ596CPH8NNsFFOMuuZTKCQyVUxyCExSgxRYIAh06pPgT3JLqDJTRtGFKFO_uG8EVlAL_fRvhOBpWrZpBasRcQmwQ0UK9Re3TQXi3S7H6mmohlUxbh604oxicpEMcrcLjei5QM19pwDw-w=="
+      },
+      {
+       "name": "TIME",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR4_UqmqOmf-NU0BGWWNkifJX4tRJdyRewRrxItjl7LULKibo6cvcZ3QFNPHDD6zEKcY_Nu1K9cA_6fKgSLN2VGY346RMoep1RnbYRurdUP81C3cHhTica8n1TbtHCUPplWCsrjbkzB7Zws2UI20UkRWrXyO6v9x9UgvjuAS6dcyFjsSe25A=="
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGriofzHKzfPNPZojPaXVQJNd0Lo3kT4v6pVZc9tnAZ2INjpv11UGtNog04qGZI8Q3JuyyX_SenubDQq56zimGAwQioHI3kM-n1popvpFDPd6HJdzMKmmE3mJRdGPAoDF74I0i9GPCGuHWPobBjL8F5q2ywTnnTBYdda6E85mQdJxTa4nRS2hyNkQ=="
+      },
+      {
+       "name": "Forbes",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESmCgnmYpNVLYCokzN3TlL6TvuLXtlN-PIlgNl8uRzMig0fSKyoGVgdLLtLuIwt3Gt3N0BEIyika3huMUJ83SLXAZkcR70PY7NMBuz6PxPT6UF0WVwqcFAIpBgxYEWceyidW4QprNyQsqQTvjzGnZTZ4YSWjTdP3e8tZ_TUgwoDXQ9pSGsudNSzQ9M0IUZz32eTKMVoBwQuHqtOGyn9EGmBELexDMcI-doDJg9TSgCfsU1ObYoTQ-Hc4ZO"
+      }
+     ]
+    },
+    {
+     "cat": "biz",
+     "title": "Jeff Dean 创业公司获 12 亿美元种子轮",
+     "body": "今年 8 月离开谷歌的前首席科学家 Jeff Dean 于 12 月 2 日宣布，其与 Sanjay Ghemawat、Oriol Vinyals 和 Quoc Le 联合创立的 AI 科研公司 Discovery Loop 完成超额认购的 12 亿美元种子轮融资。本轮由 Radical Ventures 与 Khosla Ventures 联合领投，老东家 Alphabet 及光速、凯鹏华盈等机构跟投，另有超 200 位个人投资者参与，包括辛顿、杨立昆、李飞飞与诺奖得主 Jennifer Doudna。该公司以公益公司架构运营、团队已扩至 43 人，核心方向是借助递归自我改进自动化科研与工程实验闭环，率先攻关机器学习、芯片、材料与药物研发。",
+     "score": 8,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMCaMDmeC4IbHtE0MPBpPpL1GK-0fdIh9RqtpPWZIQ3faS9DZKOTrtfLtGceJccMvpIaDozPgISRGD0GTKzHDBgzdpesfnLBGsYZB8SUJVGYhccqXHgN4hAjdAuKIRicodvmJQJqwo58r257gXoMCoaSrBfGUQJ_etkH4hs1v3coknLA=="
+      },
+      {
+       "name": "TNW",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2jNqpYWF2YbVpGK2Snt1CC_WGx8HLFDZbSGkhlCI2XbK-ieCPJCgZ5XMd-2faLRJoX2IwKRbB8K73l-ls3NNwo_7ZGwsKBhoj9cwohUFRhkGUdMY_8eMAG6u5iZxrHbi1q6buTMYj7eRiaYaMi0cGHEdnW4gkoFDgi280xEF2HMEfLgb0"
+      },
+      {
+       "name": "MLQ.ai",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKO30afyQNYrwtpUmE9cYwS-zpV4oBp6TPxWEM1l6fI6lHZOcnWXqLvYFMRRV7BEPWHwOsaTO486ESZUJjnHI9oycGHY2p6zCOVlQkGMNDd4UPvf3yMUm9MKwbaF4BvUYnrFTcYDpSMVj2BQat5KaXjF0MZS8BeKc_qBmZuPFXXlkX"
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "Instagram 禁止推荐未标注逼真 AI 内容",
+     "body": "Meta 旗下 Instagram 于 12 月 2 日更新创作者政策，将强制 AI 披露范围从逼真视频与音频进一步扩大至照片级 AI 生成或深度编辑图像。即日起，被平台检测到却未标注的逼真 AI 帖子将失去探索页、Reels 与信息流推荐资格，屡次违规账号甚至可能导致全号内容无法获得推荐。官方强调标注 AI 标签本身不会降权，卡通等明显风格化作品及轻度修图可豁免，创作者补标或申诉通过后即可恢复推荐。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Instagram Creators 博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqczEfBUiP0uHB00t92Y8MpgV4GvcLu6OTsSwAB7oZa3WVdXDCt3yEUXb1osB_9srFOf6hVfysKHxko64LJoGbHM2lhg2sKImROlR0jP1vUqFcaXu_82aj6Qpf1sDh_vQTnXFniCogiI-wkoTVNfUKX2UpAn5vYL9JnhMNUR_qDMjw0otPdqqaZGF-0HTLzpw=="
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbiscige8Y6jyPajpjsY4HUjBCuBqb-BzP4IAb4-LUrH5ljeZt1khjhq-BBiCItv--lUoMPMxmAgDa3-kLsCrpX8aQp0wImdU-OEr3xSCRJcuW4F4qWRSYD0NAGXR-dFnLC3uMMdDK5R2RJ8Zojoau3gU9UM0mBFPprGAfXiJRaSGGlBuauKLT72kDbo7x5d6ayDFf9UvW9mNl1Vc="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "微软发校园 AI 安全指南，美教师工会吁暂停前沿研发",
+     "body": "面对全美多地要求限制校园 AI 的家长呼声，微软于 12 月 2 日发布《校园 AI 指南》，详解旗下 11 款教育 AI 工具的默认设置、管理员权限及数据保护细则，并重申其与教师工会签署的具法律约束力的隐私协议（禁止用师生数据训练模型）。不过据 EdSurge 报道，部分纽约家长团体认为仅靠隐私承诺不足以证明 AI 对学习有益。同日，曾与微软签约的美国教师联合会（AFT）主席 Randi Weingarten 公开呼吁立即暂停具灾难风险的前沿 AI 开发，并禁止脱离人类监督的递归自我改进。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Microsoft 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrIqKECNhU1zs6mJXU_iDNCCvD4z_o49l2EP3UicUUNRBmxPkgkyOtYnPFxR12S6DtOyYf5P-IbgQuhnoAeypaUuK6qRMByvI1uIZt47sbX0pJjGUBKAIqOqENxMVCKRNSPvH-hdjYwFbAYi6UdAHOAsOKOOEZQMRx0jl5RHYd13X484R25R4SjSuBcpSnpSlcZ9x_dHCXf4P6_dufbw0CGF2YCKC7a-xaG5f-xfM=="
+      },
+      {
+       "name": "EdSurge",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETy_BdtuRG6G8UVae9cFNl---S15R9OAqN77IO_LJM8gkTNDxJ7LMsgD558JqkrS7px7iPne3kzYDys1lmhK8-ypZeHvjLpCel6kH72h7CQtquRggrRMwbbLtxZeHlvCNWjuXh_DJvXu6Mee6jQtuOy8LDUeJaZlzKPH2cU4DYwm4v5CoEYI8wmEVQ1-E2jyr2Oks299y3c47zCX9TtVO_"
+      },
+      {
+       "name": "美国教师联合会（AFT）官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyQrEI9kcPvei4EKklcL8deBFUDCiaA16PzTPRAMf11aO8s6cWkRBLR1-Ejnuwa50jlCrtCvYuKqqtupvrESZEozHFM_5_RwAONAFAFn2FeovD9gQp_EiWL8eniEFe_S8-1bOaT20T84iXxjSvc00ytK30NcOogMYWU5p-w50bfeX5mhxIuxubrwShBRWEBG3suihrMKee1MbTVGUJQnuFg4eklM5n"
+      }
+     ]
+    },
+    {
+     "cat": "research",
+     "title": "克雷研究所：尚未决定是否授 AI 黎曼证明百万大奖",
+     "body": "针对 Anthropic 数学家 Levent Alpöge 上月借助未公开 Claude 模型完成黎曼猜想 Lean 形式化证明一事，克雷数学研究所所长 Martin Bridson 于 12 月 2 日向 BBC 表示，尚未决定是否授予其 100 万美元千禧年大奖。Bridson 坦言相关评奖细则制定于“前 AI 时代”，需在正式发表、经历两年检验并获数学界普遍认可后才能裁定归属；菲尔兹奖得主 James Maynard 也坦言，人类尚未完全读懂这份 AI 证明令人喜忧参半。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "MLQ.ai（引述 BBC）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJlS6fndJBaDKPiU2qnIdgZ3GbwdhYj6wjHo3r4Sj1aSAcFhGKSHLjCC2U0g6I9Ls2QJRMurTNP2zl_YGHXsMza9fnwwottn3Yade4nk5G-PoQNVNujBoy2JdGQS2xRD1fnQE589RlyHjHTlKz_6Xmvedusg6em302nM6Eqw4IERokw3Wy8hSWmnt3WQh2nnLxtqrxm3Go"
+      },
+      {
+       "name": "India Today（引述 BBC）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzDYQ4UcZxZVxAnKJ3ZLnRNjPN_2UQnGBkPzWjsVMq98NBOYr4CGdU9pqHk1T4jC0ZUil95hgyGBPrbF3aoBt05dtczSTuGmo7yEG6ejSuduCw8XQsKX8UeFCO5oBM_nZdHgduRAVGuye_9GqUWU7WSQxk7ICBa_Nvx4IQteLvM7UXK0FYEo2DG-TQeeAH_yPLPIEeUklTOoPH87v-OjKMGZ-85aI_VjlRXMMSFsqnDJ7_osALaxUWB9_sxdq2p1QF0OxVO_gXe7yXeRmGLerXUwfqapEJKAcxIrsE1HKbAhyVJovcsKo="
+      }
+     ]
+    },
+    {
+     "cat": "research",
+     "title": "DeepMind 开源细胞模型 CellGemma",
+     "body": "Google DeepMind 发布并按 Apache 2.0 协议开源生物基础模型 CellGemma，基于 Gemma 4 E4B 架构与 5.64 亿条单细胞状态训练而成，仅需单张工作站显卡即可本地运行虚拟药物与基因扰动筛查。该模型可预测人体细胞面对药物、CRISPR 编辑及免疫信号时的基因表达变化，避免敏感临床数据外传。在与高校合作的湿实验验证中，其筛选出的候选化合物成功增强了耐药甲状腺肿瘤细胞对 CAR-T 免疫疗法的敏感性。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Google 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDaHaMHNBPOsWYFMSmWc4HSCLHO-xyKWGz_ixkUQdfuC6EJxKu_o3gjivjumOMEfcuiT2rDBAxvuYv8uN3zUcbHsUKF4QutzOPzamiFecszTfF7G3RbKILChBfxKXBVHaAtMZFihmAieRsxEeILM8yhGix4sFGMAmwNrpVYiTuFBJ8tEn-dWdVBA=="
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQHKgEVTGGIs99zTBMBFFDnk5uy-z13nu9vLCPxSbH2hDcvD0vIDO4xpLKPdKdxzUb33f6edbn_AzhcCkQ-3he5F8oGUsW4GYxoZmxb5arLr3yIUMBT2wvYMekZI5YERW1ZXAfuLaK-36CUwJAlCtBmJR-sw0RvWoX0bf-_9I1bWnb567QFapwSa_uAWg="
+      }
+     ]
+    },
+    {
+     "cat": "product",
+     "title": "苹果开发工具接入 Claude Code，筹备 AI 购物",
+     "body": "苹果子公司 Claris 于 12 月 2 日发布 FileMaker Pro 开发者预览版，新增智能体开发套件，允许开发者直接连接 Anthropic 的 Claude Code 与 OpenAI 的 Codex，自动读写数据库、界面布局及脚本，预计 2027 年初全量推送。同日据 Axios 与 9to5Mac 援引招聘启事披露，苹果在线商店正招募智能体体验策略师与情报负责人，着手搭建适配外部 AI 购物智能体的商业基础设施，探索让消费者直接在 AI 对话界面选购苹果硬件。",
+     "score": 5,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "MacRumors",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErWiheVm9AdKTVF8-hE3lRMug_FZfCD1T_hL5XlzxXTZjhQIbSDcbzgdBE0rIKqJuA_lyCaEf1JZXyp2j5PLcdZEOVxvBM0rmnjJ4ujfx6qNbF4nuRwbhjRvZM6l0LPoQKugmCz06DBx_9LQlntR-Ojlk68rRN-kk--A=="
+      },
+      {
+       "name": "9to5Mac",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTcz4JBThYJOGZnB4u7tN-48r_oxVYpNWbUGLwouKRnzi5KUqpoHI2dlqtTmnR54S4vy5ciV4n5rPYsccCf3fkZ4Y53M7UODHMv3plbo-uKnGxP7lA1VHhNBHUV82gQLbYbZtgJifRyVlYmSdhi7swjC7e3Nk3MFe9-Gbn0oSbywJhpPdbIlBrCensjfxmHxNN1xBhBzWyHQDaPI4="
+      }
+     ]
+    },
+    {
+     "cat": "china",
+     "title": "智谱 GLM-5.4 API 全量开放，登陆海外云",
+     "body": "继 11 月 23 日面向编程订阅用户首发后，智谱（Z.ai）于 12 月 2 日正式在开放平台全量上线旗舰模型 GLM-5.4 的 API，定价与上代持平（每百万输入 1.40 美元、输出 4.40 美元），并同步首日登陆欧洲 Mistral Cloud、Snowflake Cortex 及字节火山方舟。该模型首次引入 Loop Transformer 架构，在 750B 基座上将 28 层循环推演两轮以强化推理深度，同时补齐原生视觉与 100 万上下文能力，主打覆盖视频生成、游戏开发与 3D 建模的泛编程工作流。",
+     "score": 5,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Z.ai 开发者文档",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPEGT6wCdcQNNE10LUYshRZ-mT5A8TsMG5EBwpYxyf1F5ZTZ96uguSNUyqYG5x_hXZYo01UN1OS16S23X54gPi-a1d9fqINnJQYn9b_swmPcfspcahERHjO0Q=="
+      },
+      {
+       "name": "Mistral 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3Uqu0Lfwvb93ci7gtxXajJ0FThKlNkDEf2b_ogVSNDKwOyOmi2u68QPnA-gh6U5tdb8G24whKrpBDkGp_XEzE7GSIoQSWI3HGS_JPV9smjnzW2fsiRg=="
+      },
+      {
+       "name": "凤凰网科技",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSrnGf-MZbXOTCr2hWG70CZIzqbQ10tOALtjRwPb7CsosBV2oR0MIk8Ofr2wTb48wUdTiqEcEjUBjgXvtb-qAC0YU567oEgHkuUfG6zQ671G9X69Lg4NrHoQ=="
+      }
+     ]
+    }
+   ],
+   "scan": {
+    "checked": [
+     "OpenAI 官网",
+     "OpenAI Help Center（ChatGPT 发布说明与迁移文档）",
+     "OpenAI API 弃用文档",
+     "Anthropic 官网新闻室",
+     "Claude Help Center（发布说明与产品文档）",
+     "Google 官方博客",
+     "Google DeepMind 官网与模型卡",
+     "Meta 官网新闻室与 AI 博客",
+     "Instagram Creators 博客",
+     "英伟达新闻中心与官方博客",
+     "Apple Newsroom 与开发者新闻",
+     "xAI / SpaceXSI 官网",
+     "Mistral 官方博客",
+     "Hugging Face 博客",
+     "Amazon News 与 AWS News Blog",
+     "SpaceX 官网",
+     "Z.ai 开发者文档",
+     "Microsoft On the Issues 博客",
+     "美国众议院外交事务委员会官网",
+     "美国参议院银行委员会官网",
+     "美国教师联合会（AFT）官网",
+     "中华人民共和国教育部官网",
+     "中国教育报",
+     "英国签证与移民局（GOV.UK）搜索",
+     "多邻国与雅思官方搜索",
+     "X 官方账号搜索（site:x.com）",
+     "TechCrunch",
+     "The Verge",
+     "MacRumors",
+     "9to5Mac",
+     "The Decoder",
+     "Financial Times",
+     "PBS",
+     "TIME",
+     "Forbes",
+     "Axios",
+     "Quartz",
+     "TNW",
+     "Seeking Alpha",
+     "CRN",
+     "Unite.AI",
+     "MLQ.ai",
+     "Redmondmag",
+     "凤凰网科技",
+     "每日经济新闻",
+     "36氪",
+     "EdSurge",
+     "Inside Higher Ed",
+     "The PIE News",
+     "Techmeme",
+     "Hacker News",
+     "Artificial Analysis 排行榜"
+    ],
+    "candidates": 180
+   },
+   "watch": [
+    "英伟达 CEO 黄仁勋定于美东 12/3 上午 10 时出席参议院银行委员会出口管制公开听证会；美商务部长卢特尼克定于 12/17 闭门作证",
+    "Character.AI 破产资产拍卖已于美东 12/1 举行，2100 万用户聊天记录出售的法院听证会延期至 12/7–8；英下议院要求 Anthropic 于 12/4 前交出未删节 METR 报告",
+    "AWS re:Invent 2026 持续至 12/4，技术与创新主题演讲将于美东 12/3 举行；特斯拉年度股东大会同日召开"
+   ],
+   "updates": [
+    {
+     "product": "ChatGPT",
+     "text": "自定义 GPT 与旧版语音模式 12 月 11 日退役并切至 GPT-Live，新版移动端界面扩大推送。",
+     "date": "2026-12-02",
+     "sources": [
+      {
+       "name": "OpenAI Help Center",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfZxtGFg0Bn7fC9K1HoV475L6sShdYhVOYsJOmcnDBUoGnoC2gbH2-hGQkBKzDTJsO40btaJdbCji_wPAZuBw_0845HTr-AXF5H7_IcykwjqmiJAqXZDE8N7jfy_F_STW08-EDASJBTmZbRJTIf4ZcC-QWjYpghQk_WdAS3NBBe5Mx4utNDEoOU04="
+      },
+      {
+       "name": "OpenAI Help Center",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqmmX8DDS82Bq409WwTMA0gnLf3bjL6dTSKzqGxtwL1GXUSNKC6yVKeC7zrDcodHknLsJwpj-ANaIfefP5Mok-PRjwAP8HY9e2CcqypBhboVAYSZyipl8EmTzGvoejnUG5Z64HYpWLwl9yX_IPu5kphVMOykg72X3QSjEEyr1cA_pmmqZ2Aw5_ptW3GlN_6mr1Dw=="
+      },
+      {
+       "name": "MacRumors",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAD5WMPkpRvSxOlNn8t7BwKAm15D0-OYcmbZ1kOi1-j8_3U2KSMgRZrZAWlohH-FPUqer7skvuAxpXagY70Bh_cPhEtKFgVHL4Uk-UCw2YADR35PkmYzfy8f6kbq3MmgpivYgGPkcIuFYn9CzRrc4Phv8HPKcxCUlQAC4lJVuHPVX33Jwdjw=="
+      }
+     ]
+    },
+    {
+     "product": "Claude",
+     "text": "Claude Design 独立站 12 月 14 日整合回主站，Apple Watch 语音全档位开放。",
+     "date": "2026-12-02",
+     "sources": [
+      {
+       "name": "Claude Help Center",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyQKvZ5kEz1sRcc_bo2_eeQ65BzvpNtZOCwYSkKMh1W8kGOsfNscvJxahpPeZoqVOjE2acDHQAcCl7HQHfVVkAZTYu1EQpsGNceOfKT-gZS1dSxIQAnqoIKD80Kyg9p5UQpnuIdhMBdl3R8t8UF_SGNpo8a-SNdtNwqYfxLVRbv_gy14QQCGA-2ddQWSTtHDK8yA=="
+      },
+      {
+       "name": "Claude Help Center",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkrWHfk4RxhEwhAPSCT_eV3MSzX4JCG0sZZaZXkgt3OLViNXRiMm9UkODgye8C89MwaypGlpUZOlNPLcoogZCkZCES3d376SW6QdFM8GRgcMqMmYSdp0SFKnIcPsKo9PygdmasDdLNU3C8FE4mztsaoeoL"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "specials": [],
+ "models": []
+}

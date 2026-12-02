@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:18:22+00:00",
+ "generatedAt": "2026-12-02T18:01:06+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -429,6 +429,27 @@
    "date": "2026-12-01",
    "headline": "Anthropic 推迟新模型训练六周",
    "updatedAt": "2026-12-01T19:14:05+08:00",
+   "count": 10,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "AWS re:Invent 2026",
+   "updatedAt": "2026-12-03T01:53:08+08:00",
+   "count": 0,
+   "specials": [
+    {
+     "slug": "aws-reinvent-2026",
+     "title": "AWS re:Invent 2026"
+    }
+   ],
+   "models": []
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "ChatGPT Plus 开放 Dots",
+   "updatedAt": "2026-12-03T01:53:08+08:00",
    "count": 10,
    "specials": [],
    "models": []

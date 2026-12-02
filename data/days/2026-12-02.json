@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-02",
+ "issues": [],
+ "specials": [
+  {
+   "slug": "aws-reinvent-2026",
+   "date": "2026-12-02",
+   "title": "AWS re:Invent 2026",
+   "org": "AWS",
+   "cat": "product",
+   "eventTime": "北京时间 12/2 00:30",
+   "createdAt": "2026-12-03T01:53:08+08:00",
+   "summary": "AWS 发布首个开放权重模型 Ergo 与芯片 Trainium3SR，推出治理工具 Greenlight，首次将 Claude 与 OpenAI 引入企业本地机房。",
+   "highlights": [
+    {
+     "title": "发布 1.1 万亿参数开放权重模型 Amazon Ergo",
+     "body": "AWS 推出首个自研开放权重推理模型 Amazon Ergo，专攻软件工程与长程智能体任务，权重已上线 Hugging Face 并支持 vLLM、SGLang、Claude Code 与 Codex 等工具。该模型在 Trainium3 上标准生成速度超 400 token/秒，开启 Turbo 模式配合新推理系统可达 2200 token/秒，主打极速与低任务成本；其在 Artificial Analysis 综合指数首测得分为 38，尚未跻身综合前五。",
+     "score": 8
+    },
+    {
+     "title": "推出 Trainium3SR，预告 Trainium4",
+     "body": "AWS 发布基于专用 SRAM 的推理加速芯片与服务器系统 Trainium3SR，与 Trainium3 组成预填充与生成分离式推理架构，可将输出吞吐提升近五倍。AWS 同时确认下一代 Trainium4 UltraServers 将于 2027 年下半年投产，并宣布英伟达 Vera Rubin 正式登陆 Amazon EC2，计划未来两年再部署 200 万颗英伟达 GPU。",
+     "score": 8
+    },
+    {
+     "title": "Claude 与 OpenAI 模型首次进入本地机房",
+     "body": "AWS 同步深化与 Anthropic 及 OpenAI 合作，通过私有云形态的 AWS AI Factories 与 Bedrock 首次允许高合规企业将 Claude 及 OpenAI 模型部署至自有本地数据中心。OpenAI 还在 Bedrock 上线网络安全模型 GPT-6 Cyber（经由 Daybreak Red）与 GPT-6 Sol/Luna，面向符合条件的客户提供最高 2500 万美元 AWS 抵用金，并开启 Bedrock Managed Agents for OpenAI 公测。",
+     "score": 8
+    },
+    {
+     "title": "推出智能体治理引擎 Greenlight 与专属身份认证",
+     "body": "针对企业普遍将员工个人凭证直接交给智能体带来的越权与审计隐患，AWS 发布 IAM for Agents 预览版，为每个智能体分配可核验的短期独立身份。配套发布的 AWS Greenlight 则将自动化推理规则引擎置于智能体外部，从底层强制约束操作边界，防止智能体绕过权限规范。",
+     "score": 7
+    },
+    {
+     "title": "上线 Bedrock 预算路由与 AWS Context",
+     "body": "Amazon Bedrock Gateway 支持按用户或团队在请求到达模型前强制执行美元预算上限，新增智能路由可按任务难度匹配模型，早期测试最高降本 50%。AWS 另发布 AWS Context，统一连接企业数据表、文档与 SaaS 应用构建受权限管控的上下文图谱，确保智能体回答可溯源且不越权。",
+     "score": 7
+    }
+   ],
+   "forYou": [
+    "开发者可直接从 Hugging Face 下载 Amazon Ergo 权重，或在 Claude Code、Codex、Kiro 中接入体验高吞吐编码代理。",
+    "对隐私和合规有刚需的企业首次可在自有本地数据中心运行 Claude 与 OpenAI 前沿模型，并借 Bedrock 智能路由压缩调用成本。"
+   ],
+   "availability": [
+    "Amazon Ergo 已在 Hugging Face 与 Amazon Bedrock 上线；2200 token/秒的 Turbo 模式处于受限预览，定价待定。",
+    "OpenAI 网络安全模型抵用金最高 2500 万美元，Bedrock Managed Agents for OpenAI 与 IAM for Agents 已开放预览。",
+    "Trainium4 UltraServers 预计于 2027 年下半年投入生产。"
+   ],
+   "sources": [
+    {
+     "name": "Amazon News（Amazon Ergo）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF73L9X9n32IoXJOHspDMB4cwtfWLib6_hYBJTj-O3C5X2Byuw8D1stDHuzhi6FuRYp3f8b6NVYXhYkPkQk-gf9GdTZZUDf_NiGNO3Fsfxfv6Atnlgh60-Zthi1bqI="
+    },
+    {
+     "name": "AWS News Blog",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQelEow3MnIHVNVTrJ56f04XlYrKfyvWtlAvAA7ss7zD3lKVwGWoDHbFqQjpfSm_LIIUsqKMQEH41n7_uWYj9J6ll3DwXadlmfl9Rvn_bquvkqNrUbiH4-_xfVKuZhRjwUNiJJtO8JHIgvGkIm_I2LB8wXiLJHGJ5Yy9pL"
+    },
+    {
+     "name": "Amazon News（OpenAI 合作）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqNlBRD1ZlChidF0lZJQgDQaV9Ov1KB7bORGUZksxKcXPHkHVkI3aCxHoXuDB2k-1FEEI0qrNwzVluDYndAutgiSn0ZkOhwCH3xub2H8LYGyTh7spoGrsLtlRQR7T_pomE6GVfmeapHf8EP_1bTFs8rhPF-MdFYYaKmsxiCnOa"
+    },
+    {
+     "name": "Amazon News（Bedrock Gateway）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBYpqFU0xBFjJWX8KYTpnL3gYrL9mgmFxlgJlsdSNkMJgi91Vd6-obyXmKIjFylxkGeS9hAGrTKvcW9VW_MSylDGoCDP4Umf8PHgRuLQv5632sp2g5PUbwB2p_VBexfVu5C_tJG9GPMV74lWx-_7DXVRU1ZS1NBmiiimPqf0ZOFtiDe9HeGsMAM7Di8eEwH2o="
+    },
+    {
+     "name": "TechCrunch（Claude 本地部署）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6v6okOqnJxPfr_bOp39fdkLxRmXyWvKszX2AglMJTWj0Fp8XX5geFo8jTfyESeAm8dBlT4-twYwfryO5L8d8Sh1OnPoDxNp2sV_JTQ0yDedGxuwzWeZ83Vo2oszYsSThWznim7ePW9EYrO5FDOAHmfFgY0L4t7Ugv0020zEHG7LY_zsfQcGRESnv-lyaD_Fdl4PtldzTZYFAg1RVVzoJ2"
+    },
+    {
+     "name": "Forbes",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIipmGkrV9rbk66gVb1vbZfc9gHpGOIP_COoECOXEDoX6BNCjF6fNyD8yC4F36VCq3eQJq_zxLj8rlsMxEOTz1Z_PCdiqCeUPIYWmzw5bzjeaFDMbAVq79znuL0BlLN3Wp4WYbMAmNI6Wi580edWc0eZc5xzN17DdAcsruSuWvOIfJKM7SAM9rcmr2dyeLb1E2YwGvq3o2Gc3ecIq0sf9SHHfOHbXFmWNVZaEtEQ=="
+    },
+    {
+     "name": "CRN",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUBhoPmRatVUXzaEur56qoplf3FgvOMhQFt4CEH6WTlaW-yjFLFjWm3ElMrgGxzbvgBezCSdxLnPtnJ_VooLWYlES6ltwMzatY8fed2MUN-Gd2FnCv8WuQx2V1xtw1cyRUAu-zWfOhH0y0BNU20AmpsSkJMpy7bD71CpjVwvBOr6SGwbzfV_7Kw-Unlbn1TZBPQSTt1z_wKw=="
+    }
+   ]
+  }
+ ],
+ "models": []
+}

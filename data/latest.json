@@ -1,37 +1,37 @@
 {
- "date": "2026-12-01",
- "headline": "Anthropic 推迟新模型训练六周",
- "updatedAt": "2026-12-01T19:14:05+08:00",
+ "date": "2026-12-03",
+ "headline": "ChatGPT Plus 开放 Dots",
+ "updatedAt": "2026-12-03T01:53:08+08:00",
  "count": 10,
  "lead": {
-  "cat": "policy",
-  "title": "Anthropic 推迟新模型训练，OpenAI 呼吁设限",
-  "summary": "Anthropic 推迟下代模型训练六周，OpenAI 同期呼吁设能力上限。"
+  "cat": "product",
+  "title": "OpenAI 向 Plus 及欧洲用户开放 Dots",
+  "summary": "OpenAI 将主动式助手 Dots 开放至全球 Plus 及欧洲用户。"
  },
  "items": [
   {
-   "cat": "research",
-   "title": "新进展：Claude 发现后量子加密理论弱点，暂无威胁",
-   "tier": "must"
-  },
-  {
-   "cat": "product",
-   "title": "英伟达与 SpaceX 推太空算力，联手 Cerebras",
+   "cat": "model",
+   "title": "谷歌发布 Gemini 4 Live 与实时翻译模型",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "新进展：Megaspeed 涉 133 亿美元英伟达交易",
+   "title": "新进展：黄仁勋国会作证近 12 小时，承认芯片外流",
+   "tier": "must"
+  },
+  {
+   "cat": "biz",
+   "title": "Jeff Dean 创业公司获 12 亿美元种子轮",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "教育部印发中小学 AI 素养框架，纳入质量与综合评价",
+   "title": "Instagram 禁止推荐未标注逼真 AI 内容",
    "tier": "brief"
   },
   {
    "cat": "policy",
-   "title": "美国 SAT 主办方遭 AI 工具入侵，助学金系统下线",
+   "title": "微软发校园 AI 安全指南，美教师工会吁暂停前沿研发",
    "tier": "brief"
   }
  ]
