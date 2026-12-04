@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T18:01:06+00:00",
+ "generatedAt": "2026-12-04T04:59:55+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -450,6 +450,14 @@
    "date": "2026-12-03",
    "headline": "ChatGPT Plus 开放 Dots",
    "updatedAt": "2026-12-03T01:53:08+08:00",
+   "count": 10,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-04",
+   "headline": "美 NSA 与九巨头急催升级加密",
+   "updatedAt": "2026-12-04T12:55:58+08:00",
    "count": 10,
    "specials": [],
    "models": []

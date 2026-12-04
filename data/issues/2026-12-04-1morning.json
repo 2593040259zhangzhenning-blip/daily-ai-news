@@ -1,0 +1,325 @@
+{
+ "key": "2026-12-04-1morning",
+ "date": "2026-12-04",
+ "edition": "morning",
+ "createdAt": "2026-12-04T12:55:58+08:00",
+ "headline": "美 NSA 与九巨头急催升级加密",
+ "items": [
+  {
+   "cat": "policy",
+   "title": "美 NSA 与九大科技巨头急催迁移后量子加密",
+   "body": "美国国家安全局（NSA）联合白宫国家网络总监办公室及 CISA 发布警报，称前沿 AI 实验室私下披露了影响部分现役加密系统安全的新发现，虽暂未构成直接且广泛的威胁，但要求国家安全系统立即加速转向 NIST 后量子加密（PQC）标准。亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI 与甲骨文九家科技巨头随即发表罕见联合声明力挺加速迁移，Cloudflare 宣布将全面实现后量子加密的截止期从 2029 年大幅提前至 2027 年。另据《纽约时报》与《金融时报》报道，NSA 近日已要求 OpenAI 和 Anthropic 暂停密码学研究并将后续工作限制在与其密切协作的小型团队内；市场恐慌引发比特币跌破 5.1 万美元、加密总市值跌破 2 万亿美元，网络安全股则暴涨逾 13%。",
+   "score": 9,
+   "tier": "lead",
+   "summary": "AI 发现加密风险，美 NSA 与九大科技巨头急催加速后量子迁移。",
+   "sources": [
+    {
+     "name": "Anthropic 官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC-lsdyUD7lvfpB9uABGsI03XJSGVAsDSpJAtskHkYwzP5_3_0MOWpTZQ27KTuHLoaJlNlyMxTNHA24d9hvVkHmPiS_NdH9kXlPdaLCTOOA9bJVXmIt5n68CnjB93tw1IJOJAkYCCQjlgUcRg8rb7PJS-5IyQdrViHlFxj4g=="
+    },
+    {
+     "name": "OpenAI 官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQVHIo66XFBGukuxAkPtns-qPluTJJLflAXAy8Wh0j2P1DM_DzEI1iMA1hp4ePNn43ZTS89yNh6as5uyXGG2nh3OOfYaRRRxfveJlr9EtRzyhnBT1roOI57ddf7QGSYmPK-IiCiTtqFeNfGR00SFwpMlblFn2u7dAN"
+    },
+    {
+     "name": "Cloudflare 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFryj1WMMIf4NBGnzQutpxlrQZ_Qm0UlpEOVpXAPmsJPx8xx3EnPYMVAQShyIYk42qxTtUC_Rb_6zz2_srCM6p1Yx3CKlzble3QAfkTH7CB6FF-rREkUqvwsK37MTDXjwZ-2BkFqik="
+    },
+    {
+     "name": "CNN",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9NxeEkz0ZUCXqqYXpq7a75bvmw12MGluEYbmGyUDHa2xgJGU1-cPEinhtWkfzPntOj_qM1AxfwDwRwk9AkuPMeMJ_ZefN8s9diu5r_g9Xb0O-qWZ4z7VYVQ_Y42hTW3I1HcCswIBvEfzIFk-6KjeZHrL9Mx-RQeaAamleW5NbWDCaRRbstjN37Kn8"
+    },
+    {
+     "name": "MLQ.ai（引述 NYT/FT）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVd3MoAH3ksMb8Pm9n-LS_7hrT6Ax_nwYYEJoS1FKuVlbQ73OrCAnjLSxej_NHyKdEz5OArFCdK3yHvrVSLss3HZmUCdLFeIc_MZGxjC1ObltbasNXJF5uWnlnxDzxD3oOB_TMgm2i3g8s_PUSQXDm4_8PVPklJnkR6n-syQr_zJ39rRf6boHPPUrk8dupjvgqjn8="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "新进展：黄仁勋参议院作证遭拷问，国会拟传唤美商务部长",
+   "body": "美东 12 月 3 日，英伟达 CEO 黄仁勋出席美国参议院银行委员会公开听证会，首次就 AI 芯片外流风波及与新加坡云商 Megaspeed 前高管 Alice Huang 的绯闻接受两党议员近四小时公开质询。黄仁勋坦言直到近期才看清英伟达在地缘政治中的处境，承认与 Alice Huang 的婚外情持续至 2025 年底或 2026 年初且未向董事会及政府申报，尽管承认芯片可能随整机流入中国，但仍坚称不信 Megaspeed 违规转移芯片。会后，参议院银行委员会授权在必要时向商务部长卢特尼克发出传票以防其缺席 12 月 17 日作证，总统特朗普同日在社交平台表态支持对英伟达展开严格且简明的调查。",
+   "score": 8,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "美国参议院银行委员会",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1ADTDBpET_DQSjnqeyL_qM6hh6gxrPZr7H9kbk-vyPqBrCm8Dny4eP8rLivzMB5Rweyfd1gca-q7PFoZbHaDuUbJCUUQ8bLqrZFolZa6NEfoH4RyEuWxPJy2Aglpsu_VBIoaRtNaDodqL4sS7F5aLzpVrGwE="
+    },
+    {
+     "name": "CBS News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK4lbuPv8TkBSNVVZMGG_1z1FF2RzMaU-lnUw62GfJY0fUW6Tt8_hhbJTK6XQvtpi8qiZzkVXdxLLDu7cvFnGNNo7bWZ3GJWvuP1of5nwTLXV4cVp7I638dMUbAbfkRTGmeA2_-gnRX5gyLU-pu24ZYGxn5oYlQLURNn85gXTtvpsH0S4jBNvx7CwuBeKXozQkEHVkrOPj"
+    },
+    {
+     "name": "PBS News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxMhijrxdEAjBB_JR-git5sAXIqsguR07LpdioYsSw39nF42bjmU-NJvpyFdd1NqCNPTubyq_Gg7lQEgb0sATufHcwsOmPr-kWCsp-6_kPLk3a_xaA0I6Im8SSiXYL-pBkjdlm_yfXtfJ31L0Go88tSoqmjOYJjBBlwlbxys28tGICAoD11R2hKhFsIAueknNsA8mKYmc="
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHxXyh-Shf4yjvFk-d7apb9pEXj9CrpOH4T_GdQkVBb9BPxrM7gMt3rnTbS06cz3Hjab9xtGtRrZkZnqqkz7cyi5EUXYg_QOwfXPDT722sM_kubywKRv_w-53bQLQekZtL41G53lwuHBTlBFVBFp36hA6ebCpvrYmY2ieHaHwHtzdq7gDYqMPZbYwK93_K00pa8-Fo6nnjNfnT-2o8"
+    }
+   ]
+  },
+  {
+   "cat": "china",
+   "title": "DeepSeek 设三档安全红线，称顶尖模型或不再开源",
+   "body": "DeepSeek 于 12 月 3 日在官网发布《DeepSeek AI 系统性风险管理政策摘要》，首次披露 L1 至 L3 三级开源风控体系及由至少七人组成的 AI 科技伦理委员会。新规明确，当模型在网络攻击、生化威胁、有害操纵或失控四大风险领域达到或超越全球前沿闭源系统（L3）时，除非经内部记录证实具备充分安全裕度，否则不得开放权重下载，且拟开源模型必须关闭服务端护栏进行裸模型独立评测。尽管 DeepSeek 重申坚持开源权重路线且未宣布现役模型闭源，但路透社指出，此举标志着中国头部开源实验室首次正式确立安全底线可优先于全面开源的原则。",
+   "score": 8,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRSgiHeoybITFHkk4bKa7bcFrgLn8raeqUaNxTvKK6DMt3WDmetXSbJRIDGGueM9cEaSEbgsCDlbiuxtAEhMTbqkp6cswc4-vv06pWaM527hvZ62VE8WSEIwkNGIpMUUjYX7WHbVWKis096q6hbW03bRJDfFZC1WCiUbX2aAjzXtkJG1D7t2s98O51pczdW7v8paRAyCHux1b2vR371A6DcQdtF2er9qriQ5Mz3eg="
+    },
+    {
+     "name": "36氪（智东西）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp72VuP2Q4EePzA_BOJ6mun3L3niFOfF34sc-enpNcvR3l51xsPm10AS43UzeLCS5CqqADQ-RYlhSY2jVlqteULZMQ-IhoDHAGy0ujyqjt134tkjaCJSylNJS85g=="
+    },
+    {
+     "name": "36氪",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG33KylpJPYEs4LYOFznzWXlngqRhEHEbN2UvssYcPSwd62DalqwESmbq2BvrK-JcPYFPvK3pjRVUJGDCz4NfV4y_GGL72DQi_kFE20I7Q0Aiu5JMuYb4JJ_j5d"
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "Meta 口袋 AI 硬件 Muse Charm 开售，初期热销",
+   "body": "Meta 于 12 月 3 日宣布其专为个人 AI 智能体 Muse 打造的独立口袋设备 Muse Charm 正式登陆 Meta Lab 线下门店，售价 299 美元且首批限量发售。该挂件式设备配有 2 英寸 OLED 触屏、前后双摄、指纹解锁与约 24 小时续航，内置 Verizon 提供的 12 个月免费 5G 网络，可脱离手机直接语音委托订票、比价与行程管理，线上甚至需由用户对话指示 Muse 智能体代购。据 9to5Google 等报道，Muse Charm 发售初期需求超出 Meta CTO Andrew Bosworth 预期，正促使公司重新评估智能手机与智能手表等新硬件路线。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "Meta Newsroom",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM8PZnvqyTHAjjannA_5AV0eOeIv-ez0bz4DyttFVOEH90QSHDQ3wXE4zwUvLWgYQMKdG7jY1R6wxnUSccIm-pWBAERspnUi3gXq2hhHHdnjxMqOipjoKW3sf1rDaStlGi7t0mZR1Bo_TqCf7t1tqSzwIx6M1zksKxydc8GkOwKWUbckolzh9tOJBUIRA5NRvXG_ByZA=="
+    },
+    {
+     "name": "Verizon 官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7oEcLXNH1q0GC0AnVzugTpQKCRzy9JVMYtEp6AJiwk2ATL5w2TXGajhaDKUANkZlE83ml24mq_ta9pu7ZzF63fdjKH8cZAUIbSULXaQmgxFko1Po6tX_ROERLVD3Pc3W9sYIVRkBd1gCoYq_hvCOgzcdTcVU4TLDID_tM024="
+    },
+    {
+     "name": "9to5Google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETGAZTKLXJaFVK4OYdXurpQ740Hje-9hWB1lFClTm4Uo_7s5qlooRPP5S9_QUk2Uh_o4uCIBnf_m2ZbLVvPuu71bYPqEJozcmcQGsCf22DwvRNSa0b-yF_fmIgsb6Cb0bDEldNABO2-XZWxILJ4n6KKMBOsaDvUTq1O-3yfzBlGnKIyfgAqvXbIp2d__HzJpScQpf3tKq474X2W5WsIZwJDqRLShmGudMk6xFvomSbZy_Ynlg8wqPhXJKd8BE="
+    }
+   ]
+  },
+  {
+   "cat": "china",
+   "title": "MiniMax 发 2.74 万亿参数 M4，适配国产算力",
+   "body": "上海 AI 企业 MiniMax 于 12 月 3 日发布原生多模态 MoE 旗舰模型 MiniMax M4，总参数达 2.74 万亿、激活参数 660 亿并支持百万上下文窗口，系美国 11 月收紧远程算力管制后国内首款发布的新一代万亿级通用模型。M4 即日起上线 API 及编程订阅，每百万输入与输出定价分别为 0.80 与 3.10 美元，并计划在安全评估完成后数周内开源权重。官方技术报告显示，该模型通过软硬件协同深度适配非英伟达国产芯片，在 30 项评测中有 27 项刷新开源权重成绩，尤其在金融、设计与前端开发任务上逼近顶级闭源模型。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "MiniMax 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK0E95uU7krdoq9ff0M-Yx1s3PpJvo1LFFRfIBepXeiW078Oogyk64GykXzdVhgJoJZ20RBWPGCcRgosfHdWpDTE4FTHPWJKJLqzri1eh0f4unYQ=="
+    },
+    {
+     "name": "VentureBeat",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX7ljSWgq11GId3htoiyEaamMcgmNZisiYAB8j0-8qxnTT1F7Haj9Nmf77gelmPgngLoTpE_1P3Tk9xncTiFh7DlARQgcS2yshmS8DipEZqqDT0diI5u0zjcTgRYrnzIqB2s2RzZXVAbMlanhlzoF0n_eoIj-4knPlaOH1ocGbcgebsD2VZaDdgcvUxeaYAA6L-EeYiynLu358ER675y39TaUlsQ1d3O7RkwDns__1Ix2I6kXwrP057A=="
+    },
+    {
+     "name": "36氪（爱范儿）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjVKNKAu3GjI6cFjT2_48aC41wkNjpkCf2w_rI9_3zv9nHYVQQixR-gHfN2y71TajX01aIBxlRrQx3Lx9uiV5Qun-AE2H47xrFc-h6jZgqAbuWZvVI4njYsow="
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "title": "DeepMind 称 Gemini 4 破 42 年数论题",
+   "body": "Google DeepMind 与康考迪亚大学数学家 Carlo Pagano 在 GitHub 的 superhuman 仓库上传两篇共 261 页预印本，宣称攻克了 1984 年提出的科恩—伦斯特拉（Cohen-Lenstra）虚二次域类群 5-挠猜想，并给出 3-挠二阶矩的新界。论证由基于内部 Gemini 4 模型的多智能体系统 Cogentic 在 Pagano 引导下完成，团队宣称核心定理已通过无自定义公理的 Lean 4 形式化检验。不过截至 12 月 3 日，对应的 Lean 4 校验代码尚未公开且论文未经同行评议，外部数学家暂无法独立核实证明有效性。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErbAi48AnmlRjgR6SXypG8y1e89olaOO084D0-xvUNGav8703CxDsm3LnHD2hcRWcJZppoZ1VJTG_PMR-bjlD6EEKcF_4DO-3K2EFv9YjU_1x5-8NfCZpbQq5wB5PDDTSAz0UayyD8Dysv6OwayaZxGKw8-ppighqtKK8nvAZnWODyjg=="
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTQq6jvI6fw1zCTKyDDVES6L3CdF2XLcJdZ4Me2fD6JrEIxPPApUm70zKjTl-jEbkWCUOhBtpMJ7f52vPhS5dTA1ZkG5U5wmRQVEfbLdniYXZStNJhfH6Yo1QVHF_rcabyhSnlqFS1Bc2eAHD8WCh91HIkFu4PAGjqxqyeousWY7VFFRyUnchtYD_YTDg="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "AI 推理商 Baseten 融资 30 亿美元，估值翻倍",
+   "body": "据 TechCrunch 与彭博社 12 月 3 日报道，AI 推理基础设施初创公司 Baseten 宣布完成 30 亿美元 G 轮融资，由 Sands Capital 与 Altimeter Capital 联合领投，英伟达与 CapitalG 等参投，累计融资突破 50 亿美元。本轮融资分两笔交割，估值分别达 260 亿与 300 亿美元，较今年 6 月 F 轮的 130 亿美元翻倍、较今年 1 月暴涨六倍。Baseten 表示其年化经常性收入自 6 月以来已增长三倍，折射出企业大规模部署开源模型与智能体带动的推理算力热潮。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOQsmbgg7WwC_Mgs5LU1MUIJOOxOupiHIsUVzl_Y8vJ_Ea7eF9gW-0dOQksW_zQi12uhhMcggV3tAcEmG1qXsjHwnt-xUS43DRRugztc2Mv34i84L8662_UUMJYKnLkURErzLwjHwKuSxvYSSc2yqHjus6OrJyBhcTAN6Z-HWVQUvLC6ammskkQhTr5u0="
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI86kIS8ZHbS6KH72PsIeGA0SJmI4mRXuNevoh7o0fmrdvNnLdf-Ci3krZJ2uOaGqCkfwhZtOlySCdbyMYtgb-AXxj1OZZL2NP2bcCY2FMOLXtkhVju05p0BixeuQj7qccsQUEnVFEnHZiL2A6TQTE-YjahbpRBu11rD15MnhrxAdlY8E6d7g95oYrSKW5JY03rPR3_-LzO-jEIQZKSdKLcbkreHSdC8d19qo6GVaGb9a9aEIIc3WG8NTpvHBdZGgc_fK0MfU="
+    },
+    {
+     "name": "PYMNTS",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbVF6hs202Lv5twm5a4aJR-UB7lkrttpkJYufAehIdCWv3dar58ZrEqFULfWAPbnswhUnn5J-2u3m0JTc1QgP3YiRVza6F5qwE6cB9XPLSjNTaXWunIHM4So25boJp86vSGAqOvjEqBESzDJlgvsBtyESqGAI0f8ZVSQez4k8fdp9qGJDWeDUzHFPrd6rLpax8iLBIuOqHCA=="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "英内政部吊销白金汉郡新大学国际生担保资质",
+   "body": "据 The PIE News 12 月 3 日报道，英国内政部正式吊销白金汉郡新大学（Buckinghamshire New University）的国际学生签证担保资质，该校 2024/25 学年共招收 1530 名国际学生。内政部指出，该校最新年度基本合规评估中课程完成率仅为 73%，远低于合规收紧前 85% 的最低要求，且近期实地审查暴露其出勤监控与档案留存存在严重漏洞。官方强调在校国际生暂无需立即中断学业，已联合英国学生办公室（OfS）与其他高校组建专项工作组，协助受影响学生完成学业或转学。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "The PIE News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF3mHvtQUQ8pKkrHTya_L3rf8n2JEwlEROVr-ybocVXwwr2yEwO0a2uTcvoJdtu97GCDj3qWPvdNi8O3VkxqW1W0LL7QVyjr3AtDWIA47eqNROI1dn0MYgiFrkMUR-lqKs3Ccfn2j_ywaRHpciHnp6KTj6UxqaEK8giZYpJlRTsTJgD2bf8Un978DLo6zv2ndKweDbalgZoncrTeUscI2BFPM0oA=="
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "谷歌联手四所商学院，实测 AI 对教学的真实影响",
+   "body": "谷歌于 12 月 3 日联合加州大学伯克利分校 Haas、亚利桑那州立大学、美利坚大学与埃隆大学四所商学院，启动由教授主导的“教育 AI 观测站”，合计覆盖超 3.2 万名商科学生。四校将在核心课程中同步开展对照实验，以实证检验 AI 工具是否真正提升批判性思维与学习成效，而非仅帮学生更快完成作业，首批研究成果与教学实操指南预计 2027 年夏季发布。同日谷歌还发布了基于 Gemma 4 的开源医疗模型 MedGemma 2（含 26B MoE 与 E4B 两档），支持医院在完全离线环境下接入病历与临床指南。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "埃隆大学官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8dO9BGvPUshoR1JCDR3X7JdQHgyzIkCALwXlm5L9CRahlTOKUC8tl2GaRTkC-iWVyDZ3TPUV2HuLPTzGHw2zgCH-zjoNsuHHZjMILQ01XiCrQK2afCdw2U9GbE-21T0PaKARehHME93yrDVjX6lmGQojMv48EmFfFe_1ArtQ4FOAVl0XkHC_-yFfAtwVhBD9dNviYlFfHXbPj5PixprX7Fdpvlbglnj2Z3WFYJW0bEXgx61VdIzdqpnvVEPDVUuQDq4USUFm5a0LDW4L5poCglqw="
+    },
+    {
+     "name": "UC Berkeley Haas News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeq1mA6I3SAFGvxLN31x0i2qLN4gAik4wpMRoUPRZsqQmwMfgX0BOiLW8rXEauDl2e5Lj5hLfj-aoq9kQ_KF-n4Qzpwxc6jsRibRnhflGOC4-c-K7WCF0nZegIPmmf5poEL84="
+    },
+    {
+     "name": "Google 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhMxAJwDUmSXHdoPMIDHDyxXlsyaC9B_p_CNpCJD0kYEZLLx9SpshR25RLKKKbJI5HIUYKoOrX7HWGK6b8Kch3n71ifKMXWza1kuFgpherKr25mYwZB_MuHGiKtvTJvk3ci4c9eVhhRLIXTuYZyyuuvvBp_efNF_0="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "新进展：Character.AI 拍卖落槌，逾三千万美元售出",
+   "body": "处于破产重整中的聊天平台 Character.AI 公布 12 月 1 日法院监督拍卖结果：由投资机构 Octave 支持的 Smirks and Pangs Acquisition LLC 以总值逾 3200 万美元（含 2470 万美元现金）拍下其消费者平台、品牌、应用与 AI 模型，迪士尼另以 2000 万美元买下非独家永久技术许可。Character.AI 强调新买家将继续运营平台而非单纯收购数据，成年用户账号与聊天记录将随业务转移，所有 18 岁以下未成年人账号及数据不予移交。两笔交易仍待特拉华州破产法院 12 月 7 日至 8 日听证会批准，此前已有 42 州总检察长反对出售用户聊天数据。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Character.AI 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEghGmQ-pkdw_aoz8lCOEQ6e0Xr37Qem2dpEuCqqlt-JRv2qUtDmuq44qtcTzVmQAmyLr49E0YwgWWXapl4Y_EhOuoIefWQXy1i5cSYb0FeT2kBUlyvTtoZq1aTaHC75P3XV61rTJNan6azHlJwNJmVFwNDpFh1pCTHST_VrpGrRRCLoAqt4Bs_OCAE0K-xMMWzQaaICP7PgzOk"
+    },
+    {
+     "name": "Reuters（WMBD 转载）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgjd5h35GRvvxhevKmMUq4GA7vD71XbgHBRhTfRXKlkinnGerYfTZQ4RDzrTnSRj8RBvLlYXRBJVajZ5JTD1IIkeSef_KI4wVU_fDggYEZhxCqEgehR_IKXpn9MrzHNjdGSe0-BUBir5FKhfz84QRVd8LShJ4hgvzf6n0bJOao9q7cIG5JMJt6PlfuXgZyAYA8wTr57wM2Ho83pw=="
+    },
+    {
+     "name": "Forbes",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD-bu2rN7rVHm1TfeNnIjcWCLvhSNJKlyeMwxYGjnxPFQOHEfrE1n2tNt67V1az6IfJBXERix5UecnpxoiZLhQRC4Ocodx8WDR4RLPq-lVXeOVB2Mb3Z4Q_Px9VhwriRjW3rdD7NH5XB0_bt7jEZspkDQigQGzdQL9LSTXqErYuAKrg_1htwVcM7NxLJhhDJLmkd_x01bBosNHwAAYCcDzqJafTHasiFviYtEuwg=="
+    }
+   ]
+  }
+ ],
+ "scan": {
+  "checked": [
+   "OpenAI 官网与开发者文档",
+   "OpenAI Help Center（ChatGPT 发布说明）",
+   "OpenAI API 更新日志与弃用文档",
+   "Anthropic 官网与研究博客",
+   "Claude 发布说明与 Help Center",
+   "Google 官方博客",
+   "Google DeepMind 官网",
+   "Meta Newsroom 与 AI 博客",
+   "英伟达新闻中心与官方博客",
+   "Apple Newsroom",
+   "SpaceX 官网与发射日程",
+   "xAI / Grok 指南页",
+   "Mistral 官方博客与更新日志",
+   "Hugging Face 博客",
+   "Cloudflare 官方博客",
+   "Verizon 官网新闻稿",
+   "MiniMax 官方博客",
+   "Character.AI 官方博客",
+   "美国参议院银行委员会证词",
+   "英国签证与移民局（GOV.UK）",
+   "中华人民共和国教育部官网",
+   "中国教育报",
+   "埃隆大学官网与 UC Berkeley Haas News",
+   "多邻国博客与雅思官方搜索",
+   "X 官方账号搜索（site:x.com）",
+   "TechCrunch",
+   "The Verge",
+   "Ars Technica",
+   "Wired",
+   "MIT Technology Review",
+   "The Decoder",
+   "MacRumors",
+   "9to5Mac",
+   "9to5Google",
+   "Reuters",
+   "Bloomberg",
+   "Financial Times",
+   "CNN",
+   "CBS News",
+   "PBS News",
+   "AP News",
+   "TIME",
+   "Forbes",
+   "VentureBeat",
+   "PYMNTS",
+   "Crypto Briefing",
+   "MLQ.ai",
+   "量子位",
+   "36氪",
+   "EdSurge",
+   "Inside Higher Ed",
+   "The PIE News",
+   "ICEF Monitor",
+   "Techmeme",
+   "Hacker News",
+   "Artificial Analysis 排行榜"
+  ],
+  "candidates": 178
+ },
+ "watch": [
+  "英伟达出口风波后续：美参议院银行委员会已授权必要时传唤商务部长卢特尼克，后者暂定 12/17 作证",
+  "Character.AI 破产资产出售将于 12/7–8 迎来特拉华州破产法院听证；英国下议院要求 Anthropic 于 12/4 前交出未删节 METR 报告",
+  "MiniMax M4 与智谱 GLM-5.4 在 Artificial Analysis 综合指数的独立排名待出炉；SpaceX 猎鹰 9 号 NROL-132 与 MDA CHORUS 任务定于美西 12/4 发射"
+ ],
+ "updates": [
+  {
+   "product": "ChatGPT",
+   "text": "向美国用户推出税务体检功能估算退补税，并支持无需开启对话直接可视化编辑插件。",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "name": "OpenAI Help Center",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQjIxGSjaGhELdv4hlmnveW879_xb433dnXOJ-qP-ej2e5w3DtLF_i_CVXgrCvqCRjf9qvKsxgYJFrQf_RPDii2ajY1jG7W8JkEsNGRuUkhiJPZeycxK7b8vttS6B_Uhk09HjztjbpsmaziqNEiyPLe0vOEYjE"
+    }
+   ]
+  },
+  {
+   "product": "Claude",
+   "text": "科研工作台 Claude Science 整合进网页与桌面端，独立客户端将于 12 月 16 日关停。",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "name": "Anthropic 官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe00WGzpCTCpIpWe7QICumpAQZxtfaM5TnIZRofZtsLIAaGSLVIlTdWYgylnjOaJRXvM-1LJIyvrlQUdeBgKDf9qqHJkhXWcuR00Nb543w48Rf61FAZ-0P7PECER24MCcWa3sPBrPSkcUcSHqyObo="
+    },
+    {
+     "name": "Claude Changelog",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU4Ea2jsBYY67TXTNlm-ehUeZP_DitUn7nGlLvF1otUWdraR1PWIYmAY8wmYe_v03tS1_FYUdNdiBBuU-T8MU6wQ7M4dm2qdWER_IrePkLoih-x0wca1nXQNavIYoqxoTiztn8aNMVpbOPAtlhkGEQk_Wq"
+    }
+   ]
+  },
+  {
+   "product": "Claude Code",
+   "text": "个人档位将在 12 月 8 日于主站、17 日于 Claude Code 下架 Sonnet 4.6，建议切至 5.5。",
+   "date": "2026-12-03",
+   "sources": [
+    {
+     "name": "Claude Help Center",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA2jx1YFLAgmGfoN-Up6Oak4W6yENinpynTS2xrhq6IwYTCJttIzKrpNBFeJJujP6ycgIsry45e281EkPOQuEHUFk9Fu67QZF2EaNBlgXnzG9mxRDLase41oaHyu4GYOtuomOyIUQlKVEst5EIT1-3UuC5yKj5E7NA-vdeGU1fHWZrbBkJvElwN7nVaR0OcqFj0IBSKwyzTR_nFa6yXUuxIz7fwg=="
+    }
+   ]
+  }
+ ]
+}
