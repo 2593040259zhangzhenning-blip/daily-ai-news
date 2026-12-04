@@ -50,7 +50,10 @@ ITEM_SCHEMA = object_schema({
     "sources": SOURCES_SCHEMA,
 }, "cat", "title", "body", "score", "tier", "sources")
 UPDATE_SCHEMA = object_schema({
-    "product": STRING, "text": STRING, "date": STRING, "sources": SOURCES_SCHEMA,
+    "product": {"type": "string", "description": "产品名，14 字以内，如 ChatGPT、Codex、Claude Code、Claude"},
+    "text": {"type": "string", "description": "一句话描述用户可直接感知的能力变化，严格控制在 60 字以内"},
+    "date": {"type": "string", "description": "可选，官方发布日期，格式为 YYYY-MM-DD"},
+    "sources": SOURCES_SCHEMA,
 }, "product", "text", "sources")
 ISSUE_SCHEMA = object_schema({
     "key": STRING, "date": STRING, "edition": {"type": "string", "enum": ["morning", "evening"]},
@@ -58,7 +61,7 @@ ISSUE_SCHEMA = object_schema({
     "items": {"type": "array", "minItems": 1, "items": ITEM_SCHEMA},
     "scan": object_schema({"checked": STRINGS, "candidates": INTEGER}, "checked", "candidates"),
     "watch": STRINGS,
-    "updates": {"type": "array", "items": UPDATE_SCHEMA},
+    "updates": {"type": "array", "items": UPDATE_SCHEMA, "description": "可选数组，最多 8 条，没有合适更新时省略"},
 }, "key", "date", "edition", "createdAt", "headline", "items", "scan")
 SPECIAL_SCHEMA = object_schema({
     "slug": STRING, "date": STRING, "title": STRING, "org": STRING, "cat": CATEGORY,
@@ -245,6 +248,10 @@ issue 格式如下，createdAt 统一用 {now.isoformat(timespec='seconds')}。
   ],
   "scan": {{"checked": ["实查信源"], "candidates": 1}}, "watch": ["可省略，1–3 条"]
 }}
+updates 是可选数组，最多 8 条。没有合适更新时省略。只收 Claude / Claude Code、ChatGPT / Codex 用户能直接感知的能力变化。
+省略后端和工程细节，已写入新闻的更新不再重复收录。
+每条的 product 是产品名，14 字以内。text 用一句话写清变化，严格控制在 60 字以内。
+date 可省略，填写时使用官方发布日期（YYYY-MM-DD）。sources 必须是非空数组，至少包含一个官方来源。
 每条新闻及每张卡片必须有非空 sources 数组。每个来源都写 name（信源名）和 url（实际查到的 HTTP(S) 链接）。
 使用 Google Search 支持该内容的页面，优先官方一手出处。sources.url 使用与工具引用相同的地址。
 可附 citationTitle 写引用原始标题，供链接校验。

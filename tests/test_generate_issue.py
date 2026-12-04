@@ -99,7 +99,20 @@ class SchemaTests(unittest.TestCase):
         self.assertEqual(model_fields["board"]["required"], ["source", "asof", "rows"])
         self.assertEqual(model_fields["board"]["properties"]["rows"]["items"]["required"], ["name", "score"])
         self.assertEqual(model_fields["use"]["items"]["required"], ["where", "value"])
-        for record in (item, special_schema, model_schema, fields["updates"]["items"]):
+        updates = fields["updates"]
+        self.assertNotIn("updates", issue_schema["required"])
+        self.assertEqual(updates["type"], "array")
+        self.assertIn("最多 8 条", updates["description"])
+        self.assertNotIn("maxItems", updates)
+        update = updates["items"]
+        self.assertEqual(update["required"], ["product", "text", "sources"])
+        for field, constraint in (("product", "14 字以内"), ("text", "60 字以内"), ("date", "YYYY-MM-DD")):
+            with self.subTest(field=field):
+                prop = update["properties"][field]
+                self.assertEqual(prop["type"], "string")
+                self.assertIn(constraint, prop["description"])
+                self.assertNotIn("maxLength", prop)
+        for record in (item, special_schema, model_schema, update):
             with self.subTest(required=record["required"]):
                 source_array = record["properties"]["sources"]
                 self.assertEqual(source_array["minItems"], 1)
@@ -131,6 +144,13 @@ class GenerationTests(unittest.TestCase):
 
     def save_morning(self):
         signal.write_json(self.folder / "data" / "issues" / f"{MORNING}.json", issue())
+
+    def test_prompt_includes_updates_limits(self):
+        args = signal.arguments(["--edition", "morning"])
+        prompt = signal.build_prompt(args, DAY, "morning", NOW)
+        self.assertIn("updates 是可选数组，最多 8 条。没有合适更新时省略", prompt)
+        self.assertIn("product 是产品名，14 字以内", prompt)
+        self.assertIn("text 用一句话写清变化，严格控制在 60 字以内", prompt)
 
     def test_existing_requested_issue_skips_without_sdk(self):
         self.save_morning()

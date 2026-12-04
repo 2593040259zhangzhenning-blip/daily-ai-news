@@ -1,5 +1,5 @@
 # 让网站跟上仓库。网站是从 gh-pages 分支发布的：每次 main 有新推送，
-# 就把 gh-pages 同步到 main 并重新发布；另外每 15 分钟检查一次作为兜底。
+# 就把 gh-pages 同步到 main；另外每 15 分钟检查一次构建状态作为兜底。
 name: 发布网站
 on:
   push:
@@ -21,14 +21,31 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: 把 gh-pages 同步到 main
-        run: git push --force origin HEAD:refs/heads/gh-pages
-      - name: 网站落后时重新发布
+      - name: 同步 gh-pages 并检查 Pages 构建
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
-          head=$(git rev-parse HEAD)
-          built=$(gh api "repos/$REPO/pages/builds/latest" --jq .commit 2>/dev/null || echo none)
-          echo "仓库最新 $head，网站当前 $built"
-          if [ "$head" != "$built" ]; then gh api -X POST "repos/$REPO/pages/builds" --jq .status; else echo "网站已是最新"; fi
+          git fetch --no-tags origin main
+          head=$(git rev-parse FETCH_HEAD)
+          pages_head=$(git ls-remote origin refs/heads/gh-pages | cut -f1)
+          if [ "$head" != "$pages_head" ]; then
+            if [ -n "$pages_head" ]; then
+              git push --force-with-lease="refs/heads/gh-pages:$pages_head" origin "$head:refs/heads/gh-pages"
+            else
+              git push origin "$head:refs/heads/gh-pages"
+            fi
+            echo '已推送 gh-pages，交由 GitHub Pages 自动触发构建。'
+            exit 0
+          fi
+
+          latest=$(gh api "repos/$REPO/pages/builds/latest" --jq '"\(.commit // "") \(.status // "")"' 2>/dev/null) || latest=
+          built=${latest%% *}
+          status=${latest#* }
+          echo "main=$head，Pages 构建 commit=$built，status=$status"
+          if [ "$head" != "$built" ] && [ "$status" != building ] && [ "$status" != queued ]; then
+            gh api -X POST "repos/$REPO/pages/builds" --jq .status
+          else
+            echo '无需重复触发 Pages 构建。'
+          fi

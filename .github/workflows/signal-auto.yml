@@ -3,6 +3,9 @@ name: Signal 自动发刊
 on:
   schedule:
     - cron: "50 22 * * *" # 北京时间 06:50
+    # generate_issue.py 通过 --exists 检查当天早刊，已发刊就跳过生成，避免重复发刊和消耗 Gemini 额度。
+    - cron: "23 0 * * *" # 北京时间 08:23，兜底 1
+    - cron: "11 3 * * *" # 北京时间 11:11，兜底 2
   workflow_dispatch:
     inputs:
       edition:
@@ -43,6 +46,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -70,13 +74,25 @@ jobs:
         env:
           SUBJECT: ${{ steps.issue.outputs.subject }}
         run: |
-          git add -- data/
-          if git diff --cached --quiet -- data/; then
+          git add -- data/ ':!data/inbox' ':!data/reviews'
+          if git diff --cached --quiet; then
             exit 0
           fi
-          git -c user.name='Signal Bot' -c user.email='signal-bot@users.noreply.github.com' commit -m "$SUBJECT"
-          git push origin HEAD:refs/heads/main
-          echo 'published=true' >> "$GITHUB_OUTPUT"
+          git config user.name 'Signal Bot'
+          git config user.email 'signal-bot@users.noreply.github.com'
+          git commit -m "$SUBJECT"
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:refs/heads/main; then
+              echo 'published=true' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            if [ "$attempt" -lt 5 ]; then
+              sleep 5
+            fi
+          done
+          echo '发刊数据推送失败，已尝试 5 次。' >&2
+          exit 1
 
   refresh-pages:
     needs: generate
@@ -91,7 +107,8 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: 同步 gh-pages 并立即请求发布
+      - name: 同步 gh-pages 并检查 Pages 构建
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
@@ -99,8 +116,25 @@ jobs:
           git fetch --no-tags origin main
           head=$(git rev-parse FETCH_HEAD)
           pages_head=$(git ls-remote origin refs/heads/gh-pages | cut -f1)
-          git push --force-with-lease="refs/heads/gh-pages:$pages_head" origin "$head:refs/heads/gh-pages"
-          gh api -X POST "repos/$REPO/pages/builds" --jq .status
+          if [ "$head" != "$pages_head" ]; then
+            if [ -n "$pages_head" ]; then
+              git push --force-with-lease="refs/heads/gh-pages:$pages_head" origin "$head:refs/heads/gh-pages"
+            else
+              git push origin "$head:refs/heads/gh-pages"
+            fi
+            echo '已推送 gh-pages，交由 GitHub Pages 自动触发构建。'
+            exit 0
+          fi
+
+          latest=$(gh api "repos/$REPO/pages/builds/latest" --jq '"\(.commit // "") \(.status // "")"' 2>/dev/null) || latest=
+          built=${latest%% *}
+          status=${latest#* }
+          echo "main=$head，Pages 构建 commit=$built，status=$status"
+          if [ "$head" != "$built" ] && [ "$status" != building ] && [ "$status" != queued ]; then
+            gh api -X POST "repos/$REPO/pages/builds" --jq .status
+          else
+            echo '无需重复触发 Pages 构建。'
+          fi
       - name: 发送发刊通知
         env:
           NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
