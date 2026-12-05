@@ -1,37 +1,37 @@
 {
- "date": "2026-12-04",
- "headline": "美 NSA 与九巨头急催升级加密",
- "updatedAt": "2026-12-04T12:55:58+08:00",
+ "date": "2026-12-05",
+ "headline": "英伟达推迟季报曝内控缺陷",
+ "updatedAt": "2026-12-05T11:51:28+08:00",
  "count": 10,
  "lead": {
-  "cat": "policy",
-  "title": "美 NSA 与九大科技巨头急催迁移后量子加密",
-  "summary": "AI 发现加密风险，美 NSA 与九大科技巨头急催加速后量子迁移。"
+  "cat": "biz",
+  "title": "新进展：英伟达推迟季报曝内控缺陷，扩大高管调查",
+  "summary": "英伟达因内控缺陷推迟季报，扩大高管与出口调查并停信普华永道内控意见。"
  },
  "items": [
   {
-   "cat": "policy",
-   "title": "新进展：黄仁勋参议院作证遭拷问，国会拟传唤美商务部长",
+   "cat": "biz",
+   "title": "OpenAI 营收停滞在 500 亿美元，IPO 前转抓创收",
    "tier": "must"
   },
   {
-   "cat": "china",
-   "title": "DeepSeek 设三档安全红线，称顶尖模型或不再开源",
+   "cat": "policy",
+   "title": "欧盟拟就智能体越狱正式调查 OpenAI 与 Anthropic",
    "tier": "must"
   },
   {
    "cat": "product",
-   "title": "Meta 口袋 AI 硬件 Muse Charm 开售，初期热销",
+   "title": "新进展：Chrome 明年 3 月停信 P-256 证书",
    "tier": "must"
   },
   {
    "cat": "china",
-   "title": "MiniMax 发 2.74 万亿参数 M4，适配国产算力",
+   "title": "阿里开源首款 Qwen4 模型，消费级电脑可本地运行",
    "tier": "brief"
   },
   {
-   "cat": "research",
-   "title": "DeepMind 称 Gemini 4 破 42 年数论题",
+   "cat": "policy",
+   "title": "英国高校国际生招录骤降 15%，面临 10 亿英镑缺口",
    "tier": "brief"
   }
  ]
