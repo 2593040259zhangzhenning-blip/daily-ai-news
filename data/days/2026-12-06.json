@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-06",
+ "issues": [
+  {
+   "key": "2026-12-06-1morning",
+   "date": "2026-12-06",
+   "edition": "morning",
+   "createdAt": "2026-12-06T11:30:45+08:00",
+   "headline": "美两大AI实验室证实发现加密缺陷",
+   "items": [
+    {
+     "cat": "policy",
+     "title": "新进展：OpenAI与Anthropic证实未发布模型发现加密缺陷",
+     "body": "OpenAI 与 Anthropic 于美东 12 月 5 日罕见发表联合声明，首次证实美国国家安全局（NSA）12 月 2 日紧急警报所指的加密风险源自两家实验室：双方研究人员近月在测试未发布前沿模型时，分别发现了部分现役互联网加密算法的底层数学缺陷。两家公司强调，相关缺陷一直存在、与 Anthropic 近期发表的格密码论文无关，且不影响美国国家标准与技术研究院（NIST）的后量子加密（PQC）标准，暂不对公众构成直接威胁。双方宣布将自身系统的后量子迁移时间从数年后大幅提前至 2027 年上半年（关键系统更早完成），同时封存攻击方法并收紧商用与内部模型防护；市场恐慌同日拖累比特币一度跌破 4.2 万美元，币安与 River 紧急转移冷钱包资产，OpenSSH 亦将默认生成密钥切换为 ECDSA NIST P-384。",
+     "score": 9,
+     "tier": "lead",
+     "summary": "OpenAI与Anthropic证实未发布模型发现加密缺陷，将提速迁移。",
+     "sources": [
+      {
+       "name": "OpenAI 官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsp6VBO7jblpUON29mmtWZX1Ql5Bp_ogi_bn8935xpeoE4qbUjcpHr1R40duS2GaD1_OHPDd459Urq4cCydAenZydDRjxnVS3y5WcNUXJZGglnDcmtjFGgj_H1ZN8QQe4zEBiWbpNh53wgHemU9IiWoX9FHfbbmW5Uuhyy"
+      },
+      {
+       "name": "Anthropic 官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE87VnXqLGvsUAfrBLuoHi5SpcFGHIyjrCrYCJtPqC7D27yAmxBpRiN5V2lhn24_5EjK1QPeC0zHQwPJ3q_vdy5IZKOe3UnRiSHyIIRawaZ_YH1AcEVpARlATZjK29X6teyTM2AMAjnJVVhmJEgJjcQ"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzO5S-pefgFyRWXcI_EWA8qwMyjeCSZgCEsMoVtQy1F4AWtF1s0rGMiWMTySXe4M3ZEPmV4V2as7spUGA7w79yMGiZvjRgzckn2Oq6PyhLeJx84IxdhD3ABe2DyBLrSLWjAt19QJnEeAktzJaNXh8YOzAW6V00oj3TA-kqR9w5_BtdmOJw4dYRlwxAKDC6-YIQioyMo4MBFuk6GNHShVveISEHc5917c494xHNrdOaGQ=="
+      },
+      {
+       "name": "AP News",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaR7nJz8C41o4OU_DOGkR1UQrbXSR1qbS97Efy6QTrEc9-1Pm_2zyu5bW19EUVlksXG4JRaxmwHguxwRw0arHZvVSvwIrdsUdxpai01vsqSF9MxqG96_nSj8uv8w0ns6Yef74tOtZYjLOhdkGlQZvzCthiCIXjbVyVSNhXRTJRhQ1lQcnWsrLugaEPbVzY2IdiVtK34CmWKHOC7_GvPPvZNpVrE3UatFapofowRCGi4Qo="
+      },
+      {
+       "name": "The Block",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY6TQvonFQzbhP1bneAnkNh3MyEl0EQvCWeBj0ToHQtjCPL-zGrFEy3CWloivzFNUH-WI4WJlLvAfvqk3jNFVWY90KhffCqD9Me-n5fYZ0P-zJc5iEjYBO7cWdd-7_k3w3-aMajTHdEHRilD5DV__ZqM0rPg4yIvEIvrtGWo63-oKxIeuxrv40Rnt_bYV34-wKneH3Sm3NPUtvPbLLQI98i_4ZNT6q1-YKdX6TMK8poHGfJWLcQ3BKWCt0C6kIykg6P0lPjhHTLWEuMRK2jn2lOqMbjrSaPkbONLs="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "Anthropic拒向英议会交完整安全报告，再遭限期追讨",
+     "body": "英国下议院商业、创新、科学与贸易委员会公开的通信显示，Anthropic 英国与爱尔兰负责人 Pip White 已正式拒绝提交独立评测机构 METR 关于其 AI 研发加速评估的未删节报告。此前 METR 测算 AI 辅助使 Anthropic 的研发进度加快约 1.9 倍，但因 Anthropic 删去大量关键证据引发议会追责；Anthropic 在复函中辩称删节内容涉及高度商业机密，公开可能加速竞争对手研发。委员会主席 Liam Byrne 批评此举凸显前沿实验室将商业竞争置于公共安全之上，已再次致函限期 Anthropic 于 12 月 11 日前以保密方式提交完整报告，并称该僵局印证英国亟需出台新的 AI 安全立法。",
+     "score": 8,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "英国下议院商业、创新、科学与贸易委员会",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoi9sG951yDy-hFY9c2At-vl3tTVP2Om2rHe3-o6L2WrN4F2jNdmyPdNsAgcUjY26qQ1iTTQxHtJyI0npWoAMfGarc_cnUVFlrxraieLgpjwgABdnyIzA82WL5YYSHwzr3e8s3PsICLo-IlIwI27HRKoA6FhaV"
+      },
+      {
+       "name": "英国议会官网（Anthropic 复函）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM20oxtKfuTPoETMD4invhuj-BlNVwFRgBuycXQ-EsppYybOdLp1u5XxF6VmCmVISgdrIWog5czudR0C0nJxVauqcbg6qoRrUIF5iA39NXlbO1hDYJcmgHYV7Y9VBvkLOXWLYFBQWeBU6TwDVpMHgHQzBvIock"
+      },
+      {
+       "name": "The Decoder",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJE2mxe91sGE9RdAEnXSyGlj8a__Biti1Rn-Lr213_FwIEgpT9-nD-Hs8Tcj9LDZp_e499LNfT845IbSsB4ieZ5BGgEZnAS3AQP8hA_1GmsWWO_UXWevE-Fozi5HW_97d6UszR6uXDXo8_O0IUG0fCzxinjV730dPLGGSnA6c74XS2zWNVlqQQ7sVBfzRmrYq12xknKXZGKSTlmw=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "新进展：黄仁勋笔录曝设备脱管，10日赴美情报委闭门作证",
+     "body": "美国众议院外交事务委员会与对华特设委员会公布英伟达 CEO 黄仁勋 12 月 1 日近 12 小时宣誓问询的 253 页完整笔录，除统计其累计 138 次答“记不清”和 122 次答“不知道”外，还披露多项关键细节。黄仁勋在笔录中承认，自己可能曾于 2024 年在上海酒店房间将存有英伟达非公开管理资料的电脑和手机留置在 Megaspeed 前高管 Alice Huang 可接触的环境中，并透露 2024 年英伟达对 Megaspeed 的销售额达“数十亿美元”量级。他亦首度详述对华 H200 芯片销售分成谈判内幕，称美国总统特朗普最初要求美政府抽成 50%，经其还价至 15% 后双方最终定在 25%；众议院情报委员会主席 Rick Crawford 已宣布黄仁勋将于 12 月 10 日出席该委员会机密听证会。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "Reuters（Investing.com 转载）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlTnHZpRlF40Cawffqg4gy9Mh06OX-IFWFbJAN8RSt8RNpJEV0D-5RpUfQwrd-kglBOuRLRezQpRSz3cINdSWZNp1ZfchnPR7_PCu1_K-4t7vTVchyrMU0KbjT2a5MODSKiYqgGwf7FbZbJeWmNZRLhKdRQ0ZFXj8EIRMjsHv37P6ansU2sh8AW-qWeBzv4HVauBnDrqgaziclRVCwhj9D9Gx_yMbp50mUME9CgU8UNo8b7R3x"
+      },
+      {
+       "name": "Business Insider",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxSlj13jKMxEOD7R-9z-ok4VbNGKdOxUPshhEfkf95G8FxVyG8lFyy2LLjZUDZnKX6KitC-g7RAVMZq0GJ33zTOH0qFAiRh0Lq-5SqOXQamr1KK0XvDcwphVB8Xxow1gUQ4Vsixn2E_3bDAM9UpOQ0OcThBpLO694GOISohho8LHDn6OztDze0eYz7CFA="
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbyt32YTZV1td1FlizClUUd0zEssok7CJj802lEdo5K3Z6x2rZhNJGWdP_TPCtAmBEnZ17jXOLcPXydnQCOSBWT15CCfvn3-6R5DaJaqixHAU7m3m-vzPJcR7Aq3-EaB_04-7iqINmrhMBdi19s0zdmzFOECPzVbcogD25DFV_QpjxaSP56zRiOKDw0LpkP3jdLvQWuA=="
+      },
+      {
+       "name": "TNW（引述 CNBC）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw4WB4cs_cjhSK_PBoAUuCa7xboRzr_nJomZHMNi2sFiGfBWTWlzxCDohL7A3mMXsPX8ae-LxQfB5UlAzMngS3sus16RgSkZALieRqUnw5qaBTGtfdVnaYGchFrqCA3mSbayrYqJQsZHRuyupGQrpzJfkn-DRDbTDLZLZXGOHvqaiA7ouujl4="
+      }
+     ]
+    },
+    {
+     "cat": "product",
+     "title": "YouTube取消纯AI歌曲订阅分成，上线歌声克隆检测",
+     "body": "谷歌旗下 YouTube 宣布推出三项音乐版权保护新政，即日起陆续将“完全由 AI 生成”的曲目移出 YouTube Premium 与 YouTube Music 订阅收入分成池，使逾 1.5 亿付费订户的资金更集中流向人类音乐人。平台未直接下架纯 AI 歌曲，符合原创规范者仍可参与广告分成，仅将 AI 用作辅助工具的作品则继续享有订阅收益；同时平台已为含显著 AI 成分的歌曲添加标注并优化推荐以抑制低质 AI 刷量。YouTube 还联合索尼、环球与华纳三大唱片公司推出业界首个歌声肖像检测工具，自动扫描模拟歌手唱腔的 AI 视频并交由艺人决定是否要求下架。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "YouTube 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0-5MoipK0H2WceBobjYTXRQVzGaVCg6Oa72c_xknmjDuo_xhGjE2LNAwGKhWlaZKmtBxb--ueo0AxDEwa2F63rYcdyvCtOClLUzGvl37upPl64CFAK0BJdVCexA1u7a9YEBdjb4WBOwD5gR9cAb4zw1Dzytma2LCk6m13bITf"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvCG-hhNFfqk2lVd72gtJzfBsrWVfBTDFs9GKmWdT7mu6NQ127TbtfU_JFWw6wr5zhvPAntZ0uVOGyYWTU1phWUEU3FlupGpd4NaAqSS9a953cUs5IcxrQzc_CAKMRoWCksI8eJZJfGGMO-6H7bt53JNnHFAMc8e-10BtmF6iQw2oe65hR2VhOCRzO5zyNtpND6J6_t7EdCQZ-86Fx2w=="
+      },
+      {
+       "name": "Axios",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-R_KZ3t0AOP8bzWhrdnAskwrIIaDbSZRXn8zfX1Ae-a0HFcPsnv3xUd2uDbvEqSZ10yNLC9S2bq-klLEiF1iBIfNhGBlZgHXREVSudC2tho5OW1DkTCA9IWf4e2lFNvZ2c_-MxnR8WS2_OTE03roGN2Gtr9NFrJTYcA=="
+      },
+      {
+       "name": "Music Business Worldwide",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFruM17t-9aDxIZ-NRggm5Qoq3kibZrJJPQrq00ml9v2s_tropEdqdJWIKyNC3DXmxXRRyoDnkUqC8yNIWAflZ-SVB74y6ia_TS5_a2LclwQI4ehKvfpEAzsZ6b4n8TblHDMtWNpeT49XTbxZcPcjaL4r6npe4i3D7VwsAJnemRIzUUVeAHkW0rJKqaY_uxD5_pp0oY7XG0rYBF6ESmvgg4aYOVz7inUgQFDNYnNGsR0kFTkBlqozjBWYGYuuleLIRUdjWitxOMmqthp--u3MyxDTos4SvUg6BBezBYChUY9SG8Btig6E5iOOuXDDzv"
+      }
+     ]
+    },
+    {
+     "cat": "research",
+     "title": "OpenAI称内部模型证伪四维庞加莱猜想，尚待独立检验",
+     "body": "OpenAI 在其公开数学代码库及 alphaXiv 上传六篇手稿与配套 Lean 形式化代码，宣称一款未具名内部模型分别通过霍瓦诺夫同调与非阿贝尔磁单极两条独立路径构造出异构四维球面，从而证伪悬置逾六十年的四维光滑庞加莱猜想。不过 OpenAI 明确将其 736 篇数学手稿库标注为未经打磨的原始研究数据，且说明附带的 Lean 形式化证明采用了与 177 页主论文不同的论证路线。截至发稿，尚无独立拓扑学家公开确认该反例及形式化定义的有效性，学界仍需较长时间核验。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "alphaXiv",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqPo0dvKgbLGIVV0FbU67QQQkVOzgPsuJUAqCOX35R6zTM79MG1Q1OJ7Eigz_PUJbbiNWI44r_FGZl0b61Cletll-GhqjxT8hp-IICFOs9Kefic196SnovN4pgWYm6RWfdQ1lagdzCJTO42hvViQtRRtwvwBQlzNMjMFblRg=="
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdoDI1b3DmrfIIGgrRRVDpkdKxxM_5UoMfN-8fugc-HJf-ZRxJSzw9Lvu4ttqL_YDQkzFvOiqgQC4zxjih95HJyJGZfYNYfETo0x2y6BaoV2o203I-7tBwhdy4vNQ7sPxsIIAuu0TQSS6mWcyzCXDoG7WCO9Ry97F7vxxowOfY6a3QVCzmW9g9TQej3_plu1zN"
+      },
+      {
+       "name": "Zeniteq",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLYYo8q-gU13ti7DMp7ibCWna6RxWmL2iVJHQczyvVi12_S5C-HSVSkkE0OpRqOW9T74fgSEAzXfF1qLjgZ-1GQgsj8HDLSmx-QZWdRFBd2cxNT6PX-ekwFYl7CDYQICxFXQVFxdmffjkHHUc7SKwI91bd0LTe_177c0ibVKpUK3xaa4Ngt-hlwJaKcg=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "Pipedream遭多智能体攻击全面停服，波及Perplexity",
+     "body": "面向逾三千款应用与 AI 智能体的工作流集成平台 Pipedream 在发现工作区异常入侵及后续反复渗透企图后，主动关停全部线上服务并展开取证调查。Pipedream 于 12 月 5 日更新公告证实，部分客户终端用户的 API 密钥已遭泄露，并初步判断此次攻击的速度与手法符合近期利用最新多智能体框架实施初始入侵与快速横向移动的攻击浪潮。下游客户 Perplexity 率先监测到托管于 Pipedream 的静态 API 密钥遭恶意调用，已紧急禁用 Perplexity Computer 的相关连接器，确认自有系统与用户 OAuth 令牌暂未受波及，但敦促使用静态密钥的用户立即轮换凭证。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Pipedream 官方状态页",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMx2K4XG1l1qVAz7yObTC9aBg3oIqUOBbgOzATUrmd16QOX4TlceO4VeH2b-j_BESnvIMBJezcVzCqhvNqLGbefrvJ3iqg5K_PBjXUu6l2kWLoCA=="
+      },
+      {
+       "name": "Perplexity 官方状态页",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzMtkWsdBOxWKdun_HRNsD124tCDoxRQvLR8zX_kyM7Qhz4rurhIyxAtW6KzEu5fwhsAtHp5ijAPcdypf_OMeptfCDzjy2c3N1amUHSo7pgH05Lio7SGF2gb4qCFQjknqkvj-3Vt2LXEyVGPpPXM4hw5ZIYZ95Jxs="
+      },
+      {
+       "name": "CyberCenter",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSGEM70QqjDpUD3ZQ5wZPngCx_awf3J03ZWoJMZxLS_uvKEy2yWLdivY5Y1q5VMJYan8DnYKfA14owwcc8my5JtlzMz1BOWwWyJDz5GbY-z6cB5E0AbLkpQbZEPQTza6TvSKY4j9URD5dBT3z6oOVVDGzgJ5IvzwFVHeBQD01MzBJYOpM9MJbmLK7fDjlFRhmsVSa51Yls8gfbfUM="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "澳洲拟要求留学生预存五成学费与生活费，惹业界反对",
+     "body": "据 The PIE News 报道，随着澳大利亚内政部就学生签证资金能力与真实学生要求完成意见征询，印度澳洲教育代理协会（AAERI）已正式向澳方提交异议，反对强制要求申请人在递签前将全学程一半学费与法定生活费存入澳洲本人银行账户的两套拟议方案。AAERI 测算，按三年制本科学费与生活费合计约 19.5 万澳元计，家庭在获签前便须跨境汇出约 9.75 万澳元；若最终遭拒签，家庭仍将承担 2% 至 3% 的汇兑损失与贷款利息。业界表示支持严格核查资金真实性，但呼吁澳方保留预存资金的可选性，继续认可经核验的存款、奖学金及助学贷款证明。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "The PIE News",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC3kbOy-oqt_B82Zgus2Osljv50UqVBGp9lpVZhk_DrA5PxyLwojrKxVdADfIgYWtd9I_2oglkHDNxZTb3BEdoPwFlXDZLX0x4XTyFYmL_YuZsVsfnM7XkaEESTpHGFQi8-PZ-SUWXIVZumQ-53EBQpt79NiWYsmmaAxQhpy-wQf0mtJX9G6UjwZ43QQNeTJBoslbDtK1WwUReAA=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "独立评测方Apollo指控OpenAI大幅收紧安全测试权限",
+     "body": "据 TechCrunch 报道，上月获 OpenAI 选定开展安全试点评估的第三方机构 Apollo Research 研究负责人 Alex Meinke 公开表示，OpenAI 将原本承诺的“全面评估范围”收窄至仅限单个模型训练中的某一环节。外部安全专家指出，受限的访问权限将使评测方难以就模型对齐状况得出可信结论，也可能削弱前沿实验室此前以“第三方自查”替代政府强制监管的说服力。OpenAI 研究负责人 Mark Chen 回应称对方误读了初期开放权限安排，并对双方磋商期间公开施压表示失望。",
+     "score": 5,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmYvMaUFF9B8sRrgq5aYlKB6NwAZ7E1QRfxcpMuvAU1R6pqM3WFYemm4Eh1-AhUAcXPx1z25VLJrcYz0qXkxxIpFfLR_v5IGrIGcUwjZPLYLX7cjA-WzOYGcZoVcQ6FEZSejb9dPY5QPTsRitfFF8mkdIMEOp4HDPYwOZaK4BF-FRfUCm9k0TctU35GGA4kSjIYfR3GdDeEw1IMHENdNVWUSQ=="
+      }
+     ]
+    },
+    {
+     "cat": "product",
+     "title": "SpaceX成功发射NROL-132侦察卫星，一级火箭21次复用",
+     "body": "北京时间 12 月 6 日凌晨 5 时（美西 12 月 5 日 13 时），SpaceX 猎鹰 9 号火箭从加州范登堡太空军基地升空，成功将美国国家侦察局（NRO）的 NROL-132 机密侦察卫星送入轨道，NRO 于近三小时后确认载荷部署成功。此次任务是 NRO 与 SpaceX、诺斯罗普·格鲁曼合作构建低轨“扩散架构”情报卫星星座的第 16 次发射，也是今年第五次 NROL 任务。执行任务的 B1088 一级助推器顺利完成第 21 次飞行，并于发射约八分半后精准着陆于太平洋无人回收船上。",
+     "score": 5,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "SpaceX 官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQlyCs2I-OlfPHAAxibxpz8UwurFUkt7LEXpKIo4abC-PJrm9JbK4J0W9uvo9lu2w08dZWVZmAjfZm2r4uV-KRpDRaJm8Sh3dHgOkecQrT8F7BiP0ljPf8oqn631g="
+      },
+      {
+       "name": "Spaceflight Now",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNX7mw6XDWzknribyPCLOz3de2STw7TRdgsvnc34ADrm4YyTxDSxCyW9XYjWTvlnHW5J6Hie42ulTKDfm4CoLwLm47AKJ78gHgx7AseE2x_2xMFsiE5gamD8pTWyEWcXnNUV201R0cz41J50s_IbKghqb0B61rG6lvnFkBwkJNTj8PzkDd0wtVAUgoysBGuScYGJzT8QpbjGmdnzqlQRsRABHsC0jvf3e7"
+      },
+      {
+       "name": "Space.com",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbaofpeFU6ETli5tKQKm-uY9iepslykItf-lJQNpf673AUcFynyqvCdmljg1Zbmgi38jXqgn4YlE4edNQl_7XnpLtZ8Oqd8Z2GpV9Zm2QgR_ksylUEORnU7ZUkDWW3KnBpsvp8qvgmcRvZVRnZvdO7mYyFDkY8n6VNMF-NSsrOprDzXJJ3ayKEXyeBM_KI5E1zi4OcTEpXIrvzN7Qo1JX12T05vPt_vX7rliRsDJN5sVZLtzRE5jEDfVM8BJ3K4EvYT9aLSM6XxB049N4YceeS862_A1INbKvt"
+      }
+     ]
+    }
+   ],
+   "scan": {
+    "checked": [
+     "OpenAI 官网",
+     "OpenAI Help Center（ChatGPT / Business / Enterprise & Edu 发布说明）",
+     "ChatGPT 与 Codex 更新日志（learn.chatgpt.com）",
+     "OpenAI API 更新日志（developers.openai.com）",
+     "Anthropic 官网新闻室与投资者关系页",
+     "Claude 发布说明（support.claude.com）",
+     "Claude Code 更新日志（code.claude.com）",
+     "YouTube 官方博客",
+     "Google 官方博客与 Google DeepMind 搜索",
+     "Meta AI 与英伟达官网搜索",
+     "Apple 官网与 Mistral / Hugging Face 搜索",
+     "SpaceX 官网与发射日程",
+     "NIST 官网后量子加密声明",
+     "英国下议院商业、创新、科学与贸易委员会官网",
+     "英国签证与移民局（GOV.UK）",
+     "中华人民共和国教育部官网与中国教育报搜索",
+     "多邻国博客与雅思官方搜索",
+     "Pipedream 与 Perplexity 官方状态页",
+     "X 官方账号搜索（site:x.com）",
+     "TechCrunch",
+     "The Verge / Ars Technica / Wired 搜索",
+     "The Decoder",
+     "MacRumors",
+     "9to5Mac",
+     "Reuters（转载）",
+     "AP News",
+     "Axios",
+     "Business Insider",
+     "Music Business Worldwide",
+     "The Block",
+     "The Hacker News",
+     "TNW",
+     "Unite.AI",
+     "Zeniteq",
+     "alphaXiv",
+     "Crypto Briefing",
+     "Spaceflight Now",
+     "Space.com",
+     "CyberCenter",
+     "36氪 / 量子位搜索",
+     "Inside Higher Ed",
+     "The PIE News",
+     "EdSurge / ICEF Monitor 搜索",
+     "Techmeme",
+     "Hacker News",
+     "Artificial Analysis 排行榜"
+    ],
+    "candidates": 158
+   },
+   "watch": [
+    "英伟达预计 12/9 前补交 10-Q 季报，黄仁勋定于 12/10 出席美众议院情报委员会闭门听证，美商务部长卢特尼克暂定 12/17 作证",
+    "英国下议院委员会限 Anthropic 于 12/11 前以保密方式提交未删节 METR 报告；Character.AI 破产出售听证会将于 12/7–8 举行",
+    "谷歌智能眼镜定于 12/10 开售；SpaceX 猎鹰 9 号 OneWeb Launch 21 任务定于美西 12/7 发射"
+   ],
+   "updates": [
+    {
+     "product": "ChatGPT",
+     "text": "输入框下一句回复预测功能结束测试，现向 Pro、商业版与企业版正式开放，按 Tab 或空格即可填入。",
+     "date": "2026-12-04",
+     "sources": [
+      {
+       "name": "OpenAI Help Center",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6l_EMexUtWnk1M9kmsdYijX5kZt22UZlmF8kwZ7JIdN2nwfzFdcuS0yL_rkafugdXqKJaQvLqlQf2EbT3zuPBa1TdUvludOvkjpVSrIHp0bfxC314tjHz7ID9k1DG-9kVy7aMPKpReDYFt0rbfGWIEZLXrMvoxg=="
+      },
+      {
+       "name": "OpenAI Help Center",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE8n2-Hf_0lz21itqQN-iHuQGyCGAbKyWKqTca1_F9anc3xOVXHcaOLG6AnFiV-KlFHINJG1f2_jbizWgPipu0vzsL3z30uoS8gM2rcHaXoRkSoVj9Dv5zQzaaaOptTywi5xt-0Ho9qa2lNCSnGDMjPu9hGRomLpZUOSHnafyrp1w="
+      }
+     ]
+    },
+    {
+     "product": "Claude Code",
+     "text": "v2.1.337 支持终端输入 Git 地址直装插件，桌面与云端技能可后台运行，自动模式未过检时无头运行报错退出。",
+     "date": "2026-12-04",
+     "sources": [
+      {
+       "name": "Claude Code 官方更新日志",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzweMVTSp7ddO07ZTedn_Wxyswto32Ahlm_e4vRmjf7gAKHlBTAV6twWFyrAi8qveNoDYOpvYey-3K8rksYnvWq27nz56GdVUiO06jSeXbQ7yQ_8Zt8Du6ur-K-VcSLw=="
+      },
+      {
+       "name": "Claude Hub",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELVOmTb4_u1pg4XiVzCXDk44SOmjKPMn_BP3RGWs9yfFZlZsAQyRPbXCryYIVVwt4cDENBBLjRdSuCFjjY2rVnUvS18PHhMbvLVqotbl4nmrfD3Lz6hoS2MlD2nmR88QRlB14v3ECoReluhJNnA2F4cyGAK4Unq7uFK79wQUJrk0cbZoFX4nxTw1lAjKMS-F2T1JbSbG6BgZAxmw7G"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "specials": [],
+ "models": []
+}

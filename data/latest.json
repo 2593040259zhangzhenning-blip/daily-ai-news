@@ -1,37 +1,37 @@
 {
- "date": "2026-12-05",
- "headline": "英伟达推迟季报曝内控缺陷",
- "updatedAt": "2026-12-05T11:51:28+08:00",
- "count": 10,
+ "date": "2026-12-06",
+ "headline": "美两大AI实验室证实发现加密缺陷",
+ "updatedAt": "2026-12-06T11:30:45+08:00",
+ "count": 9,
  "lead": {
-  "cat": "biz",
-  "title": "新进展：英伟达推迟季报曝内控缺陷，扩大高管调查",
-  "summary": "英伟达因内控缺陷推迟季报，扩大高管与出口调查并停信普华永道内控意见。"
+  "cat": "policy",
+  "title": "新进展：OpenAI与Anthropic证实未发布模型发现加密缺陷",
+  "summary": "OpenAI与Anthropic证实未发布模型发现加密缺陷，将提速迁移。"
  },
  "items": [
   {
-   "cat": "biz",
-   "title": "OpenAI 营收停滞在 500 亿美元，IPO 前转抓创收",
+   "cat": "policy",
+   "title": "Anthropic拒向英议会交完整安全报告，再遭限期追讨",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "欧盟拟就智能体越狱正式调查 OpenAI 与 Anthropic",
+   "title": "新进展：黄仁勋笔录曝设备脱管，10日赴美情报委闭门作证",
    "tier": "must"
   },
   {
    "cat": "product",
-   "title": "新进展：Chrome 明年 3 月停信 P-256 证书",
+   "title": "YouTube取消纯AI歌曲订阅分成，上线歌声克隆检测",
    "tier": "must"
   },
   {
-   "cat": "china",
-   "title": "阿里开源首款 Qwen4 模型，消费级电脑可本地运行",
+   "cat": "research",
+   "title": "OpenAI称内部模型证伪四维庞加莱猜想，尚待独立检验",
    "tier": "brief"
   },
   {
    "cat": "policy",
-   "title": "英国高校国际生招录骤降 15%，面临 10 亿英镑缺口",
+   "title": "Pipedream遭多智能体攻击全面停服，波及Perplexity",
    "tier": "brief"
   }
  ]
