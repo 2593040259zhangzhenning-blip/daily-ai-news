@@ -1,37 +1,37 @@
 {
- "date": "2026-12-06",
- "headline": "美两大AI实验室证实发现加密缺陷",
- "updatedAt": "2026-12-06T11:30:45+08:00",
- "count": 9,
+ "date": "2026-12-07",
+ "headline": "美NSA拟严管AI密码学研究",
+ "updatedAt": "2026-12-07T11:49:45+08:00",
+ "count": 8,
  "lead": {
   "cat": "policy",
-  "title": "新进展：OpenAI与Anthropic证实未发布模型发现加密缺陷",
-  "summary": "OpenAI与Anthropic证实未发布模型发现加密缺陷，将提速迁移。"
+  "title": "新进展：美NSA拟严管AI密码学研究，要求先审与许可",
+  "summary": "美NSA拟要求AI密码研究持安全许可并先交审核，谷歌等三巨头已暂停。"
  },
  "items": [
   {
    "cat": "policy",
-   "title": "Anthropic拒向英议会交完整安全报告，再遭限期追讨",
+   "title": "新进展：美司法部长称暂未见英伟达违法，CIA指黄仁勋失报",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "新进展：黄仁勋笔录曝设备脱管，10日赴美情报委闭门作证",
+   "title": "韩国政府拨款200亿韩元，明年起为大学生免费订付费AI",
    "tier": "must"
   },
   {
-   "cat": "product",
-   "title": "YouTube取消纯AI歌曲订阅分成，上线歌声克隆检测",
+   "cat": "policy",
+   "title": "英商业大臣拒绝立新法限制前沿AI，称恐令英国断供顶尖模型",
    "tier": "must"
   },
   {
    "cat": "research",
-   "title": "OpenAI称内部模型证伪四维庞加莱猜想，尚待独立检验",
+   "title": "DeepMind悄然开源近2.8万篇AI形式化数学论文",
    "tier": "brief"
   },
   {
-   "cat": "policy",
-   "title": "Pipedream遭多智能体攻击全面停服，波及Perplexity",
+   "cat": "biz",
+   "title": "1亿美元估值AI编程创企Anything宣布关停",
    "tier": "brief"
   }
  ]

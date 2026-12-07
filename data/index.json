@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T03:34:50+00:00",
+ "generatedAt": "2026-12-07T03:53:07+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -475,6 +475,14 @@
    "headline": "美两大AI实验室证实发现加密缺陷",
    "updatedAt": "2026-12-06T11:30:45+08:00",
    "count": 9,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-07",
+   "headline": "美NSA拟严管AI密码学研究",
+   "updatedAt": "2026-12-07T11:49:45+08:00",
+   "count": 8,
    "specials": [],
    "models": []
   }

@@ -1,0 +1,212 @@
+{
+ "key": "2026-12-07-1morning",
+ "date": "2026-12-07",
+ "edition": "morning",
+ "createdAt": "2026-12-07T11:49:45+08:00",
+ "headline": "美NSA拟严管AI密码学研究",
+ "items": [
+  {
+   "cat": "policy",
+   "title": "新进展：美NSA拟严管AI密码学研究，要求先审与许可",
+   "body": "据路透社 12 月 6 日独家报道，美国国家安全局（NSA）正向 AI 厂商征询一套严厉管控框架，拟要求从事敏感 AI 密码学研究的人员取得美国政府安全许可、限制商用 AI 用户挖掘加密算法漏洞，并规定重大 AI 破译成果须优先提交 NSA 审阅；除 OpenAI 与自 10 月起按兵不动的 Anthropic 外，谷歌亦已应 NSA 要求于 11 月叫停相关研究。Axios 同日披露，三家实验室自今夏起私下向美方通报模型在加密数学领域进展远超预期，虽未实际破解现役加密但在充足算力下具可行性，NSA 甚至曾介入延缓前沿模型发布。OpenAI CEO Sam Altman 12 月 6 日在《The a16z Show》播客中表示密码学关乎重大国安，预计将由美国政府主导制定规则，同时透露正酝酿前沿模型能力上限方案；开源基础设施 OpenSSH 亦于同日合入复合后量子签名算法 ML-DSA 87 / ECDSA P-384 支持。",
+   "score": 9,
+   "tier": "lead",
+   "summary": "美NSA拟要求AI密码研究持安全许可并先交审核，谷歌等三巨头已暂停。",
+   "sources": [
+    {
+     "name": "Reuters（Investing.com 转载）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW3oqUv2kTEJVGS7tAUhLXWlm2EPwJQ_dv72GQSdLdNwKChp9rvkGPtzSHArUFmeWf8bJX_JdBP7wEk3QzwWE4Kdnwe_4a-UdjFELe4JOL-EgXtXpRL8IsNUYyladZ614X-ZtksMaJE_ST34bYvpXu81c855EveC-cw8JWt-x6A_cUYL2J6rXUXb39XB82WLDa27873JEnR6oJ8Uno_GQCp0wo03daAMFOmkaKnzrW6CWsyUZkViWlEr4=="
+    },
+    {
+     "name": "Axios",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1jqevG5tx3W1ueO0ZAifNYHIS9ydFkUUWxdtsiuhciX29dxGQYOvQD_Fk35unpKmiVaEEti8o5zF5wJkoYLR5HSBy-Z7ZOo9IRPjX5i6yHdzdFb0KYYUMGVXTS8JGGPf5EkGbKg3OLH_iTmE8lCG5qeCMpI0vucDh"
+    },
+    {
+     "name": "Crypto Briefing（引述 a16z 播客）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZsUxMZ-ZPyh4wtxN4FaafC90rG2G4g1QaITN8MBvXHJfJV9rJs-t7Ti7zdx_59bROc-VYKk5ZrQBMiiQOY4n0HCbKf6HssAOZHR_HqJ_auURooggwX6H8ur8KG04bNqsoy2HxaFD1Xr9h16Hcxu6c1AMJuDYO0LZBCH_a0AKkqA=="
+    },
+    {
+     "name": "OpenSSH GitHub",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdiSEPJkrJ78ZsIPbbho1TL-8FGazVk3xWEI8C1vUF5tqaORruIPERmtIoA73tLs2aoed25FZ6gLUREjYPGxNf3CB3ryAUpFAfVeLp-W_a8zsu6CZOK3KuCmJCLmeL3e2aphY5VIe7vPTVDgN3SsLwvnHoWr1UPkGAAnwXzDiUiIMtBj9q7FKlSctSw3Rqa6Iz"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "新进展：美司法部长称暂未见英伟达违法，CIA指黄仁勋失报",
+   "body": "美国司法部长 Todd Blanche 于美东 12 月 6 日接连亮相 NBC、CBS 与 ABC 三档周日政论节目，称目前没有任何证据表明英伟达或 CEO 黄仁勋触犯刑事法律，司法部仍视英伟达为配合调查的良好企业公民。Blanche 同时证实，司法部正针对多家涉嫌伪造合规文件将服务器转运至中国的下游企业展开多项调查，并称若后续发现英伟达内部存在违法行为仍将起诉；参议员 Elizabeth Warren 则反驳称黄仁勋向国会撒谎，呼吁尽快通过两党法案堵住芯片走私漏洞。与此同时，美国中情局（CIA）局长 John Ratcliffe 在加州里根国防论坛首度公开回应，证实已就 Megaspeed 前高管 Alice Huang 涉及的国安关切向国会八人帮作机密简报，并指出持有安全许可的黄仁勋本应主动申报该段关系。",
+   "score": 8,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELLjzwUwQOBqSatgIAP0dD1u_0EQF9h8e4mZDcHOc-ZM2z22VpL8wohS6O7PV2j-4hweNIHp6gRueErMDesl4iyAB7zwv1XBVeo45pGmTQsVCCx4uIp77SvH3yX-8oQbmYxOvzM9hhbr0aQ-8g6i8IDADDmhcwVOFv5uzq9i5gGUx-UkrL39wYpl4LEy3j5-2eeG4kG0ku"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-mYQ3wR6LJaNz3lt2Da382z_9wGYvArURnGXgmTeRsPKsgO3cUCRSvWtRVPd6osL66pMQMmwjZ4Ex7HdYoRtXIv3zoy9cnN_y6pZFTX3anhY-fKOvu0gHjTlewE0IDlOhTGWqmJ2JDfvXVPRompKLncFXPLdBaTuZcrN7Mb7ij42rqYRV4lEPJeUa6o_ACJcUCJcXnF28zdAVBkADZg=="
+    },
+    {
+     "name": "AP News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL2vC91mOeAuNQ9L4mBHsFRhVqFYn-1DvYXq0Ra0KXMLD2Ro_zEHYCODeFkvr9YiozQ05Cu75xCES1GEC6Gks2k5q5Zk-Kz03WcV5JI6ZtjxL2-JSKvlQ4fGLC-a9nfajDZdkOKhUcefMWF2Iu1iYRvC1ODDoXlKp7a6NCeJBoEEH9s1ykW3hFs4KXL182dvmnFTgrk1hVo-rbp70h8BY=="
+    },
+    {
+     "name": "The Washington Times",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaqYXEenpU_3CjcBdn3O2nrw2khPNu816rjr6yyiv4DAMbNP3Qniwt61BQwy6u7jINfShVuIseGTf4xjmEQkY1b82Klrzv8UN2jO_1gQdgSNBhYbqGBKpGf4bwe1jYWqE9qa8Lo79Pr6V21s7gstG8-b_VmH_5pIGT-WGlvCC8Hxn1jnJUc9gBBpziO05xjgqELNXxIuMY9inwv31C24UA1hRvIHiDxOEkPGdE"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "韩国政府拨款200亿韩元，明年起为大学生免费订付费AI",
+   "body": "韩国教育部于 12 月 6 日正式宣布推出大学生 AI 联合订阅资助计划，2027 年将拨款约 200 亿韩元（约合 1510 万美元）并与参与高校共担费用，自 2027 年 3 月春季学期起为本科生及硕博研究生免费提供付费版生成式 AI 工具。韩方指出，AI 应用能力正直接影响高校学生的学业、科研与就业前景，该计划旨在防止家庭经济条件或院校财力差异拉大数字鸿沟，因此非首都圈中小型私立大学等资源薄弱院校将获得更高比例补贴。教育部 11 月调研显示全韩已有 167 所高校有意加入，各校将于 12 月下旬提交申请并在明年 1 至 2 月组成联合体统一向 AI 服务商议价签约，具体入选平台尚未敲定。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "The Korea Herald",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwlxgv2afFXRQ_MtX8k5k_vKU7oBUh7G_EArA_rgtNx9DJZ4kJurK1-6j7piCTvKWEPTFssuZEOHIwqRpy5vGT2JozDMcmVKdf5XWfrACR1zjmfOITeKmZp3X2wASKj5cOsg=="
+    },
+    {
+     "name": "The Korea Times（引述韩联社）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa2FChFGay1sW22MhRxITPoEhCo1Vi5O7TRcSXPx5P9OT873E0ch-GgwekSLdumg8RhZdzXbPRTiuq0DOnJJUokqit0qK0408irRv72FP3uFSxLF2z7_ieEMKeYGUNoSrMvY-MksOYJgRoC3RZrIojDOuSLzr4AvqC8yfoDxwE-Idg2GhtiIC6lbnp46WcZgxoSaBBN3mMHgUuqn4owHz9qPkmdrD_ZiGT2i1R3YCV-xU6Rt3lSPNKk3D9PrjiFFfYddAXZFIwdZxzAU27hFkC"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "英商业大臣拒绝立新法限制前沿AI，称恐令英国断供顶尖模型",
+   "body": "英国商业大臣 Jonathan Reynolds 于 12 月 6 日接受 BBC 采访时明确拒绝出台专门法律以放慢前沿 AI 研发，警告单边立法若导致英国失去获取海外顶尖模型的渠道将适得其反。此前一周，英国军情六处（MI6）局长警告 AI 存在潜在灾难性风险、国王查尔斯三世主持白金汉宫 AI 峰会，议会商业委员会亦在 Anthropic 拒交完整安全报告后敦促立法。Reynolds 强调前沿模型研发集中在中美两国，单一国家无法靠国内立法消除风险，英国政府仍将以强化监管与人类把控为重点，并寻求借助 2027 年 G20 等国际机制推动跨国护栏。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7yIyX5I6LZYSk-B-A5cRmOweANRndMf0rxpXJ7leLpdAi1Ubjfbb22zwI8nU5uxvcKYejww5bAALZ4RmVCgihl9v2PrqI6VnigwYoLBHfkCvC1kE4tuAFdl95p9kg3BMgtQsSORzxDRH9HYeVp_gNE78CqICFNLOD93yypJOSgM6FQmUGyCoBMSVIi9eFKGjv4ZUzojU8aVY1psCXgjuyGd5qjEqNTD-k2-RQUuesE_Kv"
+    },
+    {
+     "name": "ITV News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB33i_To-2t29GFqaXyMd0aa1qzgTmhnHkDoyzLLxWelAUqQCFBKiGQFm62H4-uCb9qGK6ddLnyG9qbJJmZqtK-gZNjS8mpdEJDnZkkTKuYIb42TQLuqezTuELwL63PiP4LNHusZUci6Q_rds9N87q2DSpgxwFsmdwWj7kI1_ncQdaW-IUMOkZEqoPRy6safBpIWgyvv75e8CdYpx3bPw=="
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "title": "DeepMind悄然开源近2.8万篇AI形式化数学论文",
+   "body": "Google DeepMind 近日在 GitHub 开源 Formal Papers 项目及共享基础库 PaperLib，采用 Apache 2.0 协议并由 Gemini 4 自主将近 2.8 万篇数学与计算机科学论文转化为可供 Lean 4 校验的形式化代码，12 月 5 日至 6 日在学术与技术社区引发广泛关注。尽管约 1109 篇论文的记录中带有结论存疑标记、令社交平台热传 AI 给人类数学史挑错，但 DeepMind 在官方说明中明确提示，所有代码与备注均由 AI 自动生成且未经原论文作者或人工核验。团队强调，模型翻译定理与定义时可能偏离原意，记录中的差异并不等同于原论文存在错误。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Google DeepMind GitHub",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhwhMes1bJcieGegtkGkeolkIXrXfXXZC43v4GrS-3CG7tH8NyJD6fnd3T9m0goR3jiy-dTvRZTiBkwXL4UrU3SsOveUXUSP5vi3p2z81qN5PaqTlZjnFEFyH37uM2mfCiGvsJrSE=="
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGILmz5hODShRqVW1y95mAEAdUDYyD0S1MGmYdl7otktVczlZBbzKuAAD-yanDF7B-1RXzHDPhHucpLP1CVgnt5RXCqC1hVvZOzMe_4PHCdoEmiNwNLIEQbx8rs-Lr1MbWyUvUlP3OpLZkK3F681_TkGroBlKppdqgwGlJnbBBkdbqFowBAnQmLJ4-xGyvMECSeYBs=="
+    },
+    {
+     "name": "36氪",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuRDUmJLuveTDsYIxbweOEfAUCzfoujVID_vzn-YAOhMeZ4y6OY_kJtyEeiBjA-2dGUbcOouqa-eXWNoNiapheGb9wMo9O-fuD0FXcSK23WmYcSbQjtFJx1zt6CHwyaQ=="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "1亿美元估值AI编程创企Anything宣布关停",
+   "body": "据 TechCrunch 12 月 6 日报道，旧金山氛围编程初创公司 Anything 周末通知用户将关闭其 AI 应用构建平台，距其去年以 1 亿美元估值完成 1100 万美元融资仅一年多。该公司将于 12 月 11 日停用应用编辑器，并于 2027 年 1 月 4 日停止托管服务、下线平台应用，用户须在 3 月 4 日前导出代码和数据库，官方推荐迁移至竞争对手 Replit。Anything 曾宣称上线两周即达 200 万美元年化营收，去年底还斥资 200 万美元买下同名域名，但今年两度因应用遭苹果 App Store 下架而与苹果爆发公开冲突。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGobYQ9ngwbe9QyHNPQh7JWgGu3f0QxhIJ3IFqgGvbLkUDklCjxd7G0HVAfEj2qsdLre4NNaEgKKDcEJ7oT9FC1KwysUu6XgviI3kwyrPTQGEjHdvsGK6EjLr1yTPhLc_RofROzpIqO8SX35SeJZpdaJXhElMhSa8NMqnPiWgF4FqGgkQWrG6Owt_TO4MaZNWlAeTrKFFJKlA4YyG0UOojeJzEFl5jdacf-jdaotK_svLMD_ldyLo37"
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "传闻：苹果探讨推AI智能体商店，高管反对彻底重构iOS",
+   "body": "据彭博社记者 Mark Gurman 12 月 6 日在《Power On》专栏披露，苹果内部已就建立 AI 智能体应用商店展开讨论，其中一项设想是用户下载常规 iPhone 应用时自动附带安装开发者的配套智能体，以防跨应用智能体绕开 App Store 与默认搜索，冲击其合计逾 400 亿美元的年化服务及谷歌分成收入。报道同时称，苹果软件工程主管 Craig Federighi 在内部反对为适应智能体时代而彻底重建 iOS；苹果预计明年春季起审核接入 Siri 的智能体扩展，自家通用智能体则要到 2027 年底才会推出，目前智能体商店尚停留在内部讨论阶段。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "MacRumors（引述彭博社）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG1uA6TYkav8V1L5AbOycahmdZ2QxX0TF3_-PQY3w_wGR74zjme46ELw4tZnWCrxYJEDic-_Kwh2psxRCeXP9zpmliEER0Ya_pNrsUjehxAn5gVXXsuoFof5Flq0WJUa6incXXm-B7S1c-l7arfhnEyMsLmM0YJ-okG4l-TMX01eM=="
+    },
+    {
+     "name": "MLQ.ai（引述彭博社）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFT7eP2mQNX1DZBfTCu79nAZDGp2foUxLG9SpH3bdfkLtfrPjocxYhiLaWNJ-RiqFV9VCqgqcC4kSJlLVMrpfKCa-hN_ToMsjyT184Hv1g1W-xqe7vMSuWh4tIys0f2toIc7jzOd4y2XQcSneLsIkvjUNC9HMdT8UpsvyKh2mtbxIi5c_J7i6f2KFtjelxSPsKqmsY6m-i7uHeEjLVSXCFlloGChqswkP9_MQ-kCtc=="
+    },
+    {
+     "name": "DailyAI（引述彭博社）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2xPZ6gHknPha-bZLb2J5y1JnDPSniYfnh8Ix4u_8Qept-yVH4AvkHWpVU9kMYisRTNLQpI_8k-BS7xbmBK_fvo7jZO6-MP2XfkysFSraOjxei4Le-r-momTxQJM4QCB_LidQL7xZANlUcHu3kNIdfxbIvnCuofLsXfa69odTSB5uYaJ-MCUO_LtNJoZA=="
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "Pangram CEO坦言AI检测非万无一失，混合文本是短板",
+   "body": "据 TechCrunch 12 月 6 日报道，AI 文本检测初创公司 Pangram CEO Max Spero 在 X 平台发声，呼吁外界不要将该工具视为万无一失，承认误判客观存在。Spero 称团队对将纯人工文本判为完全人工撰写的准确度很有信心，但纯 AI 文本未必都能给出满分判定，而在由 AI 起草再经人工润色的混合文本场景下表现仍存在明显短板，目前已将其列为首要改进方向。在高校作业核查与内容审核广泛引入 AI 检测工具的背景下，该表态再度凸显单纯依赖检测分数做判定的局限。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRFoYg1cRnxfGtA_B11NIhBBM5GPhKS5gYlFxTcuq4jHi6hKEyLB5IDpiioINH_fPPqwarGR6PcwwDk56TvdJOG9ZOqsfPgGu5RDn4tqE9azjTnENwdO62PsX3xeDHIJOilhEwPr2j7YZ_I63HzFDbVtrTAMkkjHyOKYv7D-6n8ftUp9ODacBLs5ePPKzwmWdIhdVf3aq4hD04zyE=="
+    }
+   ]
+  }
+ ],
+ "scan": {
+  "checked": [
+   "OpenAI 官网与开发者社区",
+   "OpenAI Help Center（ChatGPT 发布说明）",
+   "ChatGPT 与 Codex 更新日志（learn.chatgpt.com）",
+   "OpenAI API 更新日志（developers.openai.com）",
+   "Anthropic 官网新闻室与状态页",
+   "Claude 发布说明（support.claude.com）",
+   "Claude Code 更新日志（code.claude.com）",
+   "Google 官方博客与 Google DeepMind GitHub",
+   "Meta AI / 英伟达 / Apple Newsroom 搜索",
+   "SpaceX 官网发射日程",
+   "xAI / Mistral / Hugging Face 博客搜索",
+   "OpenSSH GitHub",
+   "英国签证与移民局（GOV.UK）搜索",
+   "中华人民共和国教育部官网与中国教育报",
+   "多邻国 / 雅思 / ChatGPT Edu / Claude for Education / Gemini for Education 搜索",
+   "X 官方账号搜索（site:x.com）",
+   "TechCrunch",
+   "The Verge / Ars Technica / Wired / The Decoder 搜索",
+   "MacRumors",
+   "9to5Mac",
+   "Reuters（转载）",
+   "Axios",
+   "Bloomberg（转述与专栏）",
+   "The Guardian",
+   "ITV News",
+   "CBS News",
+   "AP News",
+   "Business Insider",
+   "The Washington Times",
+   "The Korea Herald",
+   "The Korea Times",
+   "Crypto Briefing",
+   "MLQ.ai",
+   "DailyAI",
+   "Fast Company",
+   "36氪 / 量子位 / 机器之心搜索",
+   "EdSurge / Inside Higher Ed / The PIE News / ICEF Monitor 搜索",
+   "Techmeme",
+   "Hacker News",
+   "Artificial Analysis 排行榜"
+  ],
+  "candidates": 142
+ },
+ "watch": [
+  "Character.AI 破产资产出售听证会定于美东 12/7–8 举行；SpaceX 猎鹰 9 号 OneWeb Launch 21 任务定于美西 12/7 上午发射",
+  "英伟达预计 12/9 前补交 10-Q 季报，黄仁勋定于 12/10 出席美众议院情报委员会闭门听证；美商务部长卢特尼克暂定 12/17 作证",
+  "谷歌智能眼镜定于 12/10 开售；英国下议院委员会限 Anthropic 于 12/11 前以保密方式提交未删节 METR 安全报告"
+ ]
+}
