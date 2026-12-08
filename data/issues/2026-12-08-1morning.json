@@ -1,0 +1,294 @@
+{
+ "key": "2026-12-08-1morning",
+ "date": "2026-12-08",
+ "edition": "morning",
+ "createdAt": "2026-12-08T15:53:11+08:00",
+ "headline": "SpaceX与特斯拉叫停合并谈判",
+ "items": [
+  {
+   "cat": "biz",
+   "title": "SpaceX与特斯拉叫停合并谈判，解散特别委员会",
+   "body": "马斯克旗下 SpaceX 与特斯拉于美东 12 月 7 日分别发布官方声明和监管文件，宣布终止潜在业务合并谈判并解散双方董事会特别委员会。两家公司指出，特别委员会未能就包括估值在内的交易条款达成一致，后续将各自推进独立战略与业务路线图。SpaceX 今年 2 月合并 xAI 并于 6 月上市，此次潜在数万亿美元级合并告吹令华尔街意外，周一特斯拉股价大跌约 10%，SpaceX 股价亦下跌约 3%。",
+   "score": 9,
+   "tier": "lead",
+   "summary": "SpaceX与特斯拉因估值分歧叫停合并谈判并解散特别委员会。",
+   "sources": [
+    {
+     "name": "SpaceX 官网投资者更新",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsgLSV5pwzTDOJHa6rKM0Alcd0G_0o67bVj-UhaNgqEEM-OwIGLbi3e0ho4YCkFfHhuXDJHuY7HTD1WOHrX2czlLWK996XUNJpy6VxNzIZpyEgR8PCkzBIPmuZtG94E4vPbtQYOWMYxuiNDG2yhv3q1iCqH3uUtlwt59sq7IpPV4szZFp5pEb1fCd0pLPJWTce3wSfKX-lz1Wm7Tk-82h77epp5zcrtB7q_8yROlyJYYRYw7U6G5Vgww=="
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF85XchOVjwaLoPk87OsNWsvlo5B3IuL-q_bYfywY8Kwx70a4Uy7VVKDtF73MeFlEJExvK-3JQtx10253wkMm0cuY8pVShxVUK3YvFKzsG5yxRixC8WiMTxpdBPPyX-YgNcGvVvx9h4NIYjEwrxopgNagu0kwum06iqHhyJ8a_UcrOmd71HtT-rzJRgYtrrtnm5tiOrqA=="
+    },
+    {
+     "name": "CNN Business",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7ezOh-sp5088Gqxhax8fcGYywTOHR453JFDG2SDAc7WTYpjOMQTe_7f4FdEzblt69gPJe-s_EIPcxuoRg-PTv7BsL8zHlNareP0tQhErtq4GPrX3dSecyHIvFhNGLXtJrRRZatRUYszY52MXPfwCEiyHP_28="
+    },
+    {
+     "name": "Los Angeles Times",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYOZ4XNdsArAzd4rRTw98bZsFruEXyr58OYy6-p13JlvM6B0wlS3OwXSyUw46Gx4H6GeVHpQM4fLQToukf_hjzOhgDswUbU9JuyVPtj0t0QT1p-WNXObFoV6nZwK36Hl6u8jklV-NLaqHIjSUpTITXucqA14aosNMh-3uRUcneNzyQqTQH4ZXThpw="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "《纽约时报》起诉SpaceX旗下Grok侵权，索赔数十亿",
+   "body": "据《金融时报》与路透社报道，《纽约时报》于美东 12 月 7 日在旧金山联邦法院起诉 SpaceX 旗下负责 Grok 业务的子公司 SpaceXSI，指控其未经授权使用数百万篇该报文章训练大模型并在联网检索回答中直接复用新闻内容。诉状称 Grok 不仅逐字复述、高度概括并模仿该报表达风格，还将读者流量从新闻网站分流，威胁整个新闻出版业的生存。这是美国新闻机构首次就 AI 训练起诉 SpaceXSI，《纽约时报》要求判赔数十亿美元、颁布永久禁令并销毁包含其作品的模型与训练集。",
+   "score": 8,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "Financial Times",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF73UpGdnqhUnRyHDA3tQwrWB3d45Qu5egpQDGavO_7qRDgrqf_BFO_UNgMK2q1nrPzDfUvTsAssC_aZzk5yaminViIQ9rHdlN6-6TCcuEToksW5Po6m8KIok1WYx48HRIB6EsDp4pwfIl5cwNWxfsm5Qfst0_7IHwBIyawfI8u_na-5bU="
+    },
+    {
+     "name": "The Guardian（Reuters）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkb7HgrVATNBxaFuCopmXWskLvnWd4Env_VGk1GTwAG_affvMHnghdKiANwEUr30t7OSDmLVsA2LTUxHKLlPhkze915sNiBgOCvBjF2TaHFsaDS9wkJPe6AGJ1TX2KrkRaNL5WTx1Oy5ACzTxucoDD18bI86Ot4ktY_t7p99D3CA1JnUrB1FijxeCJhSS7Q0V5rGtygjWrrLyszGUYkVd6uqT-8CDhuqCq8w=="
+    },
+    {
+     "name": "TNW",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRYVT-GWrxLqp2Xc2iurITim9RfyJs5uCOIXU1j4xxooe99bqg5_CLFkkYSY_REYNpFsU4YE4vm2-xJpWXmZBvTxq-rvX5Ax7e_H4n2uxvPYNvSRlnO94h0Sco_UuZtpNQU705oAOmW38fOSBFttf32bDFsA=="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "美国联邦与加州齐推AI强监管，拟派驻审计员并叫停训练",
+   "body": "美国加州多位州议员于 12 月 7 日联合加州总检察长 Rob Bonta 提出多项严厉 AI 安全法案：AB 1（ASSURE 法案）拟向 OpenAI 与 Anthropic 等前沿实验室派驻州政府指定的第三方审计员，要求每 90 天及重大发布前审计，并赋予州官员紧急叫停模型训练或发布的权力；SB 27 则拟限制大型实验室用于递归自我改进研发的算力。同日，联邦参议员 Elissa Slotkin 发布 AI 治理蓝图，呼吁立即暂停前沿模型研发、新建数据中心及高端对华芯片销售，并仿照核能监管设立独立 AI 安全机构。对此，Anthropic CEO Dario Amodei 在 X 平台表态反对美国单方面暂停，称仅在纳入中国且可核查的全球协议下才支持暂停，现阶段更现实的路径是强化监管、芯片出口管制与实验室安全防护。",
+   "score": 8,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "美国参议员 Elissa Slotkin 办公室",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTx41cUD95X5xRac0eNGYazU_MrOx3ACdNPvtr2GCH1IOCkglBiZtsqhHvrlcME8RZRSnBlE_73OOlTLrYwRf8cYkygBVkfi7WCDQm4DytLQgYVHZ4BUZVjfH3AoUMz5k6DdC1HiLuYTeSUsM8r-d3E7F5farAH9Yut3J6SfIty3_e1gXA_rnbfDCis2ykUY7SLSI1XMYlOSn9SB1hr9Wy0B-f3xMJDBJMiMvtIgWjLRcjzYm_j7Y2R3ARDbR5-ZLfUAErC-H4"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2ZpWF2IgkaE-NmfE9qg7lBCgCWBUScC7UDSDv-1f-71nlANmZTT5kZWAiiBCcK9OzyVgFjMRMIMGlJY5QVzGBUekxhPuynhfT2e2aDsiDHEKtkjAzH5bxHRq64mpEyPzssafuy3Pi6hswF2Y2mL2zxafVgvyICRz9Tz5Anvop1yN4Yy66zVnMhkIJGCNaGBl3QlKjmZE9S0DMu3rBhmuzpvDCi5M="
+    },
+    {
+     "name": "Quartz（引述 WSJ）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv6g1XkhtGql44KEOrtIjV97KAFc4x_ed4iqonL39M28dTIPdVWATHUDfIMbKu0aHhz9oTnm9-Tq8Q39P0U6tKZcnpD0QXZm5aNRS73nw1B7-XEN1s-aa6Guke29SuKveCWoDH3FDgvAXOhGz26KES21FmmHwUYuzeJRfe"
+    },
+    {
+     "name": "Quartz（引述 Bloomberg）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAIPBu41T4oKy9h3lYCgMntAPyxTucZcBpFiRGCIuyC-1IqP1iCzaNVIP1Wc29AN3FXz6aD5wrBHKHZXkVyjapqOVxO8C7oyid5XyzqIuNYmBNdgo4dhdVaArml66-RZC4e7Ogj_YHMxOgew=="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "新进展：英伟达曝对华收购密约，董事会斟酌再延季报",
+   "body": "美国众议院外交与对华特设委员会于 12 月 7 日公开英伟达总法务长 Tim Teter 的宣誓问询笔录，证实英伟达 2020 年为换取中方批准其 69 亿美元收购以色列网络公司 Mellanox，曾签署非公开协议承诺不将核心技术迁至美国并持续对华供货；CBS 与 TechCrunch 指出，DeepSeek 随后便利用 Mellanox InfiniBand 网络技术弥补了 H800 芯片带宽受限问题。同日据 Semafor 与路透社援引知情人士报道，英伟达部分董事不愿仓促赶在周三（12 月 9 日）宽限期截止前补交 10-Q 季报，倾向留出更多时间厘清财务报告与内控问题，若再逾期恐影响其融资渠道及 1500 亿美元股票回购计划，拖累英伟达股价周一再跌 5.7%。此外，《金融时报》披露，随着美方严打经东南亚走私芯片，部分中间商已转向英国、法国、德国与丹麦等欧洲国家为中方采购英伟达 AI 芯片。",
+   "score": 8,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvUSA1_acNSZV03dJwzIHphz_iB0jsrM8zKyHgPPz1cT1krl_mmixXJoHEuZv81giIcbBEJJB-OTZCOuCMT2uKs8cUnMgB5c6Qn3Bm7rSd2EySm8ExwMCYqIZi5zPbJikoiRGLcAh7wSFU3NoUomAF51a3b_uP0YJlRWFhPHy76ZMY6gniqmx6mskJPMe04v4cJ8vlnBsQkC3SMapjsTSyEBAWYg=="
+    },
+    {
+     "name": "Reuters（WMBD 转载）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-UTvrULK7ahRGG8gHtzoRoPUmxCs7n05qAofQU3d7eoHZLk_0rGBOJ7CvqLs7Y_jKITqNni-puAYjJPsEsL8X9VzzNOIr9FYTosdmPnWZzKm2x9_1Lgl9IEe6AdgnI221XlwT9SJBziQFWVIBmRwUcIXMYMUXYRSGttUrLwC9RKn6rHQI6Y7uaNTo5rZgfgERq54ht1_P-vzKvjQ577qhOlODZcLCtJcs-UrrKIk6aqsgJ3g="
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1AjxNDxBW39BsQE13YoM9SPJu_AaV-k11WnDG7i-XJqPcTv05SxLNCDNNowusWL7KC_tLn7ywXzVRTDbZfpCaFsegPeQbmkLzrVlPrDxnuzkFkTqeCwlHJJYmN9ISDwwDo_nFUsdEiCL1ugF5wqzBwIXSWzorjxQ7N3rj-d9aw7FNtXc="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "蓝色起源首轮外部融资超百亿美元，OpenAI与英伟达参投",
+   "body": "贝索斯创立的太空公司蓝色起源（Blue Origin）于 12 月 7 日宣布完成成立二十余年来的首次外部融资，在超额认购的 A 轮融资中募得逾 100 亿美元，估值突破 1400 亿美元。本轮由 Coatue 与贝索斯共同领投，除高盛、摩根大通与富达等华尔街机构外，亚马逊、英伟达及 OpenAI 均作为战略投资方入局。蓝色起源表示，新资金将用于加速新格伦（New Glenn）重型火箭的高频发射，以及 TeraWave 与 Project Sunrise 卫星星座的制造与部署。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Blue Origin 官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD28mjugE-k5f4luxYRlsrDr_Gsfwb_Nc16pn_G1Q4Qqta-wDbzUfaRxulRQngCD8MS6PLTHrb0vQkZy1ZpPfx98SQ-rvf33S9iX4h9w59ae3XxlgqkESgahcAbKM9yBn6yiaOQjxGGslTKdsgLJq-x7BL35xP9cnyWbf2ggrpLgRSk6H5Q_gXMQ=="
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXZqRXUmEvn_kj6XqSIoisUom2cd4nom6MeI8Eyb1sGPBV_8fGWrxdeF8c6HJoA15dm_xNfNNnGw1IIIKu5L9TuZ-EdjzJwOv7OqqmfRz32F6xCLFWP7nDW7YfIzSylRPKT3TUeJ4IL0SA5eFdDtRbL9_z0DOVwPLbMvDUDwijlwzBdI16lU9SAXnMcF4wN2TmigkpvW28RiG3VNdL_fkO6u5Yn6QBqQ=="
+    },
+    {
+     "name": "Reuters（Westlaw Today 转载）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmviWukT16dFrJECpG5PZ22pAVZROsNCWyPNE2ddKj2RVnThGpHlpdxBU3yfgfc6SNvxVxui-mgInAZNFTkrqfVOZRw8-fNHutb08aqNeoeJRwH3o5N0cWghzVpXrRdkdy4ORXXG95vgKHVlduF8Bh8f1CO9_0yXXdl4ycI4fHWcZTMAj1wb7K8dn62xctIVT1qrVFQ_sAiHkp16BZARv4aik4xFAYya-GpjVh4NrguhF-HPvPUE0n7Xh0YljXV1SanYMUeduB"
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "OpenAI、微软与英伟达联手推AI智能体上下文互通标准",
+   "body": "OpenAI、微软、英伟达与 Notion 于 12 月 7 日联合发起“可互操作上下文（Interoperable Context）”倡议并成立行业工作组，承诺推动开放标准以打破 AI 智能体之间的数据锁定。四方将在 MCP、AGENTS.md、Agent Skills 与 Agent Plugins 等现有规范基础上扩展协作，使用户与企业可在切换不同智能体时直接复用知识库、工作指令、技能插件与文档成果，同时允许各平台继续将对话记录、个人记忆及专有系统状态保留为私有。该倡议已向全行业开放加入，不过此前发起 MCP 协议的 Anthropic 暂未出现在首批成员名单中。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Interoperable Context 官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx8QRn7tkAkOMjCXUcFVudLsc_tt8hylfNRCSordwqCn__q3ruA-Tr8P6xKX_F-dA5wsDrOU1OACJAlco502JzwcS9k0yLSnE9yMR69XpvZ0MBH0Ab3XNQsPt77rN_xy_7"
+    },
+    {
+     "name": "Quartz（引述 Bloomberg）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-zRvliupQcUn6Nm6HQIGBUN3M71W32FHIcaAN1kVkmv1wk9TX6Hmxt4Alj7vu9azuWBal0NEk7Giosgqj78Iw3EHNWdKYrszyFKj3MLEczfZJsaOey6KJo2lPPlb15EBKE7twIxjk24vxpw7cKaVJmrKu3TWgnlo="
+    },
+    {
+     "name": "PYMNTS",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYTcgIjBp_j3bshgRXKv3nFf3lOVeQotpd2oAGkb1EP86uY6MUYxJjAse3U6cW1nq2vBn-p5ANiw9S6kzoO7J7Dfqk4DjyS_ZHqNhJ547Jyd_c2A_caUXJ7QlfV7Re2eYY0tbQqPTZsbHhWaEpBz6RbWe1a1YNLmdcEjndLKpdEoOrEzQiG1LMRD2n-qDlilu29iivVIfWPN9U1EU="
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "Meta个人智能体Muse登陆欧盟并接入CarPlay",
+   "body": "Meta 于 12 月 7 日宣布将个人 AI 智能体 Muse 正式推向欧盟全部 27 个成员国，面向 18 岁及以上成年用户通过 iOS、Android、网页端及 WhatsApp 免费开放，并提供付费扩容订阅。Muse 由 Meta 超级智能实验室的 Muse Spark 模型驱动，拥有独立云端虚拟机，可在用户审批下跨应用完成差旅比价、购物填表与邮件处理，并已接入雅高与 Trivago 等欧洲本地旅宿伙伴。同日，Muse 还上线了苹果 CarPlay 语音对话支持，Meta 亦预告未来数月将在欧盟地区将其引入旗下 AI 眼镜。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Meta Newsroom",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF88lG1ENWfR9R24kT2jiFQjEqA5RSi6_TD4IUJ-r7mH5JjWUjIAV9bHrID_7FGe8Rt959LucsREyr2lKx81F-RG0GRDlywpzG3o-tcF3u5-z50YD5KxvAe2nGCsd8eq3NLq3TyZ0paApxoVpZKni48a0Rk0mL8cSuMbKmRaz-Rg8Edg_UT3V8="
+    },
+    {
+     "name": "Reuters（Euronext 转载）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoFkl4RkLF6MfvYSmn3qFPKOwojbZISePL6CT8pJRk2bqGDAiwjYR6CP7lsA-VcwJ0gMYbZdL08klZnPkLHR-auo7-SuPiHOsimn-_EbhPrpQjb__WxXoqwWP99fUtn5jbTPAeUWGBcso9IyqGDfuo9OWSK0k6TU336WhE4xvIPQ=="
+    },
+    {
+     "name": "9to5Mac",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAKac2j04VglqRuLlOzBsAc1V6m_0H6MishZvVk6Nark39JnWIQtoA82KHd3ep00k6IOZPP4s19vau5B8xnVAzjgcDIGiGllLVMoofhhPrXonCCpyZSnsKGr7h1I64lk33_xCS9ZAElu2t9B9YV2wh8LXSAjCF_YidrjrWzjx95RvrPvID-g=="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "英国高校失担保资质，应届留学生无缘毕业生签证惹抗议",
+   "body": "据 The PIE News 与《泰晤士高等教育》12 月 7 日至 8 日报道，英国白金汉郡新大学（BNU）因国际生课程完成率仅 73%（低于 85% 门槛）被英国内政部吊销学生签证担保资质后，已告知应届国际毕业生留校读完课程将丧失申请英国毕业生工作签证（Graduate Route）的资格，须转学至其他持牌高校才可能保留资格。该决定波及校内约 1600 名国际学生并引发校园抗议，英国高教界指出，在英国政府持续收紧高校合规门槛（明年 6 月起完成率红线将进一步提至 90%）的背景下，频发的停牌风波正令海外申请者对赴英留学却步。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "The PIE News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0-0EDoB5iDNcj6-AqH7QTZ3FxApF681v69Bd8w4t0r8IWIEBOVqPUmBA7D0aTqrxSLKpt-WROcFHKJkTO_Ws0zOHrKbsxScyd0vhahxFf2u4ehtJG1ZsMnNRlUtrBLuS-137tn8v62Bukbnq5WUx9Yg0S63-qYG3osFj2WO6ba6PFLQQG03BqANsi07mywS2YrkXt5Ou9xSyStGb1PwD1aAZEcjOVNd7oftU="
+    },
+    {
+     "name": "Times Higher Education",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu8mufK5FRJidMxCrkC_AebE1mFcAdBscUh7FSFcd-0mSqgi4rTVVIfJYexk7QGcgoAIyaMk6EJjTA2zRpV8i2HJ_zhkDtioZ0BiQjnCcrn6gpU0hWb9icCVqy9TaGhQHfofwl8mE85oR6y7bp_PW0Ss6CPIWF5Y36xq0eVt2sL63P-qKkL56dpnESA_B_C1Q3IsB6"
+    },
+    {
+     "name": "英国内政部（GOV.UK）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN3tbndW1BxrIg7fphoEAa3pL6P0n_9RPqAt2RL7Y8S4qAQdgRCLd37Usd4H_gc__7IPg1DCvlb609uXmCJWQJGSzAt_lscPvq8_oxbzpgPMErk1HmUQ8zAuETOFbpneLZXyLImERXhZuh4PORBN8C9upcZYampkc8wzMv3rrkg6kNYqwOjaxoxinJYtt-Ot9kMIa0zNNf"
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "title": "Anthropic半年实测：用编程智能体难增论文产出",
+   "body": "Anthropic 联合麻省理工学院研究人员于 12 月 7 日发布一项为期半年的随机对照实验报告，面向美加两地 1208 名定量社科学者展开追踪，并向其中 400 名此前未用过编程智能体的学者免费提供两个月 Claude Code 权限。结果显示，受试学者比对照组多启动了 14% 的实证项目，在数据清洗、分析与稳健性检验环节的 AI 使用率明显提高（免费期结束后 31% 转为自费订阅），但六个月后其论文投稿与发布数量以及评审质量得分均未高于对照组，数据获取与论文写作仍是主要瓶颈。报告同时发现，对照组社科学者的常规编程智能体使用率在 3 月至 10 月间自发翻倍至 40%（经济学者高达 72%）。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Anthropic 官方研究报告",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWh1iCEARyIo7wyhVuZXVSw-b47G-4ST7AXdJTIg1NU1XZbTR6TtvfVEwNPklKYPN74ovGIn4Yqr0NoNbHPRDqK7jiX_F_4VsKBAsogl4_W9mJru2OOOqNfHjSZ-2h49N6im7doPNNykW1Qw=="
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzxoCReN3jfWFoQbv2YXwRZcEGKhfZ_ZdahnpxUe5dE9-kvBz1hpkD6yzwrp1zzkiKj2rrWz1kzSKgzOEEYNeMKOKKdZUIRUkeYrPnhJ3YPlSN2FyvI5ke3mHOvHtuwBAlAR1aDWmhbOPGKDDVBtBMon54SH9-lcQjS91g5uE58jfx8AqzIzPrmP3vvZpl"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "OpenAI请求驳回校园枪击案诉讼，否认负有预警义务",
+   "body": "据 TechCrunch 12 月 7 日报道，在美国联邦法官裁定拒绝封存 Tumbler Ridge 校园枪击案枪手的 ChatGPT 对话记录后，OpenAI 提交的驳回动议完整去遮挡文本正式公开。OpenAI 在动议中辩称，作为聊天机器人开发商，其并不负有类似心理医生对特定危险对象向警方预警的特殊法定义务，不应为用户犯罪行为承担法律责任。此案源于今年 2 月致 8 人遇难的校园枪击事件，此前报道称 OpenAI 曾于 2025 年 6 月因涉枪暴力内容封禁枪手账号并内部讨论过是否报警，该案裁决将直接影响 AI 厂商对用户危害行为的法律注意义务边界。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4oT4Oj1Zwt4hJIIxWFG6Lar9JVgcnidoR3fsEuQVs88aVnLWgcTs07vIW5AwSuPzw7hv_lRGpvRLv5B50V6G2X9utUUsrS8kPr2ll86gKYH4GMUoO5Zq88_SZEbxDdSQ4CgAXSTKKqmS16BJmq3iTzJMnCGAUfGOKrKgmOWTy4HJdekrvdJ3YSU5epZXhTHU_Eav4YZIfkMcMT3fqXZdlA1Ku_gV_u56kbYRds9uNF5Yke76bX9L02-8w0gnVCLI="
+    }
+   ]
+  }
+ ],
+ "scan": {
+  "checked": [
+   "OpenAI 官网与开发者社区",
+   "OpenAI Help Center（ChatGPT 发布说明）",
+   "ChatGPT 与 Codex 更新日志（learn.chatgpt.com）",
+   "OpenAI API 更新日志（developers.openai.com）",
+   "Anthropic 官网与研究博客",
+   "Claude 发布说明（support.claude.com）",
+   "Claude Code 更新日志（code.claude.com）",
+   "Google 官方博客与 DeepMind 搜索",
+   "Meta Newsroom 与 Mini-Frontier-Lab",
+   "英伟达官网博客与 SEC 文件",
+   "Apple Newsroom 搜索",
+   "SpaceX 官网投资者更新与发射日程",
+   "Blue Origin 官网新闻室",
+   "Interoperable Context 官网",
+   "xAI / Mistral 搜索",
+   "Hugging Face 博客与每日论文",
+   "美国参议院与加州议会新闻稿",
+   "英国签证与移民局（GOV.UK）与白金汉郡新大学官网",
+   "中华人民共和国教育部官网与中国教育报",
+   "多邻国博客 / 雅思官网 / ChatGPT Edu / Claude for Education / Gemini for Education 搜索",
+   "X 官方账号搜索（site:x.com）",
+   "TechCrunch",
+   "The Verge / Ars Technica / Wired / The Decoder / MIT Technology Review 搜索",
+   "MacRumors",
+   "9to5Mac",
+   "Financial Times",
+   "Reuters（转载）",
+   "Bloomberg（转述）",
+   "CNN Business",
+   "The Guardian",
+   "Los Angeles Times",
+   "TIME",
+   "Engadget",
+   "Quartz",
+   "CBS News（转述）",
+   "机器之心 / 量子位 / 36氪 / 晚点 LatePost 搜索",
+   "EdSurge",
+   "Inside Higher Ed",
+   "The PIE News",
+   "ICEF Monitor 搜索",
+   "Times Higher Education",
+   "Techmeme",
+   "Hacker News",
+   "Artificial Analysis 排行榜"
+  ],
+  "candidates": 168
+ },
+ "watch": [
+  "英伟达延期 10-Q 季报原定美东 12/9 截止（部分董事斟酌是否再延），黄仁勋定于 12/10 出席美众议院情报委闭门听证",
+  "谷歌智能眼镜定于 12/10 开售；SpaceX 猎鹰 9 号 NROL-53 侦察卫星任务定于美西 12/10 发射；苹果 iOS 27.3 正式版预计下周推送",
+  "英下议院委员会限 Anthropic 12/11 前提交未删节安全报告；ChatGPT 自定义 GPT 与旧版语音定于 12/11 下线；Character.AI 破产听证延至 12/14–15"
+ ],
+ "updates": [
+  {
+   "product": "Claude Code",
+   "text": "v2.1.339 代码模式支持远程控制与 /fork，远程会话可看命令实时输出，跨账号续聊前弹窗确认。",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "name": "Claude Code 官方更新日志",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE33oCveFYaLRHnSkP92eJTfVZ9Hg7y4QXnzgyniOvUVR8XfClZbuCGR2u57M8NZxsCbre6-BD5lCtaMaCCDR47M1a-bh6-GmHVBR61WnCz3zYKR_P-pgU4ZU7MG-W2cA=="
+    }
+   ]
+  },
+  {
+   "product": "ChatGPT",
+   "text": "商户现可在 Business Hub 生成专属直达链接，一键分享给顾客直接对话其 ChatGPT 商业智能体。",
+   "date": "2026-12-07",
+   "sources": [
+    {
+     "name": "OpenAI 官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf_bs8umy-hb0AjRjtUEThkNF-LEq72S4t3V-dub-piyRqe4BS54zKkR_IJLehA95oVxzdV4p0se71ZWdJMGAnzhisLPD3q9RyWr7cDt5WY7Tr83uHazqSH5ZBQT71lpycjKf_a3EfTMyAsCLG7w=="
+    }
+   ]
+  }
+ ]
+}

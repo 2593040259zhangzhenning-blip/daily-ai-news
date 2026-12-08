@@ -1,37 +1,37 @@
 {
- "date": "2026-12-07",
- "headline": "美NSA拟严管AI密码学研究",
- "updatedAt": "2026-12-07T11:49:45+08:00",
- "count": 8,
+ "date": "2026-12-08",
+ "headline": "SpaceX与特斯拉叫停合并谈判",
+ "updatedAt": "2026-12-08T15:53:11+08:00",
+ "count": 10,
  "lead": {
-  "cat": "policy",
-  "title": "新进展：美NSA拟严管AI密码学研究，要求先审与许可",
-  "summary": "美NSA拟要求AI密码研究持安全许可并先交审核，谷歌等三巨头已暂停。"
+  "cat": "biz",
+  "title": "SpaceX与特斯拉叫停合并谈判，解散特别委员会",
+  "summary": "SpaceX与特斯拉因估值分歧叫停合并谈判并解散特别委员会。"
  },
  "items": [
   {
    "cat": "policy",
-   "title": "新进展：美司法部长称暂未见英伟达违法，CIA指黄仁勋失报",
+   "title": "《纽约时报》起诉SpaceX旗下Grok侵权，索赔数十亿",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "韩国政府拨款200亿韩元，明年起为大学生免费订付费AI",
+   "title": "美国联邦与加州齐推AI强监管，拟派驻审计员并叫停训练",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "英商业大臣拒绝立新法限制前沿AI，称恐令英国断供顶尖模型",
+   "title": "新进展：英伟达曝对华收购密约，董事会斟酌再延季报",
    "tier": "must"
-  },
-  {
-   "cat": "research",
-   "title": "DeepMind悄然开源近2.8万篇AI形式化数学论文",
-   "tier": "brief"
   },
   {
    "cat": "biz",
-   "title": "1亿美元估值AI编程创企Anything宣布关停",
+   "title": "蓝色起源首轮外部融资超百亿美元，OpenAI与英伟达参投",
+   "tier": "brief"
+  },
+  {
+   "cat": "product",
+   "title": "OpenAI、微软与英伟达联手推AI智能体上下文互通标准",
    "tier": "brief"
   }
  ]

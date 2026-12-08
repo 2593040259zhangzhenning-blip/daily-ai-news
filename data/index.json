@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T03:53:07+00:00",
+ "generatedAt": "2026-12-08T07:57:00+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -483,6 +483,14 @@
    "headline": "美NSA拟严管AI密码学研究",
    "updatedAt": "2026-12-07T11:49:45+08:00",
    "count": 8,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "SpaceX与特斯拉叫停合并谈判",
+   "updatedAt": "2026-12-08T15:53:11+08:00",
+   "count": 10,
    "specials": [],
    "models": []
   }
