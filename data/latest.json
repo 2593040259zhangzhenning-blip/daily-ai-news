@@ -1,37 +1,37 @@
 {
- "date": "2026-12-09",
- "headline": "Anthropic禁Claude破译加密",
- "updatedAt": "2026-12-09T15:11:22+08:00",
- "count": 9,
+ "date": "2026-12-10",
+ "headline": "谷歌Gemini智能体接入竞品模型",
+ "updatedAt": "2026-12-10T00:26:30+08:00",
+ "count": 10,
  "lead": {
-  "cat": "policy",
-  "title": "新进展：Anthropic禁Claude破译加密标准",
-  "summary": "Anthropic全面禁用Claude研究加密破译，美媒曝缺陷涉椭圆曲线。"
+  "cat": "product",
+  "title": "谷歌企业版Gemini智能体全球上线，接入竞品模型",
+  "summary": "谷歌全球开放企业版Gemini智能体，支持调用Claude与OpenAI模型。"
  },
  "items": [
   {
    "cat": "policy",
-   "title": "新进展：美司法部起诉三人借Megaspeed走私英伟达芯片",
+   "title": "美媒曝CIA向美五大AI巨头共享涉华情报，中方回应",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "微软呼吁明年上半年立AI安全法，警示智能体规避人类监控",
+   "title": "美国会2027国防法案纳入三项对华AI芯片严管条款",
    "tier": "must"
-  },
-  {
-   "cat": "product",
-   "title": "谷歌发布Nano Banana 3，支持拆解图层精准编辑",
-   "tier": "must"
-  },
-  {
-   "cat": "product",
-   "title": "OpenAI拟推固件二进制扫描服务，联合戴尔思科与英伟达",
-   "tier": "brief"
   },
   {
    "cat": "research",
-   "title": "学者借Claude五小时内在公开数据发现新矮行星候选",
+   "title": "谷歌首台商用本地量子计算机将落户麻省理工学院",
+   "tier": "must"
+  },
+  {
+   "cat": "research",
+   "title": "OpenAI内部模型现“更新感知推理”，权衡训练影响",
+   "tier": "brief"
+  },
+  {
+   "cat": "china",
+   "title": "英机构实测Kimi K3.1网攻追平Mythos 5",
    "tier": "brief"
   }
  ]

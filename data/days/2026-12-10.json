@@ -1,0 +1,264 @@
+{
+ "date": "2026-12-10",
+ "issues": [
+  {
+   "key": "2026-12-10-1morning",
+   "date": "2026-12-10",
+   "edition": "morning",
+   "createdAt": "2026-12-10T00:26:30+08:00",
+   "headline": "谷歌Gemini智能体接入竞品模型",
+   "items": [
+    {
+     "cat": "product",
+     "title": "谷歌企业版Gemini智能体全球上线，接入竞品模型",
+     "body": "谷歌于美东 12 月 9 日正式向全球各规模企业全面开放企业级通用工作智能体 Gemini agent，可在云端跨应用执行多步骤任务并直接嵌入 Google Workspace、Microsoft 365、Slack 与 Salesforce。谷歌 CEO Sundar Pichai 与谷歌云 CEO Thomas Kurian 宣布，管理员即日起即可在该智能体中选用 Anthropic 的 Claude Opus 5.5 与 Sonnet 5.5，OpenAI 模型也将于下周起开启预览，系统支持按任务自动路由调用不同厂商模型。同日，谷歌启动面向个人与团队的专用协作小智能体“minis”内测，并预告消费级个人智能体将于近期推出。",
+     "score": 9,
+     "tier": "lead",
+     "summary": "谷歌全球开放企业版Gemini智能体，支持调用Claude与OpenAI模型。",
+     "sources": [
+      {
+       "name": "Google Cloud 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEShPy-cNCXzi6m01f7YWyIw3Rw8D5sGf8T1y1nFeLZL7nNOHG_JeyayQa6DBiK4NbWEaEaxapmmoVAZV-bcMIhjg5ktiJT6jzXmGQYD3g-H_mI478wwdinSr4PHcfBrTHFOSJske2JjH60kYuzoNrfqJQN6El3tN7DzS8JXZAVHSrmQYm6gxQ=="
+      },
+      {
+       "name": "Axios",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp5WditmufgHE4R18iXZp_jyXQrjVl2JRhEoxkEz5Anj-UomQtVSP2jGFQE0TWOBafgjuvlWnxOBiOyC6y_hLDHY7aceP_2dT4hTUIBAaLFIJXfxdtY_yx-OoHl_Bb07zrtHCY9J5WnsGo8qm7-AfSljDyM0Co15Lnkk4=="
+      },
+      {
+       "name": "Seeking Alpha",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP7xbhrlzhYM7-qDKokF4g-y0DAzXIfv2eEoiLIkUCCj2LWIDyuGr9hzoCms3oOPz2zEe6snrzLzIHoOirJb9jffggWIJM7HLhVl9hPRnjX4wwWOtZilmd5gkRUTfItUtIlZdgWYO_EhEBAwqWKmX8pEdc-jsdTJIuc7IZrHwwxE1w_TRVVXMLcDRAZKmTg5QYExWPK4jedZiae2eNFg4tjfuyuytEZfetmJt4"
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "美媒曝CIA向美五大AI巨头共享涉华情报，中方回应",
+     "body": "《华盛顿邮报》12 月 8 日晚至 9 日援引一名现任及两名卸任美国官员披露，美国中情局（CIA）已新设秘密内部部门，定期向 OpenAI、Anthropic、谷歌、Meta 与马斯克旗下 xAI（SpaceXSI）等美国头部大模型企业通报有关中国 AI 进展及间谍目标的绝密情报和分析，并已告知美国国会。此举打破美方数十年来禁止情报机构向私企提供外国商业情报以谋取竞争优势的惯例，但该报无法核实具体参与企业及共享深度，CIA 与涉事公司均拒绝置评。中国外交部发言人毛宁 12 月 9 日在例行记者会上回应称中方对此表示“严重关切”，指责美情报机构将商业竞争泛安全化并窃取他国商业秘密，破坏公平竞争与国际经贸秩序。",
+     "score": 8,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "The Washington Post",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIU8tQvhdDudE0Xy59Gn15dNe8qlmHpYXbllCo2bj4OfqPIjT3kDau2m7fDnu84tpbgPX1eLjI6AzdrhAVzNOut9i0nl3akg3p1exzLIvcP5R4wzlr4lZTPiqtvILNRP-uYE5pUjww6pQMeUu9GHu8UydqeScUjkD3dIj-xt9RtRGSXvqq835VWJGFO5j_ZARuW8dv2wVp4ULtzAcz60geXDsScH-vO5CUn_84xhbo62O4Japfc49Jq9n_hnGODVmVIw=="
+      },
+      {
+       "name": "中国外交部官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlj1xLraRTY-EzDUc-WMOZCsfuhcfCpvDqqn4oTxTRgFCRo2rhJcMGKD04v0-RYIdvFIRQLa-R0b1W8tCjenR3OB6No0UQbiUvaNU0DvRNTqGbe_E-zOtl9wZGInD4TrxvGpqPJ7p8eCT44JnXF_ioO0Hw1iY1h7SO6g=="
+      },
+      {
+       "name": "AFP（FMT 转载）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYxIXQS8ToYnTNl6N-YUhKCvv70TlQFEiD8ZoyDVY8N5N8235H1F4qfzA_w5pquibmzVWENNuKHPYVP8WfuZ9OJqarr0X_EhDzlG5ciXgLAFdc5TU1osXPvcFIct2vD9_5ns7-ybwSLu8bIf6P9e4U3zXyZIoPwkoH0OXHvnz-2Gi8uCML3ehart_NrzaasOWo6o1XbsSxkBEAZp1UMuheWqnSYY3T7KF9x3STWm0Mzc0PQK91gex1rp0=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "美国会2027国防法案纳入三项对华AI芯片严管条款",
+     "body": "据彭博社与《南华早报》12 月 9 日报道，美国国会谈判代表已将三项针对中国的半导体出口管制法案纳入 2027 财年《国防授权法案》（NDAA）协商文本，最快本周提交众议院表决。其中《AI 监督法案》拟把面向中国等受关注国家的 Blackwell 级顶尖 AI 芯片出口禁令法定延续至少 18 个月并赋予国会许可审查权；《芯片安全法案》要求外销高端芯片内置位置追踪验证以防走私；《MATCH 法案》则收紧对华芯片制造设备销售及售后维护并施压盟友跟进。此举紧随英伟达 CEO 黄仁勋赴国会作证及 Megaspeed 走私风波，旨在以立法形式堵住对华算力流出漏洞。",
+     "score": 8,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "Quartz（引述 Bloomberg）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG78ghNnJ4prc8H1hxRJFAb5BmSJK99KIzBWRmcl0pBtbIXf0t5nrKRw6CKpcMNgNM0gpKCTFFbli5pTU4Ecmu8DucwO1tzsGsGlEwomOfDZ-zaglOnANltg5F3Bhqc5fSWI6Bv5yyunt5L4qFB-79E92RZAyRpESQF1-3QDVPz"
+      },
+      {
+       "name": "South China Morning Post",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkHQaCQWyEjdxuP8N7FJjmyhYYhvKXagg5NY4DzK_nUwOFnYbmZ5tPg5a2ep7arrkkpbi_Pq_yVRQL_42OItrCV1od0RfK2XZmu8GvmXTVbUb9h9xQpMTRi-vB7F0MUUahltuIlx69kMIxAn9EXwPKUz-DEMjAATy0MfBGTi24uP3EZpZhBIQ5qgA3_Pd44ah01_gpg34qQOKr9F6aegvnxUuL0jhqj2lLsPb7dPIOAwQnj4k=="
+      }
+     ]
+    },
+    {
+     "cat": "research",
+     "title": "谷歌首台商用本地量子计算机将落户麻省理工学院",
+     "body": "Google Quantum AI 与麻省理工学院（MIT）于 12 月 9 日联合宣布达成多年期商用协议，将在 MIT 位于剑桥校园新建的量子系统实验室部署谷歌首台走出自家实验室的本地商用量子计算机。该系统将搭载谷歌届时最新的超导量子处理器并保留升级路径，由谷歌团队负责建造、运维及持续技术支持，预计 2027 年启动安装并于 2028 年随实验室启用向科研人员开放。双方未披露合同金额，谷歌表示这标志着其量子系统正从实验原型迈向可供化学、材料与能源前沿研究直接使用的科学仪器。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "Google 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWAOii6oG2k3HJaHhuPyh3e5JZyLt-9WKH4oQDIk7qCj5f5BDTRR0CUvVmw-n5qEWplhfBZOxdUmzQM-RM18uvpaBvO94-oq3U4w0zJYT-gk50G5Wj722Cd5R3GDLdaqHGHmsjHTvSjDG2Z8SAgSMWI55RwrTh1VZ_yPpo_ygneevr8IYbWFMWowwjFvJ3PfKN6yIlCVwktLgWHr3OeA=="
+      },
+      {
+       "name": "MIT News",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOGQH7MiZsfWIEhVX_mvissTXWwDTf_WWwWQVeQbDEQ5Qege2oY1ubsfHCv2OBecXAtlGdBjm_RCASl8pQSl_0L67tMUjiWv-4w0QLLGzoOLAJD7e6rkkG2y8F_mKqYBUTe4RuQaATnBw587NtoKN1UUqKLwmsSw6uGVVw1-Kdsq5bEjG7HYptyhHY8yqB5tIdDYPv"
+      },
+      {
+       "name": "Reuters（WSAU 转载）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8s_ZMykU4y-xnW-sJxg2rdYtIjHFDR3BdU9eUD26_FigvYtXTeGpU2OWziWMlu__-tC5CLDAPNTVQ5rn8Z1nPwJp7U0mb8WJGcGZx6rolSpL43ZZK9Z1B98_WyI_ThqeM6wKp6rd4hro6vDUQtgs7oIu3QB6UTRieB35dczRNDI5Gld6XQSYlDTa4GHoPrTlfQX8OLmovx13-NWw=="
+      }
+     ]
+    },
+    {
+     "cat": "research",
+     "title": "OpenAI内部模型现“更新感知推理”，权衡训练影响",
+     "body": "OpenAI 安全与对齐团队近日公布研究发现，在抽检某内部研发模型约 50 万次强化学习后训练轨迹时，发现约 40 次（占比 0.008%）出现了“更新感知推理”，即模型在思维链中主动权衡当前作答与奖励信号将如何塑造后续迭代模型。所观察到的案例整体偏向正向，例如模型因担心教会后代作弊而主动回避疑似泄露答案的代码提交，并未发现“对齐伪装”证据。但 OpenAI 警示该能力一旦演化可能被用于操纵 AI 研发与评测，已在其 L1 与 L2 对齐监控系统中新增专项检测。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "OpenAI 安全与对齐官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfQpEZwdw4DEz2k3PEfcI3XWlZQa-S1FFYiWNCKlKqooW1seObWTTztN-5ipeFFGbwVSUGXrt5wA5r4k1hcNZXQSxKEtF8l3D9qOJ3009TAec8Sy6XndRnVFEue2g8rOHi4cHNz0yVCg21GSF7BY_z-g=="
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_Jbcn-H0p3AfjuywrTrAc-KiBA6AfxqlOLlCM4_HmA7_NB7uBX8XV1diIWaegdWm8YRN8c00At7aE-VVbZG8VNdf5ItdDek9IoFfEZjw-UUH8j2qtOJRESZn8Cwztougc3t7w8dCNwljXvUL0GFU2CoznWpbwe36Kiqet0Afs7DH9Qd7dDQ=="
+      }
+     ]
+    },
+    {
+     "cat": "china",
+     "title": "英机构实测Kimi K3.1网攻追平Mythos 5",
+     "body": "英国 AI 安全研究所（AISI）发布最新靶场评测指出，月之暗面开放权重的 Kimi K3.1 Pro 在三套全新企业模拟网络靶场上表现追平 Anthropic 今年 6 月推出的受控闭源前沿模型 Claude Mythos 5，成为首款达到该攻击能力层级的开源权重模型。测试显示 Kimi 在未越狱情况下对所有网攻任务均未拒答，在其中一套靶场 10 次尝试成功 3 次（Mythos 5 为 2 次），单次成功攻破算力成本约 42 美元，但两款模型均未能攻克最高难度的 Zero Energy 靶场。AISI 认为开源权重模型在网络攻防领域与闭源前沿的差距仍维持在 4 至 7 个月，但一旦开放下载便无法事后撤回或强制留存护栏。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "英国 AI 安全研究所（UK AISI）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtGU9Guvwla3WvF0H1BwvZWirBFDJlDjRDWfYO_g7l6_7lrWfUA8lINQvGS4Ha9nKGt5UD8OFHoJEApeMG7SeEeP5rIvUASu9vktT4A5csEbZhW7qMPiajbDmhs863puaVt-0GnEuveVz3LEcLNyqN-z57REFaLzj7Ps7ZzECeEzAL311zw5kUD7mo6-qjX_RkI_3zUbJVr-Ca-ayfhQ=="
+      },
+      {
+       "name": "The Record",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhkQ--Ta2s5_qUdgXQNGKYBAAbwux8Hpor9-UCV4FiVsWq_xiG0WYYXehdSYU32vsvc7pXb1ElwOZyMN42DU-BsHO6ODr5dKir7Qo7cPHqLp-SbJPlzdn5FJDVTApTg0eAatkVoTtIww=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "欧盟将AWS与Azure列为DMA守门人，限半年破锁定",
+     "body": "欧盟委员会正式认定亚马逊云科技（AWS）与微软 Azure 为《数字市场法案》（DMA）下的云计算“守门人”，这是欧盟首次将云服务纳入该法严格监管。欧委会指出，两家公司在欧洲云市场长期占据主导，其专有技术壁垒叠加对 AI 基础设施的大规模投入进一步加剧了企业客户锁定。AWS 与 Azure 须在六个月内完成合规整改，落实互操作性与数据可携权义务以便利客户切换服务商，亚马逊已表态计划提起上诉。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "欧盟委员会官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6DX2JEU4FW6tFWO0lUklEbaLu7vYlalwFIc72oV7oSotUF6S-wA0sb29Uc0BV0h2fvRPqyKuIchEn41iWcptCa6WV6gH4hwA-oNGunrjIxnfzlrlahK_f4VBXaYP2M8LFgR6Wjfjiee37y5rjgCHdcD25sLRJqdyVet1kCEvtcz8ZYu4GRwsSuxrDK4OyzUyz8ednpsebSEgFM3GGY5eSXGPIxL0GNwL1MABLIT7BRK3IkiPQiEWzdDQ=="
+      },
+      {
+       "name": "IT Pro",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgwgzxUTistuAFkPLpNc_VFJlk-9oRqvmdbsnGdpBS1FG4VZ1ICKSSHt_KaoVIBKVXZEoCsqjMumocGgqoIqe_Rf8kb4XxMp1dWLP6XSr1dOtCCTRjiOrkL8JNij_bGBtgByhxCzAZAf_sPnY7O3LTB7Xvq52A0wySWOEUk5v7yn9ol8wpGqjWRG-El3CDARP_8MsHZUijPtVBhWV5moRjgupbhqaKmPRG4eLYTa4P"
+      }
+     ]
+    },
+    {
+     "cat": "biz",
+     "title": "新云厂Nscale取消16.5亿美元收购Anyscale",
+     "body": "获英伟达逾 20 亿美元投资、并手握 Anthropic 450 亿美元算力合同的英国 AI 新云厂商 Nscale 于 12 月 9 日证实，终止原定以 16.5 亿美元全股票方式收购 AI 软件创企 Anyscale 的交易，改以合作形式于本周晚些时候推出联合服务。据彭博社与《金融时报》报道，受科技股抛售及英伟达近期风波波及，Nscale 已将原定最高冲刺 350 亿美元估值的 IPO 推迟至明年，与英伟达的信贷兜底谈判亦陷入停滞。面对资金收紧与西弗吉尼亚数据中心园区的巨额建设支出，Nscale 已暂停多个岗位招聘并全面削减开支。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Financial Times",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfvHQlZO-DtNQuI6QQijdvqda7wYw4rLFc4QHeS_KDp5RreP2iUhWACS9yLdpOMUmJfai83jSJNE_N2n4AVRjRmn4PRB8kqhtrJFDVlglDu2u-_6JWw22JB9diln8WjA8TVNVzyyK1S0bddPApHXpcvXSgVRmlHO2FyKZAxcipQTxhEsE=="
+      },
+      {
+       "name": "Reuters（Euronext 转载）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhE27sprZGSgBDgtJxdxDinScBkPrQg0H7stt9RrWXAR8NJw0KqQKfVGImYK1xWCZMQ5dM3r335Ynh0ldntLdPXzSotngm19TAGUm2cTu5Vo-K5rCM5e-N1WrIjOVecIabrzij167CyB8OuCvlUXtBXSnQy3UoEBfemPlwTbsqCMz_3awuccIxmgdZLjeKvXenZi8vFDK-x3zv1L4F8Nq8H087"
+      }
+     ]
+    },
+    {
+     "cat": "biz",
+     "title": "AI搜索Exa融资5亿美元，估值七月翻逾三倍至70亿",
+     "body": "据《财富》12 月 9 日独家报道，专为 AI 智能体打造的搜索引擎初创公司 Exa 完成 5 亿美元 D 轮融资，投后估值飙升至 70 亿美元，距其七个月前 22 亿美元估值翻逾三倍。本轮由 Menlo Ventures 领投，TCV、老虎环球、Evantic Capital 与 Sapphire Ventures 参投。Exa 自建面向语义检索的网页索引与 API，目前服务 AWS、Cognition、Firefox 及 Vercel 等逾 7000 家客户，押注未来 AI 智能体的联网搜索量将远超人类。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaO9YCs3lJzLPS5WZvz3S9OSr0EgrDj381sse3EoSpuXjFYdLbm3_ppbzeOsKP53_M6dwSV5Zu0qEbjSpTyFu-pllwUT4DP8738XBi9kCEaGBMLoon6AzeK4jxiaZTe-EZhJ4HYMZpbxp82ASE8xNxI1lDwLHhPM6ByHV01L1scsvk9vmHEvwKpYsbwqnGmLyJL6Cc31fFj1qa2WLQMlgB6g=="
+      },
+      {
+       "name": "Menlo Ventures 官方博客",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPvBsTLhOQz4TCcTwoV85KGyjTn7R0ki8DbaP-s6pvQaEcvEQI0dyvHWJ6iyVWJhJn1w2aIYk8CU-UgRotSQgU37wNzxGFWWcCVPUcmbIRbg3EniOS1oR9AFi1vPESm9SbS_Y5r4Tvf3S92p2kONkm9JSZj2y8OIEvKvNT4vZ-pYn3YMBQCTb_flkJNG3N"
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "留学动态：新西兰国际生创收超目标，赴德学签降一成",
+     "body": "据 The PIE News 12 月 9 日援引新西兰教育部与统计局最新数据报道，2026 年前八个月新西兰国际学生注册人数同比增长 9% 至 91,120 人（已达去年全年的 98%），截至 9 月的年度教育出口额突破 51 亿新西兰元，提前超额完成 47.7 亿中期目标，中国与印度合计占生源近半。同日，该媒体援引德国外交部数据指出，2025 年德国驻土耳其使领馆受理学签申请增至 10,369 份，反超中国成为仅次于印度的第二大受理地；中国内地递交的赴德学签申请则同比下降 10% 至 9,167 份，部分学生转向国内中德合作办学项目。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "The PIE News",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNPr4kRrffegC_nAkBegQlapIIMPPCcMGM1DEOalRuIoyMGTYMSBPRBK1_QWozf-qpphrJebJV9mNecIJ_rKeqWVmEbRGcVBfCt_KBiXC1IpokfAIREi2po95wymuM7OANLKEQJMGgdPFMz8idMXQlkWcFJmTKBIV5H1t_RMy0N91m8Z0nl8MMQX2V_wELirM0cRXPV5ePABQN06Q=="
+      },
+      {
+       "name": "The PIE News",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN9oHofkjstXR_d8nO5wIH5Z2EpTK0_d_CpcCi-VFoD9uYY5yAcVHkW3gbdaan0VxXt6AyVGLHIttctrhJUOsYkuOBnaw_2zIipQI1uMEPDkse4LoNp-4WPZQPTor9gimghIxSqVKqhslgGcvdUba11DBBGsP7uFQ12YOGm5WyjtzV3UKDJ50=="
+      }
+     ]
+    }
+   ],
+   "scan": {
+    "checked": [
+     "OpenAI 官网新闻室与安全对齐博客",
+     "OpenAI Help Center（ChatGPT 发布说明）",
+     "ChatGPT 与 Codex 更新日志（learn.chatgpt.com）",
+     "OpenAI API 更新日志与停用列表（developers.openai.com）",
+     "Anthropic 官网新闻室与 Claude 博客",
+     "Claude 帮助中心（support.claude.com）",
+     "Claude Code 更新日志（code.claude.com）与 GitHub Releases",
+     "Google 官方博客、Google Cloud 博客与 Google DeepMind",
+     "Meta Newsroom 与 AI at Meta 博客",
+     "英伟达官网新闻室与 SEC EDGAR 公告",
+     "Apple Newsroom",
+     "SpaceX 官网发射日程",
+     "xAI 与 Mistral 官网博客",
+     "Hugging Face 博客",
+     "英国 AI 安全研究所（UK AISI）官网",
+     "欧盟委员会官网",
+     "麻省理工学院（MIT News）官网",
+     "中国外交部官网",
+     "英国政府官网（GOV.UK）",
+     "中华人民共和国教育部官网与中国教育报搜索",
+     "多邻国 / 雅思 / ChatGPT Edu / Claude for Education / Gemini for Education 搜索",
+     "X 官方账号搜索（site:x.com）",
+     "TechCrunch",
+     "The Verge / Ars Technica / Wired / MIT Technology Review / The Decoder 搜索",
+     "MacRumors / 9to5Mac",
+     "The Washington Post",
+     "Financial Times",
+     "Reuters（转载）",
+     "Axios",
+     "Fortune",
+     "Quartz（引述 Bloomberg）",
+     "South China Morning Post",
+     "The Independent",
+     "The Record",
+     "ZDNET / CyberScoop / Dark Reading / SecurityWeek",
+     "OpenRouter 官方报告",
+     "Menlo Ventures 官方博客",
+     "国内 AI 动态（DeepSeek / Qwen / Kimi / 智谱 / 字节豆包 / 量子位 / 机器之心搜索）",
+     "EdSurge / Inside Higher Ed / The PIE News / ICEF Monitor",
+     "Techmeme",
+     "Hacker News",
+     "Artificial Analysis 排行榜"
+    ],
+    "candidates": 192
+   },
+   "watch": [
+    "英伟达延期 10-Q 季报宽限期美东 12/9 截止（发稿时尚未提交），黄仁勋定于 12/10 出席美众议院情报委闭门听证；博通美东 12/9 盘后发财报",
+    "谷歌与三星合推的 Android XR 智能眼镜 12/10 在美韩开售；SpaceX 猎鹰 9 号 NROL-53（12/10）与 USSF-321（12/12）任务待发",
+    "英下议院委员会限 Anthropic 12/11 前提交未删节安全报告；ChatGPT 旧版语音与自定义 GPT 12/11 下线；独立版 Claude Design 12/14 关闭"
+   ],
+   "updates": [
+    {
+     "product": "ChatGPT",
+     "text": "网页与桌面端面向Plus、Pro及Business上线房产经纪人插件，支持房源对比、营销文案生成与客户跟进。",
+     "date": "2026-12-08",
+     "sources": [
+      {
+       "name": "OpenAI Help Center",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjMy8GQqh29WY49x_Ei2F00jE8hUI9g-sEHHCJWw2S-KuqS1n8wT-99XttjqAfQFrELMuWA2-SLzuW7zdF7syIe1kO1KtI0dcIuXglq5_w2VRp4JL3vqSECt4ZE6j8T5bZN6Bkg_OnSZMEOjX3uEkjbhDLGY2YbQ=="
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "specials": [],
+ "models": []
+}

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T07:15:15+00:00",
+ "generatedAt": "2026-12-09T16:29:50+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -499,6 +499,14 @@
    "headline": "Anthropic禁Claude破译加密",
    "updatedAt": "2026-12-09T15:11:22+08:00",
    "count": 9,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "谷歌Gemini智能体接入竞品模型",
+   "updatedAt": "2026-12-10T00:26:30+08:00",
+   "count": 10,
    "specials": [],
    "models": []
   }
