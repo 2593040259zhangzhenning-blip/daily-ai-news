@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:57:00+00:00",
+ "generatedAt": "2026-12-09T07:15:15+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -491,6 +491,14 @@
    "headline": "SpaceX与特斯拉叫停合并谈判",
    "updatedAt": "2026-12-08T15:53:11+08:00",
    "count": 10,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Anthropic禁Claude破译加密",
+   "updatedAt": "2026-12-09T15:11:22+08:00",
+   "count": 9,
    "specials": [],
    "models": []
   }

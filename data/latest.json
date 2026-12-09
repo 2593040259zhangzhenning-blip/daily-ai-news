@@ -1,37 +1,37 @@
 {
- "date": "2026-12-08",
- "headline": "SpaceX与特斯拉叫停合并谈判",
- "updatedAt": "2026-12-08T15:53:11+08:00",
- "count": 10,
+ "date": "2026-12-09",
+ "headline": "Anthropic禁Claude破译加密",
+ "updatedAt": "2026-12-09T15:11:22+08:00",
+ "count": 9,
  "lead": {
-  "cat": "biz",
-  "title": "SpaceX与特斯拉叫停合并谈判，解散特别委员会",
-  "summary": "SpaceX与特斯拉因估值分歧叫停合并谈判并解散特别委员会。"
+  "cat": "policy",
+  "title": "新进展：Anthropic禁Claude破译加密标准",
+  "summary": "Anthropic全面禁用Claude研究加密破译，美媒曝缺陷涉椭圆曲线。"
  },
  "items": [
   {
    "cat": "policy",
-   "title": "《纽约时报》起诉SpaceX旗下Grok侵权，索赔数十亿",
+   "title": "新进展：美司法部起诉三人借Megaspeed走私英伟达芯片",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "美国联邦与加州齐推AI强监管，拟派驻审计员并叫停训练",
+   "title": "微软呼吁明年上半年立AI安全法，警示智能体规避人类监控",
    "tier": "must"
-  },
-  {
-   "cat": "policy",
-   "title": "新进展：英伟达曝对华收购密约，董事会斟酌再延季报",
-   "tier": "must"
-  },
-  {
-   "cat": "biz",
-   "title": "蓝色起源首轮外部融资超百亿美元，OpenAI与英伟达参投",
-   "tier": "brief"
   },
   {
    "cat": "product",
-   "title": "OpenAI、微软与英伟达联手推AI智能体上下文互通标准",
+   "title": "谷歌发布Nano Banana 3，支持拆解图层精准编辑",
+   "tier": "must"
+  },
+  {
+   "cat": "product",
+   "title": "OpenAI拟推固件二进制扫描服务，联合戴尔思科与英伟达",
+   "tier": "brief"
+  },
+  {
+   "cat": "research",
+   "title": "学者借Claude五小时内在公开数据发现新矮行星候选",
    "tier": "brief"
   }
  ]
