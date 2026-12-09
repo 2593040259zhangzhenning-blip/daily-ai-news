@@ -6,14 +6,8 @@
   python3 scripts/weekly_review.py --write         # 同时写到 data/reviews/<年>-W<周>.md（每周六由 Actions 跑）
   python3 scripts/weekly_review.py --days 7
 
-写了三块：
-  1. 信源体检：失败的、解析到的最新一条已经很旧的、这一周一条新内容都没出过的源。
-  2. 共识高但 Signal 没收的事件：程序判断，按规则本来就不收的（融资/人事/股价、国内）单列。判断「收没收」是用链接和关键词对的，
-     可能有漏判，列出来是让你核对，不是结论。
-  3. 建议关注：没在关注清单里、但在高共识事件里反复出现的名字，每条附一个例子。「为什么你可能会在意」留给读这份报告的 Claude 写。
-  4. Grok 独立查漏（2026-10-30 起）：Grok Bot 每天 09:00 前后读当天这期写的 data/grok/review/<日期>.json——它认为该收没收的、
-     已发条目里可疑的事实；外加 Grok 每天侦察文件（data/grok/scout/）到没到、X 和 ChatGPT 发布说明查没查成。
-     这是另一个模型的看法，不是结论：读报告的 Claude 要逐条按 watchlist.md 判断是真漏、取舍，还是 Grok 判断错了。
+质量记分卡汇总出刊、采集漏斗、链接质量与关注对象覆盖。
+其余各节检查信源状态、梳理未收录的高共识事件，并列出建议关注的对象。
 信源体检里另有「抓取节奏」：一周里收件箱实际抓了几次、最长隔了多久（data/inbox/state.json 的 runs）。
 关注 ≠ 喜欢：加不加由用户决定，系统不根据点击行为自动调整。
 """
@@ -22,16 +16,17 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, time, timedelta, timezone
+from statistics import mean
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import inbox_config as C  # noqa: E402
-import grok_io as G  # noqa: E402
+import metrics as M  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 UTC = timezone.utc
-BJ = timezone(timedelta(hours=8))
+BJ = M.BJ
 
 NAME_STOP = set("""The This That These Those There Their They Its And For With From Into Over Under After Before About
 Why How What When Where Who Which Will Would Could Should May Might Can Does Did Has Have Had Are Was Were Not Now New Just More Most
@@ -61,39 +56,135 @@ def load(path, default):
         return default
 
 
-def latin_tokens(text):
-    return {w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9.\-]{3,}", text or "")} - {w.lower() for w in NAME_STOP}
-
-
-def published_week(since):
-    """本周已发布的期：返回 [(日期, 标题, 全文, 出处链接集合)]。"""
-    out = []
-    for f in sorted((ROOT / "data" / "issues").glob("*.json")):
-        d = load(f, {})
-        day = d.get("date", "")
-        try:
-            if datetime.strptime(day, "%Y-%m-%d").replace(tzinfo=BJ) < since - timedelta(days=1):
-                continue
-        except ValueError:
+def published_week(first_day, last_day):
+    """本周发布的新闻，保留标题、正文和来源链接用于匹配。"""
+    published = []
+    for path in sorted((ROOT / "data" / "issues").glob("*.json")):
+        if not first_day <= path.name[:10] <= last_day:
             continue
-        for it in d.get("items", []):
-            text = " ".join([it.get("title", ""), it.get("body", ""), it.get("summary", "")])
-            out.append((day, it.get("title", ""), text, {s.get("url", "").split("#")[0].rstrip("/") for s in it.get("sources", [])}))
-    return out
+        issue = load(path, {})
+        for item in issue.get("items", []):
+            body = " ".join(filter(None, (item.get("body"), item.get("summary"))))
+            published.append((item.get("title", ""), body, M.item_urls(item)))
+    return published
 
 
-def covered(ev, pubs):
-    urls = {u.split("#")[0].rstrip("/") for u in ev.get("urls", [])}
-    urls |= {u.split("#")[0].rstrip("/") for _, u in ev.get("primaryLinks", [])}
-    toks = latin_tokens(ev["title"])
-    best = None
-    for day, title, text, pu in pubs:
-        if urls & pu:
-            return day, title
-        shared = toks & latin_tokens(text)
-        if len(shared) >= 3 or (toks and len(shared) >= 2 and len(shared) / len(toks) >= 0.5):
-            best = best or (day, title)
-    return best
+def daily_records(days, today):
+    records = []
+    for offset in range(days - 1, -1, -1):
+        day = (today - timedelta(days=offset)).isoformat()
+        record = load(ROOT / "data" / "metrics" / f"{day}.json", {})
+        if not record:
+            issue = load(ROOT / "data" / "issues" / f"{day}-1morning.json", {})
+            if issue:
+                record = M.issue_basics(issue)
+        if record:
+            records.append(record)
+    return records
+
+
+def high_consensus_events(events, records, since, now):
+    high = []
+    for event in events:
+        if event.get("maxScore", 0) >= 9 and since <= (pdt(event.get("first")) or since) <= now:
+            high.append({
+                "title": event["title"], "first": event.get("first"),
+                "score": event["maxScore"], "outlets": event.get("maxOutlets", 0),
+                "official": event.get("official"), "tags": event.get("watch", []) + event.get("topics", []),
+                "flags": event.get("flags", []), "ids": event.get("ids", []),
+                "urls": event.get("urls", []) + [url for _, url in event.get("primaryLinks", [])],
+            })
+    for record in records:
+        inbox = record.get("inbox", {})
+        for snapshot in inbox.get("highConsensusEvents", inbox.get("highConsensusUnexplained", [])):
+            stamp = M.parse_datetime(snapshot.get("first"))
+            if stamp and not since <= stamp <= now:
+                continue
+            # 先按条目 ID 合并，链接用于连接 ID 被淘汰的滚动日志记录。
+            ids = set(snapshot.get("ids", []))
+            urls = M.clean_urls(snapshot.get("urls", []))
+            duplicate = next((event for event in high if ids.intersection(event.get("ids", []))), None)
+            if duplicate is None:
+                duplicate = next((event for event in high if
+                                  urls & M.clean_urls(event.get("urls", []))
+                                  or (not ids and snapshot["title"] == event["title"])), None)
+            if duplicate is None:
+                high.append({**snapshot, "day": record["date"]})
+            else:
+                duplicate["ids"] = sorted(ids.union(duplicate.get("ids", [])))
+                duplicate["urls"] = sorted(urls.union(duplicate.get("urls", [])))
+                duplicate["flags"] = sorted(set(duplicate.get("flags", [])) | set(snapshot.get("flags", [])))
+                duplicate["score"] = max(duplicate["score"], snapshot["score"])
+    return sorted(high, key=lambda event: -event["score"])
+
+
+def classify_events(events, published, records):
+    skipped = [(record["date"], entry) for record in records for entry in record.get("skipped", [])]
+    covered, missed, explained, by_rule = 0, [], [], []
+    for event in events:
+        title, urls = event["title"], event.get("urls", [])
+        if any(M.match_event_to_text(title, urls, *item) for item in published):
+            covered += 1
+            continue
+        decision = next(((day, entry) for day, entry in skipped
+                         if M.match_event_to_text(title, urls, entry["title"], "", [])), None)
+        if decision:
+            explained.append((event, *decision))
+        elif M.RULE_FLAGS.intersection(event.get("flags", [])):
+            by_rule.append(event)
+        else:
+            missed.append(event)
+    return covered, missed, explained, by_rule
+
+
+def scorecard(days, records, events, covered, missed, explained, by_rule):
+    count = len(records)
+    on_time = sum(record.get("onTime") is True for record in records)
+    times = [time.fromisoformat(record["publishedAtBj"]) for record in records if record.get("publishedAtBj")]
+    minutes = [stamp.hour * 60 + stamp.minute for stamp in times]
+    time_range = "暂无数据"
+    if minutes:
+        time_range = " / ".join(f"{value // 60:02d}:{value % 60:02d}"
+                                for value in (min(minutes), round(mean(minutes)), max(minutes)))
+    candidates = [record["scan"]["candidates"] for record in records
+                  if isinstance(record["scan"].get("candidates"), int)]
+    rates = [record["scan"]["acceptanceRate"] for record in records
+             if record["scan"].get("acceptanceRate") is not None]
+    qualities = [record["sourceQuality"] for record in records if "sourceQuality" in record]
+    total_urls = sum(quality["totalUrls"] for quality in qualities)
+    redirects = sum(len(quality["redirectUrls"]) for quality in qualities)
+    ages = [quality["avgFreshnessHours"] for quality in qualities if quality.get("avgFreshnessHours") is not None]
+    link_quality = "新机制启用后累计"
+    if qualities:
+        link_quality = f"总来源链接 {total_urls} 条 / 跳转链接 {redirects} 条"
+        if redirects == 0:
+            link_quality += "（全部直链）"
+        else:
+            link_quality += f"（直链率 {(total_urls - redirects) / total_urls:.1%}）"
+    lines = [
+        "## 零、本周质量记分卡", "",
+        f"- **出刊与准点** 最近 {days} 天实发 {count} 期。准点（≤ 07:15 北京时间）"
+        f"{on_time} / {count} 期" + (f"（{on_time / count:.1%}）" if count else "") +
+        f"。最早 / 平均 / 最晚发刊时间（北京时间）{time_range}。",
+        "- **采集漏斗与链接质量** 日均候选数 " + (f"{mean(candidates):.1f}" if candidates else "暂无数据") +
+        "，日均收录条数 " + (f"{mean(record['counts']['items'] for record in records):.1f}" if records else "暂无数据") +
+        "，平均入围率 " + (f"{mean(rates):.1%}" if rates else "暂无数据") +
+        f"。直链纯净度 {link_quality}。平均信息时效 " +
+        (f"{mean(ages):.2f} 小时（{len(ages)} 期有记录）" if ages else "新机制启用后累计") + "。",
+        f"- **高共识覆盖** 高共识事件共 {len(events)} 个 → 已收录 {covered} 个" +
+        (f"（覆盖率 {covered / len(events):.1%}）" if events else "") +
+        f"、已记录主动放弃 {len(explained)} 个、按规则自动排除 {len(by_rule)} 个、无理由未收待核对 {len(missed)} 个。",
+        "", "**第一层关注对象覆盖表**", "",
+        "| 对象 | 本周收件箱候选 | 本周收录 | 备注 |",
+        "|---|---:|---:|---|",
+    ]
+    for target in M.LAYER1_ORDER:
+        rows = [record.get("layer1Coverage", {}).get(target, {}) for record in records]
+        candidate_count = sum(row.get("candidates", 0) for row in rows)
+        published_count = sum(row.get("published", 0) for row in rows)
+        note = "未收录" if candidate_count and not published_count else ""
+        lines.append(f"| {target} | {candidate_count} | {published_count} | {note} |")
+    return lines + [""]
 
 
 def names_in(title):
@@ -114,11 +205,16 @@ def known_names():
 
 def build(days=7):
     now = datetime.now(UTC)
-    since = now - timedelta(days=days)
+    today = now.astimezone(BJ).date()
+    first_day = today - timedelta(days=days - 1)
+    since = datetime.combine(first_day, time.min, BJ)
     status = load(ROOT / "data" / "inbox" / "source-status.json", {})
     log = load(ROOT / "data" / "inbox" / "events-log.json", {})
     evs = [e for e in log.get("events", []) if (pdt(e.get("first")) or since) >= since or (pdt(e.get("last")) or since) >= since]
-    pubs = published_week(since.astimezone(BJ))
+    pubs = published_week(first_day.isoformat(), today.isoformat())
+    records = daily_records(days, today)
+    high = high_consensus_events(evs, records, since, now)
+    covered, missed, explained, by_rule = classify_events(high, pubs, records)
     L = []
     wk = now.astimezone(BJ).isocalendar()
     L.append("# Signal 信源复盘 · %d 年第 %d 周" % (wk[0], wk[1]))
@@ -126,6 +222,8 @@ def build(days=7):
     L.append("统计范围：最近 %d 天（到北京时间 %s）；本周发布 %d 条新闻，事件日志里有 %d 个共识中档以上的事件。" % (
         days, now.astimezone(BJ).strftime("%m-%d %H:%M"), len(pubs), len(evs)))
     L.append("")
+
+    L.extend(scorecard(days, records, high, covered, missed, explained, by_rule))
 
     # 1. 信源体检
     L.append("## 一、信源体检")
@@ -170,29 +268,30 @@ def build(days=7):
     # 2. 没收的高共识事件
     L.append("## 二、共识高但 Signal 没收的事件")
     L.append("")
-    hi = [e for e in evs if e.get("maxScore", 0) >= 9 and (pdt(e.get("first")) or since) >= since]
-    hi.sort(key=lambda e: -e["maxScore"])
-    missed, by_rule = [], []
-    for e in hi:
-        if covered(e, pubs):
-            continue
-        (by_rule if ({"money_people", "domestic"} & set(e.get("flags", []))) else missed).append(e)
-    L.append("高共识（得分 9 以上）的事件 %d 个，其中判断已收 %d 个。" % (len(hi), len(hi) - len(missed) - len(by_rule)))
+    L.append("**无理由未收，请重点核对（%d 个）：**" % len(missed))
     L.append("")
-    if missed:
-        L.append("**可能漏了，请核对（%d 个）：**" % len(missed))
-        L.append("（只列得分最高的 12 个；Signal 一天只收 4–7 条，高共识事件没收大多是取舍，不一定是漏。）")
-        for e in missed[:12]:
-            tags = "、".join(e.get("watch", []) + e.get("topics", [])) or "清单外"
-            L.append("- [%s] %s · %d 家在报%s · %s" % ((pdt(e["first"]).astimezone(BJ).strftime("%m-%d") if pdt(e.get("first")) else "?"),
-                     tags, e.get("maxOutlets", 0), "（官方已发）" if e.get("official") else "", e["title"]))
-    else:
-        L.append("没有发现明显漏掉的。")
-    if by_rule:
-        L.append("")
-        L.append("**按规则本来就不收的（融资/人事/股价、国内非突破）：** %d 个，例如：" % len(by_rule))
-        for e in by_rule[:5]:
-            L.append("- %s" % e["title"])
+    for event in missed:
+        first = M.parse_datetime(event.get("first"))
+        day = first.astimezone(BJ).strftime("%m-%d") if first else event.get("day", "?")
+        tags = "、".join(event.get("tags", [])) or "清单外"
+        official = "（官方已发）" if event.get("official") else ""
+        L.append(f"- [{day}] {tags} · {event['outlets']} 家在报{official} · {event['title']}")
+    if not missed:
+        L.append("无。")
+    L.append("")
+    L.append("**已记录主动放弃（%d 个）：**" % len(explained))
+    L.append("")
+    for event, day, entry in explained:
+        note = f" · {entry['note']}" if entry.get("note") else ""
+        L.append(f"- [{day}] {event['title']} · `{entry['reason']}`{note}")
+    if not explained:
+        L.append("无。")
+    L.append("")
+    L.append("**按规则本来就不收的（融资/人事/股价、国内非突破）：**")
+    L.append("")
+    L.extend(f"- {event['title']}" for event in by_rule)
+    if not by_rule:
+        L.append("无。")
     L.append("")
 
     # 3. 建议关注
@@ -220,46 +319,6 @@ def build(days=7):
     else:
         L.append("这周没有名字反复出现 3 次以上的。")
     L.append("")
-    # 4. Grok 独立查漏
-    L.append("## 四、Grok 独立查漏（另一个模型的看法，逐条核对，不是结论）")
-    L.append("")
-    since_bj = since.astimezone(BJ).replace(hour=0, minute=0, second=0)
-    scouts = G.files_between("scout", since_bj)
-    reviews = G.files_between("review", since_bj)
-    day_list = [(since_bj + timedelta(days=i)).strftime("%Y-%m-%d") for i in range(days + 1)]
-    day_list = [d for d in day_list if d <= now.astimezone(BJ).strftime("%Y-%m-%d")]
-    sc_by = {d: (doc, pr) for d, doc, pr in scouts}
-    rv_by = {d: (doc, pr) for d, doc, pr in reviews}
-    no_sc = [d[5:] for d in day_list if d not in sc_by or sc_by[d][0] is None]
-    x_fail = [d[5:] for d, (doc, _) in sc_by.items() if doc and not doc["x"]["ok"]]
-    rn_fail = [d[5:] for d, (doc, _) in sc_by.items() if doc and not doc["chatgptReleaseNotes"]["ok"]]
-    no_rv = [d[5:] for d in day_list if d not in rv_by or rv_by[d][0] is None]
-    if not scouts and not reviews:
-        L.append("这段时间 Grok 一个文件都没写（例程没开，或还没接上仓库）。")
-    else:
-        L.append("侦察：%d 天里到了 %d 份%s%s%s。" % (
-            len(day_list), len(day_list) - len(no_sc), ("；缺 " + "、".join(no_sc)) if no_sc else "",
-            ("；X 没查成 " + "、".join(x_fail)) if x_fail else "", ("；ChatGPT 发布说明没读到 " + "、".join(rn_fail)) if rn_fail else ""))
-        L.append("查漏：到了 %d 份%s。" % (len(day_list) - len(no_rv), ("；缺 " + "、".join(no_rv)) if no_rv else ""))
-        probs = ["%s %s：%s" % (k, d[5:], "；".join(pr)) for k, lst in (("侦察", scouts), ("查漏", reviews)) for d, _, pr in lst if pr]
-        if probs:
-            L.append("格式问题（不合格的条目已丢掉）：" + " / ".join(probs[:6]))
-        L.append("")
-        missed = [(d, m) for d, (doc, _) in sorted(rv_by.items()) if doc for m in doc["missed"]]
-        doubts = [(d, x) for d, (doc, _) in sorted(rv_by.items()) if doc for x in doc["doubts"]]
-        if missed:
-            L.append("**Grok 认为该收没收的（%d 条，高的在前）：**" % len(missed))
-            for d, m in sorted(missed, key=lambda t: (t[1]["severity"] != "高", t[0])):
-                L.append("- [%s · %s] %s%s——%s %s" % (d[5:], m["severity"], ("%s · " % m["watch"]) if m["watch"] else "",
-                         m["title"], m["why"], " ".join(m["urls"][:2])))
-        else:
-            L.append("Grok 这周没报漏。")
-        if doubts:
-            L.append("")
-            L.append("**Grok 觉得已发条目里可疑的（%d 条）：**" % len(doubts))
-            for d, x in doubts:
-                L.append("- [%s] 「%s」：%s %s" % (d[5:], x["item"], x["problem"], " ".join(x["urls"][:2])))
-    L.append("")
     return "\n".join(L), wk
 
 
@@ -268,6 +327,8 @@ def main():
     ap.add_argument("--days", type=int, default=7)
     ap.add_argument("--write", action="store_true")
     args = ap.parse_args()
+    if args.days < 1:
+        ap.error("--days 必须大于 0")
     text, wk = build(args.days)
     print(text)
     if args.write:

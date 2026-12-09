@@ -12,6 +12,7 @@
   python3 scripts/inbox_view.py --no-events      # 不打印开头的「共识事件」「圈外候选」
   python3 scripts/inbox_view.py --fresh          # 先在本机现抓一遍（写到 /tmp/signal-inbox，不动仓库），再读（早间任务用）
   python3 scripts/inbox_view.py --checked --fresh  # 同上，30 分钟内抓过就直接复用那一份
+  python3 scripts/inbox_view.py --with-grok      # 读取历史 Grok 侦察或手动调试
 
 读法：
   「共识事件」：程序把报同一件事的条目合并起来，按几家独立来源在报排序（中转站、聚合站不当出处，只算票）。
@@ -22,9 +23,7 @@
   「功能更新候选」：产品更新日志（Claude Code、Claude 应用、ChatGPT / Codex、OpenAI API）里的条目，单独成一节，
   不会再出现在下面按对象分的组里；是否写进当期的 updates 由定时任务按 watchlist.md 判断（只要用户能感觉到的变化）。
   时间前面的 ~ 表示来源没给发布时间，用的是「收件箱第一次发现它的时间」。
-  「Grok 侦察」（2026-10-30 起）：Grok Bot 每天 06:15 前后写的 data/grok/scout/<日期>.json，X 上的官方账号帖子、关键人物帖子、
-  X 上热议的事。[一手·Grok] 是官方账号的帖子，可以当出处（做头条或必看还要再有一个非 Grok 的来源）；[线索·Grok] 只用来发现事件。
-  ChatGPT 发布说明也由 Grok 读，出现在「功能更新候选」里。
+  Grok Bot 已于 2026-12-09 停用。--with-grok 仅用于查看历史侦察或手动调试。
 """
 import shutil
 import subprocess
@@ -261,12 +260,15 @@ def main():
     ap.add_argument("--no-events", action="store_true")
     ap.add_argument("--dir", default=str(INBOX))
     ap.add_argument("--fresh", action="store_true")
+    ap.add_argument("--with-grok", action="store_true")
     args = ap.parse_args()
     d = Path(args.dir)
     fresh_note = None
     if args.fresh:
         d, fresh_note = refresh(args)
-    scout, scout_probs, _ = G.latest_scout()
+    scout, scout_probs = None, []
+    if args.with_grok:
+        scout, scout_probs, _ = G.latest_scout()
     try:
         doc = json.loads((d / "items.json").read_text(encoding="utf-8"))
         status = json.loads((d / "source-status.json").read_text(encoding="utf-8"))
@@ -321,9 +323,9 @@ def main():
     if gn_all and len(gn_bad) * 2 >= len(gn_all):
         print("⚠ 谷歌新闻 %d 组里有 %d 组这次没抓到（%s）：关注对象的媒体报道会明显变少，第一层对象要用搜索逐个补查。" % (
             len(gn_all), len(gn_bad), gn_bad[0].get("error") or "未知"))
-    if not scout:
+    if args.with_grok and not scout:
         print("⚠ Grok 侦察：%s。X 部分照旧用 site:x.com 搜索，ChatGPT 发布说明照旧用 WebFetch 读。" % "；".join(scout_probs))
-    else:
+    elif scout:
         if not scout["x"]["ok"]:
             print("⚠ Grok 侦察这次没查成 X（%s）：X 部分照旧用 site:x.com 搜索。" % scout["x"]["error"])
         if not scout["chatgptReleaseNotes"]["ok"]:

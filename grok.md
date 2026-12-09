@@ -1,3 +1,5 @@
+> **已停用（2026-12-09）**：Grok Bot 例程已停用，本文件及历史 data/grok/ 目录仅保留归档。
+
 # Grok Bot 在 Signal 里做什么
 
 > 2026-10-30 加入。用户的 AI 助手有三个：Claude（主力，大脑）、ChatGPT、Grok Bot（xAI 出品，付费会员）。

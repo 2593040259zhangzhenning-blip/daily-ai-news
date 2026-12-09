@@ -1,18 +1,15 @@
 # Signal · 项目上下文
 
 > 给接手这个仓库的 Claude 看的。动手前先读完这份，再读 README.md、sources.md、specials.md、models.md。
-> 项目状态：前端已完结（2026 年 10 月）。**2026-10-16 起重新开工：信源改造 + 关注范围扩大**，方向已定，见 `sources-plan.md` 和 `watchlist.md`，接手时先读这两份。
-> **2026-10-18 加了「功能更新」**：新来源（Claude Code 更新日志和每周摘要、ChatGPT 与 Codex 更新日志、OpenAI API 更新日志）已进收件箱，每期数据新增可选字段 `updates`，早间任务第 5 步 f 负责写。网页显示 10-18 中午按用户确认的设计上线（见下面「功能更新」一条）。
-> **2026-10-30「终极成熟版」**：接入 **Grok Bot**（用户的第三个 AI 助手）当 X 侦察员和独立查漏，全部规则和格式在 `grok.md`，接手时必读；收件箱加固（早间任务开跑先现抓、:47 多一个触发、谷歌新闻重试）。见 `sources-plan.md` 最新一段。
-> **第一步已上线（2026-10-17）**：GitHub Actions 每小时抓取信源进收件箱 `data/inbox/`，早晚定时任务先读收件箱和关注清单，再用搜索补漏。**2026-10-24 第二步上线**（共识打分 `scripts/consensus.py`、圈外候选、事件日志 `data/inbox/events-log.json`、每周六复盘 `data/reviews/`），同日按第一周复盘修了 Claude Code 更新日志的解析器、过滤了谷歌新闻的股价财经转载、加了 11 个雷达领域专业源，详见 `sources-plan.md`。
+> 每天北京时间 06:50，Claude 定时任务（Opus，见 `tasks/morning.md`）现抓收件箱、核实和选编新闻，再通过 `scripts/add_issue.py` 发刊。每期自动写入 `data/metrics/<date>.json`。
+> Grok Bot 已于 2026-12-09 停用。ChatGPT 发布说明和 X 上的公司公告改由早间任务直查。
+> `scripts/weekly_review.py` 生成带本周质量记分卡的周复盘。切换期保留 `.github/workflows/signal-auto.yml` 作为发刊兜底和手动触发备份。
 
 ## 一句话
 
-Signal 是给**一位中文读者**用的 AI 新闻简报：每天早上一期（2026-10-17 起，之前是早晚两次），由 GitHub Actions 调用 Gemini API 检索、打分分档后发布到网页、iPhone 小组件和 Mac 桌面小组件。
+Signal 是给一位中文读者用的 AI 新闻简报。每天早上一期，发布到 GitHub Pages、iPhone 小组件和 Mac 桌面小组件。
 
-- 网址：https://2593040259zhangzhenning-blip.github.io/daily-ai-news/
-- 仓库名仍是 `daily-ai-news`（最早叫「AI 每日情报」「每日AI资讯」），改名为 Signal 时**故意没改仓库名**，因为网址、手机小组件、Mac 小组件都写死了这个地址。不要提议改仓库名，除非用户主动要求。
-- 「Signal」指这个产品，**不是** Signal 聊天软件。
+仓库名为 `daily-ai-news`。网页地址是小组件的固定数据入口，改仓库名会影响这两个入口。
 
 ## 读者是谁
 
@@ -24,7 +21,7 @@ Signal 是给**一位中文读者**用的 AI 新闻简报：每天早上一期�
 2. **三档**：头条 lead（每期恰好 1 条）、必看 must（7 分以上，最多 3 条）、更多动态 brief（4–6 分，只显示标题，点开看正文）。3 分及以下不收，宁缺毋滥。
 3. **标志就是产品逻辑**：三个从大到小的点（蓝、紫、橙）= 头条、必看、其余。不要换掉或「优化」掉。
 4. **信源透明**：每期记录实际检查过的来源和候选条数（`scan` 字段），页面底部公开显示。用户明确不接受「暗箱」。信源分五层，规则在 sources.md；`scan.checked` 直接取自 `inbox_view.py --checked`（收件箱本次成功读取的源）加上搜索实际查过的，失败的源不会出现在名单里。
-5. **X（推特）**：Claude 读不了 X 页面。2026-10-30 起由 **Grok Bot 每天 06:10 侦察 X**（官方账号、关键人物、热议），写进 `data/grok/scout/`，早间任务通过 `inbox_view.py` 读；Grok 没查成时退回 `site:x.com` 搜索。公司官方账号算一手来源（经 Grok 的要做头条或必看，得再有一个非 Grok 来源）；个人账号只是线索，没确认就标「传闻：」、不超过 5 分、不能做头条。用户问过要不要接 X 付费 API，结论是不值得，Grok 是已付费的会员，替代了它。苹果的爆料类消息（供应链、分析师、代码挖掘）同样按传闻处理。
+5. **X（推特）**：早间任务用 `site:x.com` 搜公司官方帖子，可作为一手来源。未经确认的个人帖子和苹果爆料标「传闻：」，不超过 5 分，不能做头条。
 6. **发布会专题**：同一场已结束的活动有 3 项以上发布时，写成一份专题挂在当天页面顶部，各项发布不再拆成零散条目。规则在 specials.md。
 7. **新模型卡**（2026-10-08 加入，2026-10-14 重做）：前沿新模型在 Artificial Analysis 综合指数上排进前 5（按模型算，并列同名次），就做一张卡挂在发布那天页面的最上方（在专题之上）。用户的出发点：每出一个顶尖模型，一眼看到它在当前模型里排第几，好第一时间用上最聪明的那个。主卡写「排名 + 怎么用上（在哪用、要什么订阅、月费）」，点开是前几名的天梯，新模型用强调色，上一代空心。用户 2026-10-14 明确删掉了：名字下面的一句结论、「离第一差几分」、「免费版用不上」、API 价格和「写一篇文章多少钱」（没概念、不直观）。最初的代际对比版（能力提升几成、价格条）已废弃，因为第一代模型和只跟对手比的发布（Muse Wonder、Gemini 4 Argon）做不出卡。分数常在发布后一两天才出，所以早间任务每天会回头检查最近 7 天的发布，出分了再补卡。品牌色只用官方色值，拿不准就黑色。格式和写法见 models.md。
 8. **时间规则：绝不等待**。只写检索时已经公布的内容。正在进行的发布会不等、不 sleep、不轮询，写进 watch 留给下一期。（起因：OpenAI DevDay 那晚任务卡住 30 多分钟。）
@@ -58,30 +55,23 @@ Signal 是给**一位中文读者**用的 AI 新闻简报：每天早上一期�
 ## 系统怎么运转
 
 ```
-GitHub Actions + Gemini API ──检索、打分、写 JSON──▶ scripts/add_issue.py 校验写入
-        │                                         │
-        └──git push 到 main ──▶ GitHub Actions 同步到 gh-pages ──▶ GitHub Pages
-                                                  │
-                     网页读 data/index.json + data/days/<日期>.json
-                     两个小组件读 data/latest.json
-
-GitHub Actions（每小时）──抓取约 75 个信源──▶ data/inbox/ ──┐
-早间任务开跑时现抓一遍（--fresh，到 /tmp，不提交）──────────────┼──▶ 定时任务用 scripts/inbox_view.py 读
-Grok Bot 06:10 侦察 X 和 ChatGPT 发布说明 ──▶ data/grok/scout/ ──┘
-Grok Bot 09:00 独立查漏 ──▶ data/grok/review/ ──▶ 每周六复盘第四节（不上网页）
+GitHub Actions ──定期抓取信源──▶ data/inbox/（收件箱和事件日志）
+Claude 定时任务（Opus，北京时间 06:50）
+  ├─▶ scripts/inbox_view.py --fresh ──▶ 本次收件箱
+  ├─▶ 直查 ChatGPT 发布说明和公司官方 X 帖子
+  └─▶ scripts/add_issue.py
+         ├─▶ data/issues/、data/days/、data/index.json、data/latest.json
+         └─▶ data/metrics/<date>.json
+main ──▶ GitHub Actions 同步到 gh-pages ──▶ 网页和两个小组件
+收件箱事件日志、已发布新闻和每日指标 ──▶ scripts/weekly_review.py ──▶ data/reviews/
 ```
 
-- **定时任务**（`.github/workflows/signal-auto.yml` 调用 `scripts/generate_issue.py`）：
-  - Signal · 早间：每天北京时间 06:50
-  - Signal · 晚间：2026-10-17 原版已删除（只保留早间；新迁移的 `signal-auto.yml` 可按需开关）
-  - Signal · 专题：可随发刊自动产出，也保留手动触发流程
-  - 自动发刊使用官方 `google-genai` SDK 的 Interactions API，默认 `gemini-4-neon` / `high`，通过原生 Google Search Grounding 检索。密钥从 `GEMINI_API_KEY` 读取，GitHub Actions 使用同名仓库 Secret。
-  - `tasks/` 保留原 Claude 定时任务提示词备份。新脚本每次运行时读取 `README.md`、`sources.md`、`specials.md`、`models.md` 和近期发刊记录。
-  - 2026-10-17 起原早间流程已接入 `watchlist.md`、`scripts/inbox_view.py`（收件箱）与 `updates`（功能更新），2026-10-30 起接入 Grok Bot 侦察文件（`data/grok/scout/`），后续可逐步整合进 `generate_issue.py`。
-- **Grok Bot**（2026-10-30 起）：两个例程只往 `data/grok/` 写文件，格式、使用规则和提示词原文都在 `grok.md`。校验和读取在 `scripts/grok_io.py`。Grok 停了 Signal 照样出（`inbox_view` 开头标「⚠」，退回原做法）。
+- **早间发刊**：提示词见 `tasks/morning.md`。`scripts/inbox_view.py --fresh` 现抓的结果存到临时目录。`scripts/add_issue.py` 校验并写入当期数据，发刊指标和高共识取舍记录写入 `data/metrics/<date>.json`。
+- **自动发刊备份**：切换期保留 `.github/workflows/signal-auto.yml`，支持通过 Actions 手动触发。
+- **每周复盘**：`scripts/weekly_review.py` 汇总出刊与准点、采集漏斗、链接质量、高共识覆盖和第一层关注对象覆盖，并列出信源状态和未收录事件。
 - **收件箱**：`.github/workflows/inbox.yml` 每小时两次（:17 和 :47）跑 `scripts/fetch_inbox.py`，按 `scripts/inbox_config.py` 里的信源清单（约 75 个在跑）抓取，把最近 48 小时的候选写进 `data/inbox/items.json`，每个源的成功与否和条数写进 `source-status.json`，页面变动监测的记忆在 `state.json`。另有 `events-log.json`（共识中档以上的事件，每周复盘用）。这些文件由机器人每小时提交到 main，**不要手改**。每周六另一个工作流 `weekly-review.yml` 把复盘报告写进 `data/reviews/`。
 - **数据**：`data/issues/<日期>-1morning.json`、`-2evening.json`（只有 10-17 之前有）是原始数据，永久保存；`data/specials/`、`data/models/` 是专题和新模型卡；`index.json`、`days/`、`latest.json` 都由脚本重建，**不要手改**。当天新写了模型卡时，`latest.json` 的头条换成「XX：综合排名第几」，两个小组件点开直接跳到那张卡（`?d=日期&m=slug`；专题是 `&s=slug`）。
-- **发布**：网站从 `gh-pages` 分支发布。自动发刊工作流推送 `main` 后会立即同步 `gh-pages` 并请求 Pages 重建。`.github/workflows/pages.yml` 处理其他推送，并每 15 分钟检查一次作为兜底。可在 `Actions → Signal 自动发刊 → Run workflow` 勾选 `dry_run` 检查生成和校验流程。
+- **发布**：网站从 `gh-pages` 分支发布。`.github/workflows/pages.yml` 处理早间任务等流程对 `main` 的推送，并每 15 分钟检查一次作为兜底。可在 `Actions → Signal 自动发刊 → Run workflow` 勾选 `dry_run` 检查生成和校验流程。
 - **iPhone 小组件**（Scriptable）：手机里只粘贴了一次 `widget/loader.js`，它每次从网站拉 `widget/daily-ai-news-widget.js` 来运行。所以改 widget 文件，手机自动跟着变；改 loader.js 则需要用户重新粘贴。
 - **Mac 小组件**（Übersicht）：`mac-widget/daily-ai-news.jsx`，用户电脑上通过 GitHub Desktop 拉取更新。它会读取系统原生小组件的窗口位置，自动吸附到原生小组件的网格（每格 180，小组件 343 = 2×2 格），不写死坐标，这是用户特别要求的。位置是锁定的（2026-10-02 用户要求）：只有按住 ⌥ Option 才能拖动，摆好后不再自动挪；只有第一次出现时自动找空位。
 
@@ -96,7 +86,6 @@ Grok Bot 09:00 独立查漏 ──▶ data/grok/review/ ──▶ 每周六复�
 
 - 改信源 → `scripts/inbox_config.py`（收件箱抓什么）、`sources.md`（出处规则和搜索补漏）、`watchlist.md`（关注什么）三处对应。
 - 改数据格式 → 同时核对 `add_issue.py` 校验、网页、两个小组件和 `generate_issue.py` 的生成规则。（`updates` 是例外：只进校验、网页和生成规则，小组件先不显示。）
-- 改 Grok 文件格式或 Grok 的分工 → `scripts/grok_io.py`（校验）、`grok.md`（格式和提示词原文）、Grok Bot 里的两个例程四处一致。
 - 改分类颜色或名称 → 网页、Scriptable 小组件、Mac 小组件三处同步。
 - 推送后确认 GitHub Actions 跑成功、网站已更新，再告诉用户「上线了」。
 - main 上每小时有机器人提交（只动 `data/inbox/`），本地提交前先 `git pull --rebase`；定时任务的推送被拒绝时也是先 `git pull --rebase` 再推。
