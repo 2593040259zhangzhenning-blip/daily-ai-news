@@ -1,37 +1,37 @@
 {
- "date": "2026-12-10",
- "headline": "谷歌Gemini智能体接入竞品模型",
- "updatedAt": "2026-12-10T00:26:30+08:00",
+ "date": "2026-12-11",
+ "headline": "英伟达压线交季报，黄仁勋年薪1美元",
+ "updatedAt": "2026-12-11T01:58:51+08:00",
  "count": 10,
  "lead": {
-  "cat": "product",
-  "title": "谷歌企业版Gemini智能体全球上线，接入竞品模型",
-  "summary": "谷歌全球开放企业版Gemini智能体，支持调用Claude与OpenAI模型。"
+  "cat": "biz",
+  "title": "新进展：英伟达压线交季报，黄仁勋年薪砍至1美元",
+  "summary": "英伟达压线交季报，黄仁勋放弃1.89亿美元股权且年薪砍至1美元。"
  },
  "items": [
   {
-   "cat": "policy",
-   "title": "美媒曝CIA向美五大AI巨头共享涉华情报，中方回应",
+   "cat": "china",
+   "title": "DeepSeek拟2月交上海IPO申请，估值看2500亿",
    "tier": "must"
   },
   {
-   "cat": "policy",
-   "title": "美国会2027国防法案纳入三项对华AI芯片严管条款",
-   "tier": "must"
-  },
-  {
-   "cat": "research",
-   "title": "谷歌首台商用本地量子计算机将落户麻省理工学院",
+   "cat": "biz",
+   "title": "Anthropic掌门阿莫代伊当选《时代》年度人物",
    "tier": "must"
   },
   {
    "cat": "research",
-   "title": "OpenAI内部模型现“更新感知推理”，权衡训练影响",
+   "title": "谷歌发AlphaFold Kinome，绘细胞激酶图谱",
+   "tier": "must"
+  },
+  {
+   "cat": "biz",
+   "title": "博通Q4 AI芯片营收涨245%至223亿，上调明年展望",
    "tier": "brief"
   },
   {
-   "cat": "china",
-   "title": "英机构实测Kimi K3.1网攻追平Mythos 5",
+   "cat": "biz",
+   "title": "SpaceX 500亿美元6吉瓦AI园区过亚利桑那初审",
    "tier": "brief"
   }
  ]
