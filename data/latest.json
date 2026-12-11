@@ -1,37 +1,37 @@
 {
- "date": "2026-12-11",
- "headline": "英伟达压线交季报，黄仁勋年薪1美元",
- "updatedAt": "2026-12-11T01:58:51+08:00",
+ "date": "2026-12-12",
+ "headline": "OpenAI发GPT-6.3 Astra",
+ "updatedAt": "2026-12-12T03:22:01+08:00",
  "count": 10,
  "lead": {
-  "cat": "biz",
-  "title": "新进展：英伟达压线交季报，黄仁勋年薪砍至1美元",
-  "summary": "英伟达压线交季报，黄仁勋放弃1.89亿美元股权且年薪砍至1美元。"
+  "cat": "model",
+  "title": "OpenAI发GPT-6.3 Astra，额度翻三倍",
+  "summary": "OpenAI发GPT-6.3 Astra，原生读音视频、Plus额度翻三倍。"
  },
  "items": [
   {
-   "cat": "china",
-   "title": "DeepSeek拟2月交上海IPO申请，估值看2500亿",
+   "cat": "policy",
+   "title": "Anthropic上调Model 7风险，AI研发改不确定",
    "tier": "must"
   },
   {
    "cat": "biz",
-   "title": "Anthropic掌门阿莫代伊当选《时代》年度人物",
+   "title": "新进展：黄仁勋国会作证，英伟达拟海外只租不卖芯片",
    "tier": "must"
   },
   {
-   "cat": "research",
-   "title": "谷歌发AlphaFold Kinome，绘细胞激酶图谱",
+   "cat": "policy",
+   "title": "美大幅抬高H-1B最低薪资门槛，英技术工签永居延至十年",
    "tier": "must"
   },
   {
-   "cat": "biz",
-   "title": "博通Q4 AI芯片营收涨245%至223亿，上调明年展望",
+   "cat": "product",
+   "title": "Claude Duet结束预览，向逾150国订阅用户开放",
    "tier": "brief"
   },
   {
-   "cat": "biz",
-   "title": "SpaceX 500亿美元6吉瓦AI园区过亚利桑那初审",
+   "cat": "policy",
+   "title": "新进展：美众院程序表决卡壳，对华AI芯片严管条款遇阻",
    "tier": "brief"
   }
  ]

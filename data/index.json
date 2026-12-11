@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:02:32+00:00",
+ "generatedAt": "2026-12-11T19:26:37+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -514,6 +514,14 @@
    "date": "2026-12-11",
    "headline": "英伟达压线交季报，黄仁勋年薪1美元",
    "updatedAt": "2026-12-11T01:58:51+08:00",
+   "count": 10,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-12",
+   "headline": "OpenAI发GPT-6.3 Astra",
+   "updatedAt": "2026-12-12T03:22:01+08:00",
    "count": 10,
    "specials": [],
    "models": []
