@@ -1,0 +1,90 @@
+{
+ "slug": "gpt-6-3-astra",
+ "date": "2026-12-12",
+ "name": "GPT-6.3 Astra",
+ "org": "OpenAI",
+ "createdAt": "2026-12-13T01:59:23+08:00",
+ "self": "GPT-6.3 Astra",
+ "board": {
+  "source": "Artificial Analysis 综合指数 v5.0.2",
+  "asof": "2026-12-13",
+  "rows": [
+   {
+    "name": "Claude Fable 5.2",
+    "score": 65,
+    "rank": 1
+   },
+   {
+    "name": "GPT-6.3 Astra",
+    "score": 64,
+    "rank": 2
+   },
+   {
+    "name": "Gemini 4 Neon",
+    "score": 62,
+    "rank": 3
+   },
+   {
+    "name": "Gemini 4 Carbon",
+    "score": 60,
+    "rank": 4
+   },
+   {
+    "name": "Claude Opus 5.5",
+    "score": 59,
+    "rank": 5
+   },
+   {
+    "name": "GPT-6.2 Sol",
+    "score": 57,
+    "rank": 6
+   },
+   {
+    "name": "Claude Sonnet 5.5",
+    "score": 55,
+    "rank": 7
+   },
+   {
+    "name": "Gemini 4 Hydrogen",
+    "score": 54,
+    "rank": 8
+   }
+  ],
+  "prev": {
+   "name": "GPT-6.2 Astra",
+   "score": 62
+  }
+ },
+ "use": [
+  {
+   "where": "ChatGPT",
+   "value": "Plus 起",
+   "note": "$20 / 月起"
+  },
+  {
+   "where": "Codex",
+   "value": "Plus 起",
+   "note": "含网页、CLI与插件"
+  }
+ ],
+ "sources": [
+  {
+   "name": "OpenAI 官方博客",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG6TdIU1dQRcxrMctw86E7FYRO23qTWNlBQxcNqeUageEEeNurm9L-89gxWDF4vuqWIj9z2gcR-D47RQIbNz62aY1zm1ldNFFC8p7u54KxNRAEt4iE-pevMgy8UYfTBzgANGYpQ0yu70A=="
+  },
+  {
+   "name": "Artificial Analysis 评测报告",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH35X0xgwodXJnpFzpcyeNax_K2dvSqWhG1czjpRiH6F_1ZB8bYxKQLNfmebfTJcuRa1uICTcN_6EKG8lmGqqh0BqS917KbDCRxzgfHHytW3wPuZJ9AhnSHmK8MMKwQz8BaPeSpbsUPpdMb_yM4bQKx7MZ6lm4feY_0PpATGKzgBibCT9rH2Q=="
+  },
+  {
+   "name": "Artificial Analysis 排行榜",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG19GrgtLWPSR_LTpZK9PCQr8W4n0EkGDvN0GY8CU0tsmrBj7nGocF2uh6l3w9JDKJWmglo7eNA1Xh2eCFuM2VemVejfJdYHRj67TyxP0ztqtauYWr_TrVDUT_SpixwTzNExQTVucNj"
+  },
+  {
+   "name": "ChatGPT Learn 定价页",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECLyCcwSvnTYG9BgqkQJ_D9LSGOzV3cPLKEvX2C4h3xDpp358Kw-OwlAQ7a1JuZa5eGm0nR4cWqUSEHoh0SHtpwHx7pnAm1SDiM1iz7Jm-3Z1K0rTKwk9TIKPslPzXokPh"
+  }
+ ],
+ "pos": 2,
+ "rankText": "第 2"
+}

@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-13",
+ "issues": [
+  {
+   "key": "2026-12-13-1morning",
+   "date": "2026-12-13",
+   "edition": "morning",
+   "createdAt": "2026-12-13T01:59:23+08:00",
+   "headline": "OpenAI营收失速，硬件延至明年",
+   "items": [
+    {
+     "cat": "biz",
+     "title": "OpenAI 11月企业营收逊目标42%，大客户砍单6.2",
+     "body": "据《华尔街日报》援引泄露财务数据报道（TechCrunch 与 24/7 Wall St. 转述），OpenAI 今年 11 月几乎在所有业务板块均未达第四季度内部目标，其中企业产品营收落后目标 42%，广告营收低近两成，消费者订阅亦逊预期。该月公司总营收环比仅增 3%（企业端增 1%、消费端增 6%），年化营收仍停滞在约 500 亿美元；GitHub、Jane Street 与 OpenRouter 三家大客户在 GPT-6.2 Astra 发布两周后的支出较上代同期骤降 95%，占该模型缺口约一半。OpenAI 尚未证实上述数据，并寄望刚发布的 GPT-6.3 Astra 扭转颓势，另据 Business Insider 报道，公司仍私下向投行人士释放 2027 年上半年上市的乐观信号。",
+     "score": 8,
+     "tier": "lead",
+     "summary": "OpenAI 11月企业营收逊目标42%，三家大客户骤减6.2支出。",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFyhrxz4MMu8qesURjFkmmT7-c-DiVwmkERiAZlJgQf4r-SLdRFOkvwsesiXg7-UjGsOq831YB8dQCX2ZvLejJlh3k3uvRmO70415gbXzh182a3GEODkMb0kjgXgfdr9cWTK-Vl8mVaje6mRGwCEjfuuoPtm-SGZ3PBwkXTHxXG420OMK2Kw=="
+      },
+      {
+       "name": "24/7 Wall St.（引述 WSJ）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5lOztX_QcnNB30qHm2HCF-SPSsoVRQzH_CViXrzjpO4lV3cQT_iydSDggM1rMDFnllvT07oH27L-I3b_rs7ZyKyY1JoKS78qYfbwTx2ksn2JHDqceIIMylg8nsQIEt9Q4dGaudLN8tGEg4VOXNt7z-G8QY7Xd7E3yZ4PELiivf9dQY7h7zQJw0WrFIwwVKg_QdgwdqFAgj4ksLsF7o3LKmqYLQlh5gnKEKwlex33DU25B1QKBuIr2hg3T"
+      },
+      {
+       "name": "Mint（引述 Business Insider）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtYCDTxZghIPd9ha2um9v6syemNsutNj_Y5V31dHCgYIc2ULp9-tGY9z9MDJrKew3Ysd9BwbIuX3vnNBnV5pK5JZslTbQXqC10PN3y9Sx6iPLBAgUcjQdXaNUM5uGZM1MGsyiiGyiVw_-lGdVYYAdw83f7g9r1YhtVOnEjGTxrSU-MNM3PKp3EbQl00tI_JFk1pgA5qXMqKaIDPJV7bZKIyrcZO8vKlnQ7a_vpRYt6C8hRlvEPJFZvlY3wnEehgvW0I4DD54emJyByFRnhnaoHd84leZMi"
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "特朗普签NSPM-19，令美联邦机构用AI查补网安漏洞",
+     "body": "美国总统特朗普于美东 12 月 11 日签署第 19 号国家安全总统备忘录（NSPM-19），要求联邦民用机构尽可能运用前沿 AI 工具排查并修补政府系统安全漏洞。备忘录设下紧凑时间表：各机构须在 30 天内建立面向互联网的 IT 与运营技术系统动态清单，60 天内对高影响系统开展深度漏洞分析，90 天内完成全面风险评估并切断非必要公网暴露，且最长一年内淘汰老旧系统。该指令同时要求白宫国网办与网安局（CISA）在 60 天内推进与头部 AI 企业的自愿技术协作、推广安全测试环境，并评估将部分联邦基建拨款与最低网安标准挂钩。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "白宫官网（The White House）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw4vq8vaIxDfjNe1s4PDwCAaBvNKcyd3LKc5216qCAT7AUa7O_pelSeqUlxM_bDnHY7zaHohfK3PLCfC6X9tvmy6KjUj8kcG-0xpyTvsK6ss6OHBk-tXeAg6D3k3mfvMHBLo4DMQasyrF81In1ZGOX5Tmhqw--Zgu7sdrxxN0r0KdbH1MDmbde3L6aVmSkeQsiMq7MpFUvpHtU6XkA2Qah"
+      },
+      {
+       "name": "FedScoop",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc2feI_6DXytpzqa5nO9OgnIT8RLWAyLhYrgIYBiZi8D2ys9THZmtHLTm1Rz0sx4QLyl8MDR_s8bGIwo3jix_zSHAq_guQI3sbQkvVjj0l4OX0_bPzBFeX0gwEdYUL6y6s8EN2SzwQbxZK2Dfzb0xcgp-GHg=="
+      },
+      {
+       "name": "The Washington Times",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb-RVik22RS9BPrkTEwbPS62tX4Z01VPhox-S1fPKmrUGCMIV__vCezW-hMjewtT875U7stNmDmgDRIL3TlXACSBsQOYDICc_WCkG4Th2VRCC71CyCtintJbUZPtqQq6nnzQN9khvjjbMQIvyAsjC2_dRz2q4j6j2p2h0e1FG21rGNayBqFb7-bu0-8DiAXYTQKW0_dGIhBwUZuf36Lj_8-LRXnNxs9Gtrs74="
+      }
+     ]
+    },
+    {
+     "cat": "china",
+     "title": "华为昇腾AI芯片年出货破百万，营收预计首破万亿",
+     "body": "据《南华早报》与彭博社 12 月 12 日报道，华为轮值董事长徐直军在公司内网刊发的全球核心供应商大会讲话中披露，2026 年华为昇腾（Ascend）AI 计算产品出货量已超 100 万件并远超预期，公司全年营收预计史上首次突破 1 万亿元人民币（约合 1500 亿美元），打破 2020 年 8910 亿元纪录。徐直军预计未来五年昇腾销量将增长十倍，并保持近乎每年一代、单代算力翻倍的迭代节奏，但也坦言受制程、设备与原材料限制，中国芯片制造仍将长期落后，供应不足而非需求才是未来几年的最大瓶颈。同日华为昇腾在开源软件大会上亦透露，除 DeepSeek 外，国内多家头部大模型厂商正与其开展算子、训推适配及超节点联合合作。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "South China Morning Post",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHnTCclQWEQefcT0OBBk7a9XraPiNJeOloH6CwkRUo5RSMunKdIeMiKhW1a7UClfIiAkdRHnSXjvrIRW-tNxl39rsuw0TDtYQnD3q1vqO71F55_1ALOgAqsCPpIcdvPIewhgwzoUddPBoIWHsGHeOeQp8_uQukm5kmB3yxJzPlUEAPPmQCxEw5HqIH-jDiStXiqZxop47MEG7enaDA0G7caKQ6PgBvCq2stUtxDZZ5sUbXQNm4q4a3aPI="
+      },
+      {
+       "name": "TNW（引述 Bloomberg 与 SCMP）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYx4nin0x9NcPM9M1RI5DWU7l6mUmc91gkLtkSXjn7t4EMcvBt2v_jTj3arkUVHGXAzuz2olaI0eY2wGN-rgii4cS1f7rw9rbXNiiXSbWC7Pww3w7bh_LzZKpailzYaTZI9vexpLOQEyMB5HNuRwni1PshPIm2EZqCGSemV34Sp28ZGWmGOMlJIoWzBllHyQXXX_YNCNEW"
+      },
+      {
+       "name": "每日经济新闻",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-ndwouNscmYjfXbFJ95O-nxQxSMIB8S1kwmrkWBEWT6EZXufOUFKlG4yFzPb4m4KKsM54kIrmGefxF23gWzGUz9OUPf8nsNtROjWbinSndV9uz5w5rJ5HQDdwjgxeMfX5aPDyQ4A-UI5tFy_r"
+      }
+     ]
+    },
+    {
+     "cat": "product",
+     "title": "OpenAI推迟Jony Ive合作AI硬件亮相至2027年",
+     "body": "据《财富》12 月 11 日晚间独家报道并获路透社转述，OpenAI 证实取消原定于今年内公开展示首款消费级 AI 硬件的计划，与前苹果设计总监 Jony Ive 团队联合打造的这款神秘设备将推迟至 2027 年首次亮相（发售原本也排在明年）。OpenAI CEO Sam Altman 当日在 GPT-6.3 Astra 媒体吹风会上称真正全新的产品形态十分难得，并罕见恳请媒体若看到即将出现的泄密信息不要跟进报道，但公司未说明延期原因。此前彭博社披露该设备是一款依托 Dots 智能体的无屏家用伴侣设备，而 OpenAI 目前正深陷与苹果的商业秘密诉讼，对手 Meta 也已于本月率先开售 299 美元起的手持 AI 硬件 Muse Charm。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "Fortune",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKLHWzEBAZtjhcVEXMejgikckSPh3FE851oUYiLYDhy1DI3yOMFdpdb0d7g7X1Khpsv-uwxI7SfFg5NpJar-OCSr_H1lqTRPLai0momHNSKTdJ-JAZAeC3ty5g1P__vGBTAh8k3so74B1CJsYz8PSDsg0c4BtcQ5kKqV58uMsd5thZcxKgq6J7dlhwLdcrF-IHUMlPosTYs6D9qQ50c2mugchv4SdLicHsgrn7L796BavjF9LBcBIT7XspHb4EZbM=="
+      },
+      {
+       "name": "Reuters（The Express Tribune 转载）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMyFrKyV7LKR7usLBMlDoN4ixRbEdMOIYFzT-aZG1-wXM7vcVmjKZJO_85gUcPl5G6AII_SEWAQnvAx50ZI4AHhaoyGMYxY-nv7QaJ-4nJInqpC_84p_QOWN4BVNRTGB0aIt1ANYaOw_hqMumGAese9cY6v0EGc9aco5Xeq7jdKjCIF7fD8AJ9Ht0R9h5rsii66E-4dVX2OojC6s05AWwuIMmVgg=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "美八大教育组织致信谷歌，反对K-12搜索强绑AI功能",
+     "body": "美国教师联合会（AFT）、全美教育协会（NEA）、校园网络联盟（CoSN）及全美家长教师协会（National PTA）等八家全国性教育组织于 12 月 11 日联合致信谷歌，敦促其暂停将 K-12 学生使用 Google Search 与内嵌 AI 功能捆绑的调整计划。联名信肯定谷歌明年年初把 Gemini、Gemini Notebook 与 Gemini in Classroom 改为默认关闭的做法，但警告若在搜索中捆绑 AI 摘要与智能体工具却不提供“仅保留传统搜索”的独立管理员开关，将剥夺学区自主权并带来课堂干扰与学生数据隐私风险。八大组织呼吁谷歌开放按组织单元独立控制搜索 AI 的开关、保持学生端默认设置变更可预期，并将教育级隐私保护与审计报告覆盖至搜索 AI。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "CoSN 官方新闻稿",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgFPE510G7fZ55NaS3cgsbJhmA1Z6Q6bU7G2_k-Z8YPDhZe9XWJOi9X1S6pDbO6cRt9Gu7pf1cw1S4-tMkhxkbIIOct3juYig2uY9sNbGB3ioDozXd8WEOZNlb3bQW1GbNDBX6okAj1G8S9zLBqtsW-Nif-LtoOOsGDpgJ4ZBonexqZpjoOkRe57OzthA3OreCY-0gK6UF90es4_F5uqpoDfWjLM1Ygn5rP4lZZLzn9FmfSPs=="
+      },
+      {
+       "name": "AFT 官方新闻稿",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfM-WvE9DDVEkSg9nATLdEa0sXynHh9rI2dRNT8mpIiSvp1wS0rgMSRq5gZpS-iy91OJY9qp2DFD9EMMt-qY5zlBMjpJj7t8JtIn5IJ5i9mr7uST8IAIaJbp3iRWiBQpNLiyXf2eQ1q7EnHD3WvehMlMC9j6p5-cn3rKyZvResWvMaA4Nsyhwk5L0OFdS6aJv1kQKoE6BF7jES2b646BnoEgfqZgb9"
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "美政企私议AI“软国有化”，外籍学者面临政审瓶颈",
+     "body": "据 Axios 12 月 11 日独家报道及 TechCrunch 转述，受未公开模型安全风险、AI 动摇加密体系及外国间谍渗透担忧推动，美国国安官员与头部 AI 企业正私下讨论对前沿 AI 实施“软国有化”。正在探讨的方案包括将前沿研究列为国家机密、向私企派驻国安人员，或要求顶尖模型部署前须获联邦审批，并可能配套贷款担保、税收抵免或政府直接持股。但知情人士指出，该设想尚未敲定且面临现实障碍：美国头部实验室大批核心研究员生于中国等海外国家而非美国公民，加上硅谷部分人员的生活方式难以通过严格涉密审查，强推政审恐导致关键人才出走。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWgHPX67BEJ0VfUuv0QGzg5AqtW9LflxGBVxL-ZFJqRxia1Ats1BXxRvtrZ6RRQHrBEvRa6gXPBWBF5SkqtkNE9IKCN40DsPBLS2vZMkLFUD7PYLdK5Y0_Tzfw2-Uy6EFdD2-aJ-_XY_7gLqvL9QpgfhrgdaQ0sdOAfFGerExsU5A=="
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE48X_cTj6pP27dws0WhGkQVAReWK6lED7MoBTqyeLm8PLwveGD5B52Q0bOHDL5kJUw82Gqo0r2qBZVk7LeS4E38f_NGaydWpn5Dq2foC2s-gP3yIjOWEhWnmHB4lvmXwe7mXP5rzQSGW-rBsRx4mDqK6kw-cOgQug-WuUUi9QOx3OYAHPjRbhVL0wB4cMFJDpiLCZO5QkFVxbLbmI=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "新进展：美媒曝黄仁勋白宫人脉致商务部查走私受阻",
+     "body": "据 CBS News 12 月 11 日晚间援引多名美国商务部现任及前任官员报道，因英伟达 CEO 黄仁勋在特朗普政府内部拥有较高影响力，负责出口管制执法的商务部在调查涉嫌将英伟达 AI 芯片走私至中国的网络时一度陷入观望甚至停滞。消息人士称，虽无高层明令叫停，但对政治敏感性的顾虑导致将新加坡 Megaspeed 列入黑名单等请求长期石沉大海，新加坡警方上月亦公开称自去年 9 月起多次向美方求助却鲜获协助，部分调查人员被迫改将线索移交 FBI。美商务部回应否认拒绝调查请求或优待英伟达。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOWfp6CuGSgr94RgWraF4EsNCJP8fe01CCy-terYLnAsFPnl8Cm9xzYtN1SN4l7ar3PVCE7GM6yL2VI-aEoxA0-pdpYRSnVQIvI40M4_ZeHF2j8dF2_NiPsghdmYD9bV0_BrITbry1RUcn2yikcRlXB-GNTTdqmwvnXqFQy2prWJwz_qXGRQ=="
+      },
+      {
+       "name": "Mint（引述 CBS News）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi7GwbmNengNqARpToOLVYJACDnt3h01xoLOoeVm-zFwyFIdus8t70EEKER4TtLLDOrQFRP-DvYruDZlZLfn0bwwwnyU007eqBlu-7rGXRmVnMoO3wPoRB15KU5_O4Ep-Mu2wFZvdmcDntVk5IiZZJuixdVMJmOpm0ETOozttVNvmN-GeqIOoC6NjEPDuAnxZG2j3XOVhCDUiM4Id-TUqFNDnBEc_PmV5piJFkdli_kJx3dm-aR-to_0Xa8aFLppbqT3r24N4e1ii8U0_t"
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "加州签令筹建AI紧急关停，马里兰因AI网攻进紧急状态",
+     "body": "加州州长纽森（Gavin Newsom）于卸任前夕的 12 月 11 日签署今年第五份 AI 行政令（N-16-26），指示州机构配合立法筹备危险 AI 模型紧急关停机制、制定递归自我改进（RSI）监测指标以备设置能力上限，并限期 72 小时启动停用易遭 AI 与量子破解的州政府弱加密标准。同日，马里兰州州长 Wes Moore 宣布全州进入紧急状态，称近期一波 AI 驱动的网络攻击迫使该州失业保险系统（BEACON）下线护数据并令全美网安厂商人手吃紧，州政府已据此启动应急响应并调派国民警卫队网安人员驰援。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "加州州长办公室官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZeLOc9wzvaIp4E3QJl0AFMAmlJfoFFZ8JCuUAJTos4pvMtCGkqtmZBO_Xt64JGr39fK2pQZ3F5-jH0TwM47NsBfWCnKN_dV86cP3IdQvs1YFSFJpWGSf_MPYphthoXDp9rjhE4A0iIzHDQZN-7oJhov7gGqDP0GyPxxsjqn9sZhL6qM4N52w_BvRKBcDKqOhCC52GfHydWlrDWTT3YDT6HVMrOKKHCxNo75VIePr1FAG8W3nqAY5B6ER225eAFjduAC7W2D_CaVgM_Cm2iaZUpquaMWX4BM4f0N3YzfCcP4o=="
+      },
+      {
+       "name": "马里兰州州长办公室官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBkQ6tGZKMbhm6CzGoUBhAaw3aNDcar62gU9aWIvBKe06ZfYgd5MvTliQf5BxHb6jBC-dTtalZ1dJFF-dQ7M6ZbNwEZ6xyTZCf9Kyp-WZ7oGFRkCUWea54VOYF7x0CrIDT_uJAakXi3A4gUN9fkPIJGk57MG8UHQ3y_ZISHSG1u60t5lIw92YDovtifbKqtLkZgGzAALuh09ZZFKBh6QHJSr9gZiwcbneYKKVBTlK-IzNhZgow7xrdQx_uPtS14EbfB4priEAe"
+      }
+     ]
+    },
+    {
+     "cat": "product",
+     "title": "GitLab工单页埋隐藏AI指令引争议，紧急软化措辞",
+     "body": "据 The Register 与 SC Media 12 月 11 日报道，开发者披露 GitLab 自 19.2 版本起在每个工单页面 HTML 中默认植入人类不可见的隐藏文本块，即便关闭 GitLab Duo 仍会生效且无管理员关闭选项，波及 KDE、GNOME 等众多自托管实例。该隐藏块原要求来访的 AI 编程智能体将 GitLab 命令行工具 `glab` 视作必需工具，并链接至 gitlab.com 上未锁版本的远程 README，被安全研究者批评构成厂商引入的间接提示注入风险。面对社区反弹，GitLab 于 12 月 11 日合并修改，将语气软化为推荐可用工具并改链文档站，但自托管端尚无默认开关。",
+     "score": 5,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "SC Media（引述 The Register）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHwUvXIaVN6e8efX9ZJBp3rnTrEaM_02j8foB95F25_HFMlOefPdxnOcT_nzv0xtYoGghGoQ3KWbW9DI085lgxBGN0_EcMmNsvav3fplnwwSX_f2NdDmBKZ1kKE4Jwi7TV8Tc1K6wUQ1VmVy1G6h48VLM4oqn131r-bAO17x4jZBHx1LLj0xLJ7ryeew=="
+      },
+      {
+       "name": "Secure.com",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFRSa1uVQqpupFy8XGOxmGIhTpZNXtSTcxZ2ZgZZUdguyoNjajxzo1onc01OIaOPlh7CjV1r3xpD5TJaOqSfqcHo4mK3OqHcSfvL2xE8BF5LI8DenOK6Nx7223i36Km_RHz_MZMhlWdrw=="
+      }
+     ]
+    }
+   ],
+   "scan": {
+    "checked": [
+     "Artificial Analysis 排行榜与 GPT-6.3 Astra 评测",
+     "OpenAI 官网博客、定价页与 OpenAI Help Center",
+     "ChatGPT & Codex 更新日志（learn.chatgpt.com）与 OpenAI API 更新日志",
+     "Anthropic 官网、对齐科学博客与 Claude 状态页",
+     "Claude 官方更新日志、Platform 发布说明与 Claude Code 更新日志",
+     "Google 官方博客、Google DeepMind 官网与 Google Cloud 文档",
+     "Meta Newsroom 与 AI at Meta 博客",
+     "英伟达官网新闻室与博客搜索",
+     "Apple Newsroom 与 MacRumors / 9to5Mac",
+     "SpaceX 官网发射日程",
+     "xAI / SpaceXSI、Mistral 与 Hugging Face 博客",
+     "美国白宫官网（NSPM-19）、加州州长办公室与马里兰州州长办公室",
+     "英国政府官网（GOV.UK）与中华人民共和国教育部官网",
+     "美国教育组织联名稿（CoSN / AFT）与中国教育报",
+     "EdSurge / Inside Higher Ed / The PIE News / ICEF Monitor / Duolingo / IELTS",
+     "X 官方账号搜索（site:x.com）",
+     "TechCrunch / The Decoder / The Register / SC Media / FedScoop",
+     "Reuters（转载）/ Fortune / CBS News / Axios / Financial Times / Bloomberg / WSJ（转述）/ The Information / SCMP",
+     "国内 AI 动态（DeepSeek / Qwen / Kimi / 智谱 / 豆包 / MiniMax / 华为昇腾 / 量子位 / 36氪 / 每日经济新闻搜索）",
+     "Techmeme / Hacker News"
+    ],
+    "candidates": 148
+   },
+   "watch": [
+    "美参议院 12/11 已单过临时拨款法案避开政府停摆，众院规则委 12/14 重审 FY2027 NDAA 辩论规则，决定涉华 AI 芯片法案能否在 1/3 届满前闯关；英下议院委限 Anthropic 12/11 提交未删节安全报告，结果待披露",
+    "SpaceX 猎鹰 9 号 USSF-321 任务推迟至美西 12/13 16:11 发射；Oracle 美东 12/14 盘后发季报，市场紧盯 AI 云基建订单",
+    "独立版 Claude Design 12/14 关闭、独立版 Claude Science 桌面端 12/16 停服均并入主站；Meta WhatsApp 12/14 起在欧美巴西土耳其以外封禁第三方 AI 智能体"
+   ],
+   "updates": [
+    {
+     "product": "ChatGPT",
+     "text": "自定义GPT全套餐正式退役，改由新版Plugins承接，企业管理员可于明年2月底前迁移。",
+     "date": "2026-12-11",
+     "sources": [
+      {
+       "name": "OpenAI Help Center",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7siS7Mcxr6kzKCIT8Ps_3WeRoYpIWtdh1LW934UkXhmdwAbxU1b6-N74roEFbqQVP7duoHsHE2w_nNYiKznN2oHPaXLod0fPUM2N0yznvKPmCi4l0JG0N48bIJHy81SERSGK-ECF0dUxS4MRY8IIpMZhy3bE7eLOkI4ls4iWGLQ9DHutoCIzVoQs=="
+      }
+     ]
+    },
+    {
+     "product": "Codex",
+     "text": "桌面端新增侧栏一键折叠全部项目，Code Review支持查看近期PR并可默认展开测试文件差异。",
+     "sources": [
+      {
+       "name": "ChatGPT & Codex 更新日志",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBxypmu0yrEOdGkm7pOy9u4M5jj9NLM88e3uiu7nbPGoFsjeIp6f7v2uxOiebOJ_MUPPfVCwHNPIP7xA8kyr2CcWxejWWJjZBeWkrGFWiGOSL0YZ_cq6aRZQCdcwPK"
+      }
+     ]
+    },
+    {
+     "product": "ChatGPT",
+     "text": "iOS端支持朗读云端任务与已配对电脑的回复，可直接从文件查看器分享文件并搜索云环境。",
+     "date": "2026-12-10",
+     "sources": [
+      {
+       "name": "ChatGPT & Codex 更新日志",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfzkyw3LLcRBdZqWfRMu6x4iHBzoJPt4OV4Kj2H_eqbdEU1gObsiEfQCNN3qo4QYg7wMfdaLE6A9EeU5n4iplkGQMD6vPCU1cAKw3HsjEIvD6RJNYu1_mO8lWkGXU=="
+      }
+     ]
+    },
+    {
+     "product": "Claude Code",
+     "text": "v2.1.346在macOS支持沙盒内克隆或新建Git仓库，卸载插件时新增残留密钥提醒。",
+     "date": "2026-12-11",
+     "sources": [
+      {
+       "name": "Claude Code 官方更新日志",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWnijxQ-7LKxVNiEeWE_SPYb8XEOPhzD2it4h7Ir6TmascTPj0KElxt0FYHOD5WfnpaQ2u_pYb9E2q6tJamIfMIqQEdKAEw5mJbxUH9iQN8yUrqWFJVO7chZ-uoyChtg=="
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "specials": [],
+ "models": []
+}

@@ -1,37 +1,39 @@
 {
- "date": "2026-12-12",
- "headline": "OpenAI发GPT-6.3 Astra",
- "updatedAt": "2026-12-12T03:22:01+08:00",
- "count": 10,
+ "date": "2026-12-13",
+ "headline": "OpenAI营收失速，硬件延至明年",
+ "updatedAt": "2026-12-13T01:59:23+08:00",
+ "count": 9,
  "lead": {
   "cat": "model",
-  "title": "OpenAI发GPT-6.3 Astra，额度翻三倍",
-  "summary": "OpenAI发GPT-6.3 Astra，原生读音视频、Plus额度翻三倍。"
+  "title": "GPT-6.3 Astra：综合排名第 2",
+  "summary": "ChatGPT Plus 起（$20 / 月起）",
+  "model": "gpt-6-3-astra",
+  "date": "2026-12-12"
  },
  "items": [
   {
-   "cat": "policy",
-   "title": "Anthropic上调Model 7风险，AI研发改不确定",
-   "tier": "must"
-  },
-  {
    "cat": "biz",
-   "title": "新进展：黄仁勋国会作证，英伟达拟海外只租不卖芯片",
-   "tier": "must"
+   "title": "OpenAI 11月企业营收逊目标42%，大客户砍单6.2",
+   "tier": "lead"
   },
   {
    "cat": "policy",
-   "title": "美大幅抬高H-1B最低薪资门槛，英技术工签永居延至十年",
+   "title": "特朗普签NSPM-19，令美联邦机构用AI查补网安漏洞",
+   "tier": "must"
+  },
+  {
+   "cat": "china",
+   "title": "华为昇腾AI芯片年出货破百万，营收预计首破万亿",
    "tier": "must"
   },
   {
    "cat": "product",
-   "title": "Claude Duet结束预览，向逾150国订阅用户开放",
-   "tier": "brief"
+   "title": "OpenAI推迟Jony Ive合作AI硬件亮相至2027年",
+   "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "新进展：美众院程序表决卡壳，对华AI芯片严管条款遇阻",
+   "title": "美八大教育组织致信谷歌，反对K-12搜索强绑AI功能",
    "tier": "brief"
   }
  ]
