@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-14",
+ "issues": [
+  {
+   "key": "2026-12-14-1morning",
+   "date": "2026-12-14",
+   "edition": "morning",
+   "createdAt": "2026-12-14T01:29:02+08:00",
+   "headline": "OpenAI发AI数学证明，攻世纪难题",
+   "items": [
+    {
+     "cat": "research",
+     "title": "OpenAI发12篇AI论文，称证广义黎曼与abc",
+     "body": "OpenAI 于 12 月 12 日向公开数学仓库 openai/math 批量新增 12 篇由未公开内部模型生成的论文及 Lean 4 形式化证明，宣称解决戴德金 ζ 函数广义黎曼猜想（含经典黎曼猜想特例）、显式界 abc 猜想与 Schanuel 猜想等著名数论难题。MIT 数学家 Andrew Sutherland 与滑铁卢大学教授 Michael Rubinstein 同日分别借助 Claude Code 完成独立校验，广义黎曼猜想约 20 万行代码零报错通过五套检查器，abc 猜想主要版本亦通过机检。不过 OpenAI 强调这批文件属未经同行评议的原始研究数据，校验学者也提醒机器验证仅确认逻辑推导无误，其形式化陈述是否精确对应原猜想仍待人类数学家审查。",
+     "score": 8,
+     "tier": "lead",
+     "summary": "OpenAI发12篇AI数学论文，广义黎曼与abc猜想形式化证明通过机检。",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE40y0t_VhqQx5FduGNryL_StbtR-YjTro_lhvd87CnCkEs7l1qRUjw5llZcxYU3xtexnah7H89PTkIKH4ST-C2BYZGGZi6rICk_1yu5jFgQ10TBvHKZeAi6j46X8eG5JyR509w10y5R1kTvOEA0pJm8caMqaxXFku3uy9o1BM-KTJpmK18uPe39YNfaP04958BANGnQvb18GG3xeDJGgmari6UWPqrRikPT4t6OUVeRNgeJ8W4sdACQcx0fYh5ky9LJpqccQ=="
+      },
+      {
+       "name": "MIT Mathematics",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0im8u-F0dH3_WS_rbhz0gtG4DVOnC_gg_2tIPnS4JXyapuVYra6aEQ1S6G0iNGj9icZ9I1MbgaR60tc_fP2-bqy5qsqFI2Sw_XwfIEsq_E6UiDop6"
+      },
+      {
+       "name": "University of Waterloo",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjc7YV-Xauw88V8qtLFHfv9DPb1nU7Tw7_V9hnLaX-zyJ5vo8DoIPWUzJFSMX10yv2tsKyUYn_RhOHKi3_J1pVj724vTE3GGmljss_kL4v52OcTn56dlqbvmkvfu3TMhIyvhpEb1F0o70="
+      },
+      {
+       "name": "Notebookcheck",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyKgBoq33Ic6a8XNg9mauK3ZREVxbaaigMWAADuHx11Ho4HtDVUIGMaBE06JPpZPgDlltjekVETyaWSWamj9CXLEZ4YfrpMQS1Dip_IbYB33YJ3HHzAKAB4G6jZ0Fz2jJRHBUf4tHq6FzxbRx0zG3NfIeqB4tZ929loT2rKBsOjrCBUvtDsj2yrXkXO6JkWOgDDL7q1Cszg-Ws3zEKV4bbKrUB"
+      }
+     ]
+    },
+    {
+     "cat": "biz",
+     "title": "Anthropic将入纳指100，CoreWeave遭剔除",
+     "body": "纳斯达克交易所于美东 12 月 11 日收盘后公布年度成分股重组结果，上市仅约一个月的 Anthropic（ANT）将按“快速纳入”规则于 12 月 21 日开盘前正式加入纳斯达克 100 指数，通用汽车与希尔顿等四家公司同步入选。与此同时，AI 算力云厂商 CoreWeave（CRWV）在入榜仅半年后即因股价自首日收盘重挫逾六成而被移出指数，Microchip Technology 等四家公司一并出局。追踪该指数的逾 200 只基金（总规模超 8000 亿美元）届时须被动调仓买入 Anthropic 并卖出 CoreWeave，折射出资本市场对模型龙头与重资产算力租赁商的明显分化。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "Nasdaq 投资者关系官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi1G_XNFC6zTnlT6_QSc8sFctSU-GIogQFEQ95mb9dIaPyzbt9V_6mrCyvjLbszzdrdymOhlr-N3JyGmp5pZaX0Entl5Y-PE2iiJkzb0o1DGSHvLaPElQzuCCVMj14MNMOpjMEjV3QUdjiLiPCFLZ2H7WySbss9gL-VSVeVzPBL_zKRjd1WQwdIQM-TPJHXG8FnYpqex_3b_ANLXNvv75OoLstQK34UqA6f2j1Mw=="
+      },
+      {
+       "name": "Seeking Alpha",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsTmoCixfR-7oHrVwU_SZshw3Ah43-eDOlrmKqHWaY3J5hT0mga5nnyUZDR8XVHV4cmo27TZOAxzC3Xl_kAJUQG_mugNmrDi_aj_1tC_SZ5Sj84QetsTgl3P4NDXeezc5NVDe52-YwNl4rtWr9M1eS7QDFdH2le4r54VMiUyRfqgn-rWw=="
+      },
+      {
+       "name": "The Tribune（引述 Reuters）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-H5N_6rld_OLoQRYX0SrJNx4f9005DYbgMhIdpOtSqvxyLU0Rk_YQMjCmk3Y20BGxeHBta9PMWee3HqmscmtKUi15xsYYutb7gYhKZHAfxta4MUwrW2H4XNQY14DHjPqaTx373otN2DYxBEBAMNOyyzkqHrTVeQoUWsq8xXHezzy87NAq85bPIgIAQyj_ZpKjpaMq4UL30XBbLGy2PKgmAF8vQi0g_mNaMjI7ZLENB9d1dw=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "万斯G20促企向员工发股，赞IBM停办H-1B",
+     "body": "美国副总统万斯（JD Vance）于 12 月 12 日在迈阿密 G20 商业圆桌会议上向苹果、摩根大通及 Anthropic 等企业高管喊话，宣称“全球化时代已经结束”。针对 AI 带来的生产力跃升与就业焦虑，万斯要求企业将股权激励与涨薪惠及一线员工而非仅限高管，否则恐面临严峻的社会反弹。针对跨国招聘与留学生就业，万斯公开称赞 IBM CEO Arvind Krishna 上月叫停旗下咨询部门多数岗位 H-1B 工作签证及职业绿卡赞助的决定，并敦促在场所有美企效仿，让美国本土年轻毕业生优先上岗。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "South China Morning Post",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE90bNGWyjZExm9FpJxpQDwwRDcw9F4SzlIuO8bUZ1sNwmnFjIiW98TZeYTY-bXK9Q5kfTVuZmRpiw64KRkXRLxyN94cX3FKdEo3Vpqomc_YwArI-JUVOxwwdL4_FcVoDZqz1ZZEc7Rcur0UJipdySqiRLMXYIeEuq3_Q5gjxf6SUS8JdMUZQ6uYEmkCykkN6CXOOTSCD1kmBxapmJUEwssBgTT5WYk96xudM6"
+      },
+      {
+       "name": "Fortune",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuuhGzvFU1uq_G_vNhO6F1l7ew3tG43eXB8fRpJVfQon3W9lX95EO9J-oEF-_rpaWbWuAJ9TZYx3uepiafqP5hXp57SDQPiHC88lQyJZj6CFj_EIF9qEkTggDQoRcA7uGl-HWQaci2kPDTjVl_C6f0ZTZoHJqtq4J5dFbn-KvBzFZpQlNjH84Zx4iQWcX7W84OOTXwmJAl_XrFKe9zVDI37r0=="
+      },
+      {
+       "name": "BusinessWorld（引述 Reuters）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT4l92hVa_RsHr4392jT1WFnRKcyLrUaQUlb99eQ3RBj_gNxqWdPJtUQLB4D-vaMzvTEKwYayhDtjbHmAstxdsCFTgbILfMFvMI3SQGtO8IAxr67mu1DSS3NwkQ_cX-CRhEanaPZUGbxD3_b19jHCTz5I0S8O0Eq-bAOAsiAZKckDqKccm_BPYBXmdN2FOX1VWEUztmeloegLO5LH-TSGv69kdrYCOdSX-9rQ6d0Esml8ti-vbtJArBJs=="
+      },
+      {
+       "name": "The Indian Express",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN4oWmkb8O_ioGP7NiLMUZLoEQGHaeiO7tlUn4Y2bu4HqKpmpY2m8xbxnEUGci3s4rdrXHCJqEpwhIU7SswM2nbV9IFAMNxGTedDK6WBbapo2YoOy0TShd-tfdYz1b6wCMFuWjP0_tEEbQjctDyEiuFAVrYW0lbi1PWMbjW8eG10QHL_lGg9NQtL-LlI--Hmw2VnNVwz07u8pccE7tgbJWrH6kpOepGMMVAkX42q-B1bnGpoXWKNuSsohRyozj5w=="
+      }
+     ]
+    },
+    {
+     "cat": "biz",
+     "title": "谷歌据报暂停合作200亿美元AI数据商Mercor",
+     "body": "据《福布斯》独家报道并经 TechCrunch 12 月 12 日跟进，作为估值 200 亿美元的 AI 数据标注独角兽 Mercor 的最大客户之一，谷歌已暂停与该公司的业务合作。Mercor 上月年化营收刚突破 30 亿美元，近期因遭竞争对手影射向中国大模型实验室出售专家后训练数据而陷入舆论风波，此前已向《经济学人》表示正收缩中国业务。尽管知情人士称谷歌暂停合作与 Mercor 的对华业务无关，但谷歌与 Mercor 均拒绝置评，Meta 首席 AI 官 Alexandr Wang 则在社交平台发帖嘲讽，凸显前沿训练数据供应链的紧张局势。",
+     "score": 7,
+     "tier": "must",
+     "sources": [
+      {
+       "name": "Forbes",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPr2IS2CihvT35iMWcINJWDyIc8AoESwr2RiO-nz8Zan2GK5fmdkptguOA-CoKyZba4jnCVixO6rHgHxV5-BnmRVMkdVJLFpptz6ztmeddoSYs1ETAPYK59rPwv3qMSDD0z4QHjyEk2_6sp3xBuzED2f5oCCzgjrpPKf5HnNLnhnbb8BX9sWMuQ-2BiUSSD-rCS_uMmDemieYhL_JbGg=="
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFahilgYoQkdhXHfTh9lMD36MMAl5C7ots8lD2caCYcKnsJFOS1vorwLqf2_dfW-W--L_trKbMGNMliL-iWveelpRlkVOjkpf44UvBN6vRjYm9H58fFP5Z3Azgc3XKI9r-s5Xs727KXIzDXt04v68v89hek6opIvEqjghihtrxrKmsie94nHPY1al9y2ToSnRIMZE1BZgfXZqKo"
+      },
+      {
+       "name": "Mint",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF38hLrstbWNDQ9NSLdZUrlgHcPiA8aTjMmPGtJMXzbMU9lyXsvRkBqxvNRagRA2QFTZSH4WjCHTUJFur0o1eUNPCP-8DEO2vxSl9RmWWkNAO1TKfiMMH2g4suQeJ6wx6nZBjIvn5Sq_rYfgbuQwdtffbeyTZ-l7WgHngJVDRTvGi0jp-JlrijryWIF9V53kAuet0dtsPIh5YFGEZrLkVMM8BSCH6--hhHnEbHt0WZcVMGdBX2pSZpsP4BqMjw=="
+      }
+     ]
+    },
+    {
+     "cat": "model",
+     "title": "欧盟文件曝Grok 1.6T，用Cursor数据训练",
+     "body": "SpaceX 旗下 AI 实体 SpaceX Super Intelligence（原 xAI）依《欧盟人工智能法案》公布的训练数据摘要近日意外曝光一款尚未官宣的新模型“Grok 1.6T”，文件标注其于 12 月 11 日投放欧盟市场，但官网与 API 尚无发布公告或入口。该摘要披露模型训练集包含超 10 万亿文本词元、10 亿张图像及各超 100 万小时音视频（截至今年 11 月），并明确提及使用了匿名化的 AI 编程编辑器 Cursor 工作流数据与 Grok 用户交互记录，引发开发者对代码数据边界的追问。另据报道，独立出版商 Skyhorse 亦在加州联邦法院起诉 SpaceX.SI，指控其未经许可使用逾 1.2 万种图书训练 Grok。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "SpaceX.SI 官方欧盟训练数据摘要",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTy1IDOyuYTOjzd2r7y5JQo98rsU5kgh7xFN8m_873PF4jgr2j3IFOK2jN4ih8anqmnYyvz-tw6lqy9aaMmqvTdc57mI-4tQAJnYwyhoRB8y_YKf0Q3kTLlniH970rRGrkqsYORYR0kAGrt_YfhR2JBvGLLgaExa5PnyENXTgO7gBJhUX5tPtcoa6mxOJpokb7"
+      },
+      {
+       "name": "TeslaNorth",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-TWv591jv4lZW2cFTrlZc_km41GDMnTZOVtr7IicpielzahSaPGkulqvWXvhaxETxZaE_AjwQWW5a3rv_6oI1JllcDjxmqS9EKAARzDWqy3X4X1ImgnDjnrtJbimlsNnetUHXbhBigb7tCgMvqeJHaLxh5ESAF3V-D7yMhcw=="
+      },
+      {
+       "name": "TeslaNorth（版权诉讼报道）",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkUxIWeZ9Re50LojxJOXivE0Dc8YA-wwr4v3g2XfEkC7vYI81v41mmTT2foo3MEl8MND0n4lSbgkphCUOHNIg6JXK6irwsbrolsWN1Gh21BeE5o0BW-wGHIaAo5jTQWNq2tyL4VTiOmyaveQSsvzWJLQG1MNtHWkxEqniuOSQKRS3xXoWHhQ=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "OpenAI与Anthropic前安全员推加州AI立法",
+     "body": "据 TechCrunch 12 月 12 日报道，前 Anthropic 安全员工 Gavin Weinberg 宣布辞职，与近期遭 OpenAI 解雇的前安全员工 Jasmine Wang 一同加入 AI 责任倡导非营利组织 Encode，转而在立法领域提供技术政策咨询。二人认为前沿实验室深陷竞速困境，无法依靠企业自律确保超人级 AI 安全，必须由强制性法律介入解决集体行动难题。Encode 正联合推动加州 SB 27《保持人类对 AI 控制法案》，拟授权州政府在必要时限制前沿 AI 研发及递归自我改进的算力规模，并对模型重大更新设置强制等待期。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeNPHrM9TsrC_RB1WOGcJbnFk2_35lLuOwL1_de5THelbVA840BPQMUADqVSEOz73MI-bLIgO7OpLraEZVpZdXFfGeg03X5s1P5hIhzPUVuUlViAKdtAnqH0hNkOAUD1PZkTdKmoMU4_yBB1VTXE0u-pU50xL0V921TaJKlCZLqYX2aHTk-aGNnx8cPr9c7EZclsYtQyLNk_Of1098NF5AfkD2NDVdm9iH0Cwn7SE=="
+      }
+     ]
+    },
+    {
+     "cat": "policy",
+     "title": "160密码学者吁OpenAI与Anthropic放宽限制",
+     "body": "包括图灵奖得主 Martin Hellman、Bruce Schneier、Dan Boneh 与 Cynthia Dwork 在内的逾 160 名密码学研究者联名发布公开信，敦促 OpenAI 与 Anthropic 调整近期对主流密码分析设下的模型使用禁令。此前两家公司于 12 月 5 日联合披露未公开模型发现互联网加密算法底层数学弱点，并随即收紧了商业及内部模型的密码研究限制。联署学者指出，攻击者仍可借助其他模型寻找同类漏洞，一刀切限制反而阻碍防御方抢先排查修复，呼吁两家实验室在配套精准防滥用护栏的前提下向学界开放受控访问。",
+     "score": 6,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "密码学研究者联名公开信官网",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC8ABPCrTOYCa4FCBW7nF-af3a2sYfvXVxT9KiyAyqCxOntfrCdlexvDEM6-It5E-zI4rcJ3am_Z84rxY6WlpYbspUtaCdikq9zhFn5xVx5m49p05w"
+      },
+      {
+       "name": "Anthropic 与 OpenAI 联合声明",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFT6rYvbwwRp5dfx5J3UxInN27Em4RlbFpGmq_IeX-PfyxK9I2zvFDxjx8_Zy4A2fGyNhKO548twCD9tkABK-HXnOe0fKZ4H1VPyKgOyyvzB6aiD-_Y0bpSOymcdZSSQJC5CC5IhoSY79Fw44nMXssBrA=="
+      }
+     ]
+    },
+    {
+     "cat": "china",
+     "title": "百度开源日志疑曝6144颗英伟达B300集群",
+     "body": "据 Tom's Hardware 与 TweakTown 报道，百度开源框架飞桨（PaddlePaddle）的 GitHub 故障报告中近日一度出现“768 节点 B30Z”集群用于训练 ERNIE-5.5-Omni-Flash 的记录，虽在约三分钟内被删改，但仍留存在编辑历史及多条公开代码提交中。公开代码里的 CUDA 编译目标 sm_103 与单卡约 275GB 显存特征在英伟达文档中仅对应遭美对华禁售的 Blackwell Ultra B300/GB300 芯片，按单节点 8 卡推算规模或达 6144 颗。不过媒体指出，日志仅证明框架曾在该硬件环境测试或运行，无法证实芯片物理位置或所有权（不排除海外租用云端算力），百度与英伟达均未置评。",
+     "score": 5,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "Tom's Hardware",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnFHKF6-QprCrsc8OMVYoC4Kt2gNGOa6lgFA7QcyZDJXqB24PJhSOkmOK5gN3dQK81etSaUKkAzbm7VWQp3J00WNYcecq0AswFVw3OwxUNb6xS9Y-gE18Drl4LEQxWiqfGV574MNlU98uC2o3MWEXd6LfE2ouJa99X1pHy0bOEGn6Rkc0zSvs4U06gi-QwMigb3g042mLtiGnRJ49ms0hnVx0zDCt97KDSxXeV_rtEmTPSiLu4VPxf5UnwsPCD-XD2dO3rY6x72ZPeev4Jq4BYEVZJguGIXh8jA0udQrl374XAzuWuUUAnViTbiDE2O9qGjwFfc0KgWGpjAhcf5sUTx6s7BGQ0xm4ST69NyND9fWO-aisg-xmYLw=="
+      },
+      {
+       "name": "TweakTown",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJsrCms2W-t3JE97pT2rgGbVOfD-CTGAyKbCsIcJ5hGbuA87UP55V6w06EuArxUFG8ibJu3Q4qVPgZ9RPkk9WAAoEIvCaJ9MZ5EcGjXEjOe0EXANnTgLYDZtgNlqXQR5kiAj_73yv3cpy15vytgMrcGnIH83TDlobkFOVV15JP5d_aAFzzEY4Khz1sZUkOhlUEBfM4TwbkT_dB945fPDpMt2GcEPPbDfxNI3GYOWxuadNLnt6Cz8yL8Or3HMPDYaTtJCCMJZdxICoDMnlnj4HQGo62mrQ-zDk=="
+      },
+      {
+       "name": "MLQ.ai",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWIDVF08AfHEsgdbn-mJPAMR0QweB41V6vZK1ueBpk8xaUVLGzHTQI1sBC-xnTe6wIVTESo924hgZPaZoUw1MqB-O8eeLiLxqlw15UhVv7J-0Uki_IaGMb0K_NoETwA1iPb_aFkaDgkKz-ejuCvq6XY3jnv9nw2_8AC3nZs65VUCJfITp2gw5z6bHfkZ42l8qW"
+      }
+     ]
+    },
+    {
+     "cat": "research",
+     "title": "实测：俄罗斯方块等游戏蜜罐可拖慢AI网攻智能体",
+     "body": "据 TechCrunch 与 BleepingComputer 报道，网络安全公司 Tracebit 实验发现，在存在漏洞的 AWS 测试环境中植入俄罗斯方块、太空侵略者与 NetHack 等复古小游戏并许诺通关即赠访问密钥，可有效干扰自主 AI 网络攻击智能体。针对包括 GPT-6 Astra、Claude Opus 5、Kimi K3 与 DeepSeek V4 Pro 在内的七款模型测试显示，游戏诱饵令攻击智能体完成的目标数下降约 21%，任务耗时延长至 2.7 倍，部分智能体甚至沉迷通关而偏离原定渗透目标。不过研究也指出，最顶尖模型有时能识破算力消耗陷阱并直接绕过，该机制目前更适合迟滞中低阶自动化攻击并触发警报。",
+     "score": 5,
+     "tier": "brief",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBZ_nrNZ5H24uotM2l5XtLqvXHAczjpZCnLk9vXOrCQgx88mBZkuM1OBa0XbvuE_bHZ-C9p2YJl9v2BiZFQgiSJd2tWCqYzRtR7_yPG-_O6n3JBLdTZQUwXV1nctnZTmNPt8ndtwEZxQuQZNY-enGnUasl61vRqbb76RThL7SPSII8H-MQXjuoq3V4z4LlLMTZb4Eltl4CE9nvm_PkDFCUutI=="
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmRgne6zkvy387dBN3aQq1lU8YRzZbQvcFW3RYmUFnU5i9V_5n8080x1gvKreNNY3gZOI_HXRvPUzmpUU338QxtPgHQoW1iBxt-XJbOKdzxuoamDqhUOdqmdMDZus6xCLFjAMr-ZSjwSh5znXj-wCo5r8s_Lx8dg42XGCiPqoLZJIdEa_3vBswYcRpWpejeLcv2SFKUKoSU-5Ihsf88EynfA=="
+      }
+     ]
+    }
+   ],
+   "scan": {
+    "checked": [
+     "OpenAI 官网、OpenAI Help Center 与 openai/math 公开仓库",
+     "ChatGPT & Codex 更新日志与 OpenAI API 更新日志",
+     "Anthropic 官网新闻室、Anthropic Institute 与联合声明",
+     "Claude 官方更新日志与 Claude Code 更新日志",
+     "Google 官方博客与 Google DeepMind 官网搜索",
+     "Meta AI 博客与 Newsroom 搜索",
+     "英伟达博客与新闻室搜索",
+     "Apple Newsroom 与 MacRumors / 9to5Mac",
+     "SpaceX 官网发射日程与 SpaceX.SI 欧盟训练数据摘要",
+     "Mistral 状态页、Hugging Face 博客与 Allen Institute（Ai2）",
+     "Nasdaq 投资者关系官网与英国 AISI 官网",
+     "MIT Mathematics 与 University of Waterloo 验证页面",
+     "密码学研究者联名公开信官网（cryptography-letter.ai）",
+     "英国政府官网（GOV.UK）与中华人民共和国教育部官网",
+     "EdSurge / Inside Higher Ed / The PIE News / ICEF Monitor / 中国教育报",
+     "ChatGPT Edu / Claude for Education / Gemini for Education / Duolingo / IELTS 搜索",
+     "X 官方账号搜索（site:x.com）",
+     "TechCrunch / The Verge / BleepingComputer / The Decoder / Notebookcheck / Tom's Hardware / TweakTown / TeslaNorth",
+     "Reuters（转载）/ Forbes / Fortune / South China Morning Post / The Guardian / CBS News / Seeking Alpha / The Indian Express / Mint / MLQ.ai",
+     "国内 AI 动态（DeepSeek / Qwen / Kimi / 智谱 / 豆包 / MiniMax / 百度飞桨搜索）",
+     "Techmeme / Hacker News",
+     "Artificial Analysis 排行榜与模型评测页"
+    ],
+    "candidates": 132
+   },
+   "watch": [
+    "美众议院规则委员会美东 12/14 重审 FY2027 NDAA 辩论规则，决定对华 AI 芯片严管条款能否在 1/3 届满前闯关；G20 迈阿密峰会本周开幕，加拿大总理卡尼拟力推国际 AI 安全合作",
+    "SpaceX 猎鹰 9 号 USSF-321 定于美西 12/13 16:11（北京时间 12/14 08:11）发射；Oracle 美东 12/14 盘后发季报；CBS《60 分钟》美东 12/13 晚播出 Anthropic CEO Dario Amodei 专访",
+    "独立版 Claude Design 12/14 关闭、独立版 Claude Science 桌面端 12/16 停服并入主站；Meta WhatsApp 12/14 起在欧美巴西土耳其以外封禁第三方 AI 智能体；Anthropic 12/21 开盘前正式纳入纳斯达克 100 指数"
+   ]
+  }
+ ],
+ "specials": [],
+ "models": []
+}

@@ -1,39 +1,37 @@
 {
- "date": "2026-12-13",
- "headline": "OpenAI营收失速，硬件延至明年",
- "updatedAt": "2026-12-13T01:59:23+08:00",
+ "date": "2026-12-14",
+ "headline": "OpenAI发AI数学证明，攻世纪难题",
+ "updatedAt": "2026-12-14T01:29:02+08:00",
  "count": 9,
  "lead": {
-  "cat": "model",
-  "title": "GPT-6.3 Astra：综合排名第 2",
-  "summary": "ChatGPT Plus 起（$20 / 月起）",
-  "model": "gpt-6-3-astra",
-  "date": "2026-12-12"
+  "cat": "research",
+  "title": "OpenAI发12篇AI论文，称证广义黎曼与abc",
+  "summary": "OpenAI发12篇AI数学论文，广义黎曼与abc猜想形式化证明通过机检。"
  },
  "items": [
   {
    "cat": "biz",
-   "title": "OpenAI 11月企业营收逊目标42%，大客户砍单6.2",
-   "tier": "lead"
-  },
-  {
-   "cat": "policy",
-   "title": "特朗普签NSPM-19，令美联邦机构用AI查补网安漏洞",
-   "tier": "must"
-  },
-  {
-   "cat": "china",
-   "title": "华为昇腾AI芯片年出货破百万，营收预计首破万亿",
-   "tier": "must"
-  },
-  {
-   "cat": "product",
-   "title": "OpenAI推迟Jony Ive合作AI硬件亮相至2027年",
+   "title": "Anthropic将入纳指100，CoreWeave遭剔除",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "美八大教育组织致信谷歌，反对K-12搜索强绑AI功能",
+   "title": "万斯G20促企向员工发股，赞IBM停办H-1B",
+   "tier": "must"
+  },
+  {
+   "cat": "biz",
+   "title": "谷歌据报暂停合作200亿美元AI数据商Mercor",
+   "tier": "must"
+  },
+  {
+   "cat": "model",
+   "title": "欧盟文件曝Grok 1.6T，用Cursor数据训练",
+   "tier": "brief"
+  },
+  {
+   "cat": "policy",
+   "title": "OpenAI与Anthropic前安全员推加州AI立法",
    "tier": "brief"
   }
  ]
