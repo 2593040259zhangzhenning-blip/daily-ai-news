@@ -1,37 +1,37 @@
 {
- "date": "2026-12-14",
- "headline": "OpenAI发AI数学证明，攻世纪难题",
- "updatedAt": "2026-12-14T01:29:02+08:00",
- "count": 9,
+ "date": "2026-12-15",
+ "headline": "谷歌发个人智能体，苹果扩Siri AI",
+ "updatedAt": "2026-12-15T02:58:43+08:00",
+ "count": 10,
  "lead": {
-  "cat": "research",
-  "title": "OpenAI发12篇AI论文，称证广义黎曼与abc",
-  "summary": "OpenAI发12篇AI数学论文，广义黎曼与abc猜想形式化证明通过机检。"
+  "cat": "product",
+  "title": "谷歌推免费个人Gemini智能体，升级Live",
+  "summary": "谷歌推免费个人Gemini智能体并升级Live，支持挂断后后台执行任务。"
  },
  "items": [
   {
-   "cat": "biz",
-   "title": "Anthropic将入纳指100，CoreWeave遭剔除",
+   "cat": "product",
+   "title": "苹果推27.3更新扩Siri AI，手表录音延期",
+   "tier": "must"
+  },
+  {
+   "cat": "china",
+   "title": "DeepSeek开源V4.1-Flash新版，增桌控",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "万斯G20促企向员工发股，赞IBM停办H-1B",
+   "title": "英监管发临时令，禁Meta在WhatsApp封AI对手",
    "tier": "must"
   },
   {
-   "cat": "biz",
-   "title": "谷歌据报暂停合作200亿美元AI数据商Mercor",
-   "tier": "must"
-  },
-  {
-   "cat": "model",
-   "title": "欧盟文件曝Grok 1.6T，用Cursor数据训练",
+   "cat": "policy",
+   "title": "AI网攻工具Artex半日攻破81台美政府服务器",
    "tier": "brief"
   },
   {
-   "cat": "policy",
-   "title": "OpenAI与Anthropic前安全员推加州AI立法",
+   "cat": "biz",
+   "title": "阿莫代伊登《60分钟》：否认有模型危险到不能发",
    "tier": "brief"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:32:33+00:00",
+ "generatedAt": "2026-12-14T19:03:23+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -544,6 +544,14 @@
    "headline": "OpenAI发AI数学证明，攻世纪难题",
    "updatedAt": "2026-12-14T01:29:02+08:00",
    "count": 9,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-15",
+   "headline": "谷歌发个人智能体，苹果扩Siri AI",
+   "updatedAt": "2026-12-15T02:58:43+08:00",
+   "count": 10,
    "specials": [],
    "models": []
   }

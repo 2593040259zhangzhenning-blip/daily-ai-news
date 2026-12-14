@@ -1,0 +1,300 @@
+{
+ "key": "2026-12-15-1morning",
+ "date": "2026-12-15",
+ "edition": "morning",
+ "createdAt": "2026-12-15T02:58:43+08:00",
+ "headline": "谷歌发个人智能体，苹果扩Siri AI",
+ "items": [
+  {
+   "cat": "product",
+   "title": "谷歌推免费个人Gemini智能体，升级Live",
+   "body": "谷歌于美东 12 月 14 日面向普通用户发布免费、主动式的全新个人版 Gemini 智能体，在 Gemini 应用新增 Agent 标签页提供单一连续对话线程，可推送晨报、提醒账单与日程冲突，并联动 Gmail、日历、云端硬盘及即将接入的 Android 信息代办事务。该智能体在谷歌云硬件隔离虚拟机中执行网页任务，支持借由密码管理器安全登录、在美加澳新致电商户询价预约，以及在美国用 Google Pay 盯价结账，首批在美、加、澳、韩跨全端上线（暂不含英国与欧洲经济区）。同日谷歌向全球逾 70 种语言免费推送 Gemini Live 迄今最大升级，允许用户在语音或共享相机屏幕交流时并行委派多步任务，且挂断通话后仍在后台继续完成。",
+   "score": 8,
+   "tier": "lead",
+   "summary": "谷歌推免费个人Gemini智能体并升级Live，支持挂断后后台执行任务。",
+   "sources": [
+    {
+     "name": "Google 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd1TE9wVi9pRBvK4tKedcILlEJnbryEdmlwiVQBE7PhXlSivwapRuknEdMIMsQo90DwyhgrPEi8utgG7VGc3JKu2_hyam2tCE0S2PAnewtMV8WuDiDa-_Md7hX_ZGMv5uddqkFrbSZj-El2tMK9tLemu_MZR1-GSO-kMdlUVtRuxw="
+    },
+    {
+     "name": "9to5Google",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaSV7ZKXNqlC0ejNGQOYBLSOL65vdErSgRSFsiWbcPl-E5BPSsjOlHJqLRIvJ2UwDhoTh-06d1FrXA7UPEemXjgIXIs5pqIq4fWgIA1hK1U4l2bBc103MualZfXkgpP4vP428z4vWwXoUu0xXRGdKsseiFfsKlnNMYGHE2CQ=="
+    },
+    {
+     "name": "Engadget",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbd5XmPFu7jJi652aw8k5hZBbWFo4F8siKwgWPpf3pbIKiAoC8EPkYQYf5x_2cBD_ISxgsM79ES37Zdws247cGzZ0_F50nzWCxtLDpZmJ8LaCV5rzlOyBkHMlDZ692fXVB4rne-AitpNjtML_KGSLIhz-huDLm2K0Bix136gVVNKxhCEqVzFIyJ1YC9ya7KA=="
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "苹果推27.3更新扩Siri AI，手表录音延期",
+   "body": "苹果于美东 12 月 14 日推送 iOS 27.3、iPadOS 27.3、macOS Golden Gate 27.3 与 watchOS 27.3 等全平台系统更新，大幅拓展 Siri AI 跨应用执行能力，可在日历、邮件、照片、Safari（支持读取整页非可见内容）及健康等九款以上苹果原生应用内完成复杂指令。Siri AI 此次新增繁体中文、挪威语、土耳其语与越南语并登陆 HomePod mini 2（欧盟的 iOS 与 watchOS 等暂未开放），同步改版的健康应用也引入了 Apple Intelligence 驱动的深度洞察与长寿评估。不过，原定随 watchOS 27.3 上线的 Apple Watch 音频智能功能 Siri Recap 与 Live Rewind 遭推迟至后续版本；此前新罕布什尔州司法部门已就其录音合规性启动审查，苹果称延期是为结合反馈继续打磨。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "Apple Newsroom",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLlljAaCObbVe43CujYBYYFe0vshXF7KiW6kE8CQb0XvhxD39i1ZYfVFDM0IvPbMxQmWM26oB_zT0sXGuEo-3FvAjqDSIMELdEBQ8zqvVDwGcINrur0vEs-_pVV6XZIErTj_Re2QOAZxMSKhG-8fHk-tFGe0U6FPafWdyvfKcXQPiyWVjuvEx0GZXH00k5Jklj_-2g4pKRmEQPDZ1Rq6VJIwLa8Jzh"
+    },
+    {
+     "name": "Apple Newsroom（健康应用更新）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdPNJWFm-ljozRySh-2GRjfZBoDQh_U7ZJegV8_xpuDKFt9Dlld__9wUCCE89YvL87Id7HHxcIdXUEOfUsi4JE2uNC9XQmSzPnh2qTRX2PMP0-3NR-CmIzhkWJwWEBhjJYYfJjMTGNK3-srqezPT3WOTdg8Dd98sovMeIXlXI3BgwPpOMpkJBPwpnAkjaf"
+    },
+    {
+     "name": "9to5Mac",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyarelGKEcoNGxKNgFxVsm4vaBauka7XYPrCRpj6ri6uUIWXDr3hvbyUvDl2d3kz5PD6zDrNg0lQ24cPcHjlbtDTd6FFPIhbh_xV4ql4C6TmkrDhwweHYEEAc8ibPknn5gnKXZPL1j69GqV7u-Oij6ThUa-g8NHPo3XCPYYGfUCRSfo-JZ6h2w20vXmTf7ZS4="
+    },
+    {
+     "name": "MacRumors",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSHiQIQvxoDPo5uc4DYgIVLRQ6OWDudC0LVth-TuogAqZ2jQp08RHR_SB8xH0CajXUSLBdBQgiYl9vL2sIgngDPlURmNG2uCFJbqu_JX-aHuUtBnNHJJ6qqERz48fAjvBx0YdfzPIjTC6Mp-VbnqBSE2sksMvmFQ=="
+    }
+   ]
+  },
+  {
+   "cat": "china",
+   "title": "DeepSeek开源V4.1-Flash新版，增桌控",
+   "body": "DeepSeek 于 12 月 14 日发布并依 MIT 协议开源升级版多模态混合专家模型 DeepSeek-V4.1-Flash-1214，已在网页端、App、API（维持原价）及 Hugging Face 同步开放。新版本沿用 5520 亿主干参数加 1960 亿 Engram 记忆与百万上下文架构（预填充激活 80 亿、解码激活 160 亿），重点新增跨 macOS 与 Windows 的原生桌面操控（Computer Use）和并行工具调用以大幅缩短任务耗时，OSWorld V2.1 离线得分由 74.9 升至 83.3。在代理与科研基准中，其 Terminal-Bench 4.1 由 39.2 跃升至 61.1，SWE-sweep 达 13.1 并在官方表中超过 GPT-6.2 Sol 与 Claude Opus 5.5；DeepSeek 同时披露正借该模型推进递归自我改进，并内置评估华为昇腾 950DT 复杂算子编写能力的内部基准。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "DeepSeek 官方发布页",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN2ShM_AKyl8XTpHaj8UbTxeWQvyY1ngWhbnxaUU2PqcCIH0LQ5U_zARgqdzmVzirSseN5d5mJOFFvWTZ-yqsJTz-ZwYTqATw9LRMAyt8bxbGKk0KFhhBHKZgACMhYkoICIgA="
+    },
+    {
+     "name": "Hugging Face（DeepSeek-V4.1-Flash-1214）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRTY6eydafSb3oN1sb2cJkARusZ-GNm35y6FeJ7GCrtZSYbcgOgZ5fu5-D4qavO5D308Ind7AZdoiS29N1oSXTHY5OEaSxee-ilfd2BA_EupT-Il-S71t8NyTJVdWhhgMSE4ULNrEUPlYpgYJ06ADk"
+    },
+    {
+     "name": "VentureBeat",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6MKQSp6XyFrOSX6ItxnWt7_1d9LOxSDpAI0d42XU6GKzXZRgmHWapBxOXd5Qvh5cngtBjEY8TKmNJ425XAxWal3Zj6K-OjVvlx_rBDZUyNjXtHg5HjJMcdzW8JSHtOl4sDt9lLjaHfkGgJSf7IGH-CsTxnQVhEbAZ-pI8GHW-M07wpbwXYF-IvGM2zxS0Wm1UrG5c_sAJlkKelcYMmr4dpqd35lG18xOn5nw4Z-azkEjut6rqI4Exah0Q"
+    },
+    {
+     "name": "Cloudflare Docs",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9MGR6b3rH-d8htzvdqtw75oFzgKlJ_D-tONx06EA_DTsLTpDYzpOPML1XJUl45eVZMk1OZOuxh9uOqZSDS4TNGM9zaQQmEt-BZdWyBkBMLo8YpzQiINNCrUIpaPqAWBTQUe8ETB3gRVfRuAFRG2JFoM6g6_IiKi2xP5rVxWLpp0tkEuuWvdrjYI_9PBUMpWtvhiBGKA=="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "英监管发临时令，禁Meta在WhatsApp封AI对手",
+   "body": "在 Meta 原定于 12 月 14 日起在全球多地封禁 WhatsApp 第三方 AI 智能体之际，英国竞争与市场管理局（CMA）当日紧急下达临时措施令，要求 Meta 在反垄断调查期间按原有条款继续允许竞品 AI 智能体接入 WhatsApp。CMA 已于 12 月 9 日立案调查 Meta 是否涉嫌滥用市场支配地位，担忧其在 WhatsApp 醒目推广自家 Muse 智能体的同时驱逐外部对手，会在 AI 智能体普及关键期扼杀竞争并削减英国消费者选择。此前欧盟委员会已于今年 6 月下达类似临时令，Sensor Tower 数据显示 Meta Muse 于 12 月 7 日登陆欧盟后已登顶全部 27 个欧盟成员国 iPhone 免费榜。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "英国竞争与市场管理局（GOV.UK）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_vcYdlXjiL5aQwgPa06ATdjfB_MtbHDNJcASEayhTukGbD1rU5o2TUT1-GTAa_ClJQ9YdcKnR8cA_mRZF19g6uVF86cvqn_OOrjnb55hE6PR5SWUNM7xzQNYdtEQAAUCIJy0ha81IyiC6RLBeAuEa4hsbaIC5mD91Od3gZ_f2k6_sXAwWYxMWq280jFodV1Fd9nlH"
+    },
+    {
+     "name": "Dataconomy",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-LKNk1VT6C3Uu5F1zqs6gn2ZDgIyW0zwRRkseMBB29K-YV8IWtiwLmEJzi-a6v2OBKTM9BWD9_ldozivLvXZ7VVxrOj_xLpjjOh-oHIrF5G7XXOWA93haa29L_uwvNQbgjkHOcc0HIVNJqJdhr3UuanpyTnAZErVV0GSlY2aJLzr5d-yw9gsbn-v0HjoWXlfm"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "AI网攻工具Artex半日攻破81台美政府服务器",
+   "body": "据 TechCrunch 与 SecurityWeek 12 月 14 日援引安全机构 InfraWatch、SOCRadar 及路透社数据核查报道，攻击者利用开源自主 AI 渗透框架 Artex 大规模利用微软 ASP.NET 高危漏洞 NemesIIS（CVE-2026-142748，12 月 8 日发布补丁）。该 AI 智能体在 12 月 9 日至 10 日不足 13 小时内并行执行至少 928 项任务，在分属 65 家美国政府机构（含 7 个联邦机构、3 所法院、10 个州部门与 45 个市级政府）的 81 台服务器上植入后门，并对其中 31 台获取系统级控制权；路透社核查显示受波及域名包括 NASA、国家公园管理局与能源部，美国专利局亦证实遭有限入侵。研究人员因攻击者将 Artex 控制端暴露于公网而发现线索并称其中留有中文笔记，微软安全博客则警告若会话密钥已被窃取，单靠打补丁无法彻底清除隐患。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPd2URHPz5NheQ14sfphytJqoM8bjkb7HW6NcYMiTDkwRhjezj950axO3aJX0QSCLctP5MwwEoR7XA12A5mGSfdo04vOxruuWTETiCWaP3lfnqlupLu7aHBysFVycm5Os7fu964128AND0qQZJzVwvZpUCIyRiSYctI5x5yINqwf_y2ZSx77c8uN652GWo1McSajV_XME7zfI3Gg=="
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU-r3tWyrvgVS8HwALbULszlLZKy3P6x9iwhYzb1oS0Bwe1ZBKMVHWbEdl1Hg2zRmXoADpGn49k7WcIyZlh4kzhudSf4Jo7UuEo4WjhJYI_qRPf7mAH4vrEryWDsbowl8sNBGCRZmKGW4NtzpN_q0LJBcqFWZGO3walJlx9OjDcH0520LDl8cn56JUSJNnrbTLf4TtUQ2L"
+    },
+    {
+     "name": "Microsoft Security Blog",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMByhX4koNkn92lh8YfjL5Ih_p5gqGMpJZ-MT5qCOjfP3KWBI3cYJI2rGiUniBE26PDkQcj7W823vWXVT_p8YSOO4wqJKw4u-h8j5ZYbJ2PDKU65r8RCDiu_fb6q_01YNhoTKzeD0DihAp84rKfMwxIAcEkp3eu2vGdt4dXu_0L1WE2y1qE7dVy--4t94ueVddsZoPZf29JzhsblVGZEcUuINX_8rKB5a7sLtUG10lep2a0cL6SsNm3LwXuNRbtg=="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "阿莫代伊登《60分钟》：否认有模型危险到不能发",
+   "body": "CBS《60 分钟》于美东 12 月 13 日晚播出对 Anthropic CEO Dario Amodei 的专访，节目系 12 月 9 日录制，恰好在公司发布 Model 7 风险升级报告前一天。面对公司是否已造出过于危险或不可预测而不能发布的模型之问，Amodei 明确作答“没有”，并称 AI 十年内致人类灭绝的概率远低于内部研究员曾估测的一成，但也透露半年前 AI 已将研发下代模型的速度提高 20% 至 30%，且公司确曾讨论极端风险下暂停研发的预案。访谈中他还介绍 Anthropic 正由 50 至 100 人团队借助 Claude 扫描基因组探索罕见病与穹窿蛋白疗法；另据 BNN 彭博援引美联社消息，Anthropic 上市后首个锁定期将于 12 月 15 日解禁，涉及最多 3.03 亿股早期投资者股份。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "CBS News（60 Minutes 实录）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTeDc6P8j3k7YVxVwFVI5lmiLhFHeGbZhrtsOOmILw8qgZ0jJ2aU68qeREVERTEaLxRF6Tt26OcFvdJPNd7xl1h1QKkvlbLU-uYgu2LyZvC6Thfmyev84zx-t2MYazhDHEua3NqTDePFLudpJs1uceNYfc-ey5W5Q51LkrD6xwGax0B_tPdpMj_TzFFqTL5nCKmEnIMnQjDFZhsXymspTWZQ=="
+    },
+    {
+     "name": "Forbes",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGODna4f5GIiluDgAv68RyeGqgBEKUjeJ0exLVFEnTTnsXhbuwfV9ePKAR2BefTlL5dj0l_GI7rdwSOP-aZVPQQvR_7VcFSffovPW-z_7ETTzFiyV0lP2tkdht5L6mqOZYtQkRWomeuqsaZ6Gyl3d1t9aQ-VQ8jbGMZMeCutmt1eOQIVBXbnoNaXkAKXs-LOou0zHkA2ttxKNH4XOsXD5zs8iUdbcH8zTRx4v8eQb8EoPMIww=="
+    },
+    {
+     "name": "CBS News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExu8TkI5ZL4tkondBbvEiOhQx1C8AQxrKp3Y0s08up8nhFiV_5AUN12UvFsl7TSpOjZELFBczC5Ibf64wcztvY4w83kWKstnl1knfskDTA0lzL3V6bqun9OF3YzdR8OgxWfqEmfez06bu9rbHZ2_aYQRx5iFjswCjp3UQdThSROa4PsyyL4mYypBf439CQslbIl0Zoj2GDOqG8k1jIjubv7iLDWVV-"
+    },
+    {
+     "name": "BNN Bloomberg（引述 AP）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiWeKQwmYoPvpPf2ZHl9WLlSBWtYY9udUHzWW5DPuGAcTqNu2VDT5TUsRoYS5PIL1OYrhU_7kj8-qkF83g6KH7nsBO-U4Aj9mRk-tlc50lZbC2khgiPx3903TEEXGnsbvUCxoNy4tE8dVc7HjkCPyqIeZYxuXzKA3Ja-FjsPxhPqoDny8nE9ogEftVMYvC8GSrZ2p545GvbQN1zjLg1XSm-SkeNi1-"
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "法院文件曝Meta拆书扫描计划，拟购2000万册",
+   "body": "据 Politico 12 月 14 日报道及 404 Media 公布的新解封联邦法院文件，Meta 在去年 6 月 Bartz 诉 Anthropic 案裁决警示盗版书库违法但暗示购书扫描或属合理使用后，启动代号 Project Vellum 的实体书批量数字化计划。内部演示显示，Meta 曾计划数月内收购、切掉书脊并扫描多达 2000 万册纸质书（优先瞄准理工科教材与教育读物），讨论斥资 2000 万至 8000 万美元在一两周内购入 100 万册并在得州设扫描中心，员工笔记更称其采购“已开始影响全球扫描仪供应”。诉状披露扫描文本已用于训练 Muse Spark 与 Muse Glimmer 模型；Meta 强调合理使用是关键法律框架，原告作家则指未经授权批量毁书复制仍属侵权。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "404 Media",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR5OyStxBpK5UJoA7hb5uBYsO2Pe2c2azLm8ckK_-VvqsZ5GZ2bkDtGDdJcE9xeg59_mRnxlVfvgmkyV_1YJQOyjXoVytdsB2S5X-zQurSRAqNElzZgw-10u87pwruc2VF59JmnzG-zD6p9cSP19iphzW0Ln3WKEW2JEAG8VACm0ISApyGdzxJvY1FxheeaUaIpkJYGnDI_g=="
+    },
+    {
+     "name": "Mashable（引述 Politico）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESZg1daR-rkDk-Q9OC4ZVhzl5GqTXphcRw70R5dYg0ENy0ogqh-Syip2v67YaB476GBOr5UdWgqXOcP5q9qHQ9IWMaUC-lmPW0XA_egrV0Czzh7_bXqbd18VbqhWBR44-0c10HElrtzGNvxKW7YiE_tWMGL4ZQEXeRZ8ncDsg4DbbwuNb7p31lY0Xgwk336g7RFfXfBGHCz7Dtv903TD9fbPU6PNBK_A=="
+    },
+    {
+     "name": "Anadolu Agency",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy_D37bqfP9jItd37DnpwdRhtPngo9Knu9faQ8l5QoNBHvPkJxQK43RtFauojG4WHJKDQlXyD0quE0WW76cxyhMlE2I9SW63_HqQdEDI20DafS9mhLG63eGxkvJxJ1motLNJpWEJBCArFLWFcjjGVlOEpB42gVxzuCirLtKfpuIAzddXYeU6-xMPNIjMzMAU0VjPHBl2cjvPIzCMYmZN-KAw=="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "Nscale据报求英伟达担保，救450亿美元机房",
+   "body": "据《纽约时报》12 月 14 日报道并获 Seeking Alpha 与 MLQ.ai 转述，英国 AI 算力新云厂商 Nscale 正与英伟达商讨残值财务担保，以助其获取贷款、重启西弗吉尼亚州停工的 460 兆瓦 Monarch 算力园区。该园区对应 Nscale 今年 8 月与 Anthropic 签署的约 450 亿美元六年算力合同，因项目融资受阻已于 12 月 9 日放缓施工，《金融时报》上周还称其一度考虑出售该园区。英伟达此前已向 Nscale 投资逾 20 亿美元，且其最新季报披露的各类担保最高敞口已达 1180 亿美元（含 OpenAI 俄亥俄园区的 1050 亿美元），凸显 AI 基建新云面临的融资压力。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Seeking Alpha（引述 NYT）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJU-UsCwlKjdECCAAY8Ze4SDDBEQvi6f1qpYKLnEPG5FN8POnxfE31zZMiL9pQv04TXXY3hmQbL-0KcqT0aiAty5I8TPGB0d1Ppjd7KOrWk-ULBKc4rmVHZOy5b71ZZKuYiixV8T3Wu9hyefGgoqu3B86EYmHdqarNMWce3GVHLHbH7IoTyPTn_ao57x27Q4qc8-VNp7LAa41yOdCO7YO46w3ux823DEY="
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJwYhW8DOlN52EtsqvLEpBLsuQQaac31YxvbDBXTP0VtrkC83j93MmQNalu439lrFFM5QLmtTHjYXOeHLVvp63MzNSQL6UA5wHqmuaFLEa01fGune3-GD341hXIGvEUQvmBGcQRHiAS6SGg32M_2O6yQFUTd7fA1ubOPdiaWPPq1ePr5fuZW6ZvCDamXiEgAhHblpTy3M="
+    },
+    {
+     "name": "TipRanks",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi2qd6X2SQf8J7G5JjaIZenik1Y9HEKrvHdkaOfNpeUDaWLNc7cQ8qi7IZBTVxrq8Djnvn8MumhZQstRFym-OGSowasSZNYGIraY-bcjwBFJyjrDb9q3JK1ZJNH8Ez0n7rzmbrQ4VStkGEO_Ofa4Pf5Unh8dzP9jaeuGPN0etzEPDfISybg4g="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "联合国小组列AI对儿童十大风险，美40州年立181法",
+   "body": "据《纽约时报》12 月 13 日报道并获 Quartz 转述，联合国委托的独立国际 AI 科学小组发布报告，列出人工智能对儿童构成的十大风险领域，涵盖隐私侵害、性剥削、强迫性使用及对 AI 伴侣的情感社交依赖，以指导未成年人 AI 安全立法。报告指 AI 已嵌入教育科技、玩具、游戏与医疗却如黑箱运行，可能冲击儿童受教育权与安全，并援引数据称欧洲与拉美约七成 9 至 16 岁儿童用过生成式 AI，美国 64% 青少年使用聊天机器人且逾半用于作业。另据《金融时报》12 月 14 日统计，尽管遭遇白宫施压与科技巨头游说，美国 40 个州议会今年仍逆势通过 181 项 AI 法规，聚焦聊天机器人披露、前沿模型透明与青少年保护。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Quartz（引述 NYT）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJrHxrGapg1SoqAB0FpiogyfyvsZlRlG7Jm64i0b70NG__NHkToiTYbb6ddx21RMFuHz2sgRFNsCzmxjEH4DEI-DfSmMcNnQueyMC4LUNxwf-dyf1UfT17YhuaYiUYe1ADC379AuWNrW5pEi_ObC_JJHPzo44Q1PpLNbY="
+    },
+    {
+     "name": "联合国官网（UN）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcjA-x0GLJ-Sak6bMdl-ioOfLBbZLQKVgqNWjb2vwcl1WbXZPmgdKZLpVk_dAJKXddigrr4fEfPegSK5lp4clmkX2Y1LthYI3SiVq-Pc-tC9ij9PXrVVLnRiGD13QnPXcAQxTLjowjv_lOx-82vy1JTcGetdMXJ3YJNB1YpkNAlkgqh2ZEcde9RntWxVxTucVJBVOy_z8ICQiW74clg0fjkMqpfY3PfZcjDidzEp-XRcItbuCPCmHqfWDxZmOOeUbWIgtsto_OpkjFber5w5xohRj2DC1i_m42yyhI6mB9NyKteF5j1GoCKgNPA9lrB0eRPam3UFWsOwYIVgCCmyze-0N8-KCc_xdzrV9j8CyZR01N6YT77tlPmue_KrtBpBoor60yhasEbrlOOTPbGlKcApyKqIV-"
+    },
+    {
+     "name": "Dealroom News（引述 Financial Times）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6tpsEqKTU4RVn-UmM2qyADMy07D7pUsvh1u9_m_LRK0W38Xv1HJPe023Lf4Fri7JUJDvpfblxXgJWw_QGeTHmUDZS0zP48AezuFekHvAf1qRbPZgC_FPi8yy_S6OxHCshyQ2znfki6FAJafkhd55ciy81wlSdmzTYW0hFxo00rJ72IPL9gLrVUwTYmAFBYEYKzYAGeaY="
+    }
+   ]
+  },
+  {
+   "cat": "china",
+   "title": "豆包手机助手下线系统级GUI智能体，涉两款努比亚",
+   "body": "豆包手机助手团队于 12 月 14 日发布公告，宣布因功能调整自当晚 22 时起正式下线系统级智能体服务（含图形界面 GUI 智能体与读屏模拟点击等功能），波及努比亚 M153 与努比亚 NaviX Ultra 两款被称为一、二代豆包手机的机型，机内豆包 App 与语音助手仍可照常使用。据《解放日报》与第一财经报道，自去年底初代机型面世以来，其通过系统权限跨应用代操作的核心卖点屡遭主流 App 抵制，二代推出的屏幕自动化声明协议拒绝清单已扩至 175 款应用，微信、支付宝、淘宝与美团等均明确拒绝。努比亚客服已为两代购机用户提供随身 Wi-Fi、平板电脑或豆包会员等补偿方案，凸显国内终端级 GUI 智能体在应用生态与安全框架下仍难破局。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "解放日报（上观新闻）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEr1dZWLY9pT4CLoGnQ-gvJNFeqUQK2z-ExOLtfPRLu_Qp3gZbC5ehYlMkBbBZV2h4OJx1qXqrjEL6aT-7i6C-A-sZAzx-M4wlywK9V8YZTkLnZTiEfF0OupFqKXfhlTAaXs2DpQIL"
+    },
+    {
+     "name": "36氪（引述第一财经）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeTZEf7T43JS5HdzSq2ZSzxZNZqcRpMpwqZoXc59ODITIwyO5GGUB61xdQYxUrJu3pLdbbgJExUq4uvMJY0PtEP04-f6uhBwX7yiHunOrQMIXjzHjpptUUzY0fvVDJIANplJRDO73F"
+    }
+   ]
+  }
+ ],
+ "scan": {
+  "checked": [
+   "OpenAI 官网、OpenAI Help Center 与 ChatGPT Learn 更新日志",
+   "OpenAI API 更新日志与 Codex CLI 发布记录",
+   "Anthropic 官网新闻室、Anthropic Institute 与 Claude 状态页",
+   "Claude 官方更新日志与 Claude Code 更新日志",
+   "Google 官方博客、Google DeepMind 与 Google Developers 博客",
+   "Meta Newsroom 与 AI at Meta 搜索",
+   "英伟达新闻室与博客搜索",
+   "Apple Newsroom 与 MacRumors / 9to5Mac",
+   "SpaceX 官网发射日程与 Spaceflight Now / Space.com",
+   "Mistral 状态页与 Hugging Face 博客 / DeepSeek 官方发布页",
+   "英国政府官网（GOV.UK CMA 与移民签证页）、联合国官网与美国众议院规则委员会",
+   "中华人民共和国教育部官网与中国教育报",
+   "EdSurge / Inside Higher Ed / The PIE News / ICEF Monitor / Duolingo / IELTS / ChatGPT Edu 搜索",
+   "X 官方账号搜索（site:x.com）",
+   "TechCrunch / The Verge / Ars Technica / Wired / 9to5Google / Engadget / VentureBeat / SecurityWeek / 404 Media / Mashable",
+   "CBS News / Forbes / Reuters（转述）/ Bloomberg（转述）/ Financial Times（转述）/ NYT（转述）/ Politico（转述）/ Seeking Alpha / Quartz / MLQ.ai / Dataconomy",
+   "Microsoft Security Blog 与 Cloudflare Docs",
+   "国内 AI 动态（DeepSeek / Qwen / Kimi / 智谱 / 豆包 / MiniMax / 解放日报 / 36氪搜索）",
+   "Techmeme / Hacker News",
+   "Artificial Analysis 排行榜与模型评测页"
+  ],
+  "candidates": 138
+ },
+ "watch": [
+  "美众议院规则委员会美东 12/14 16:00 重审 FY2027 NDAA 辩论规则，决定涉华 AI 芯片严管条款动向；迈阿密 G20 峰会 12/14–15 举行，AI 治理与贸易博弈受关注",
+  "Oracle 美东 12/14 盘后发布 2027 财年 Q2 财报，市场紧盯 6640 亿美元 AI 云订单转化与现金流；Anthropic 12/15 迎上市后首个锁定期解禁（最多 3.03 亿股），12/21 纳入纳指 100",
+  "独立版 Claude Science 桌面端 12/16 停服并入主站，Claude Duet 12/17 向 Team 版默认启用；DeepSeek-V4.1-Flash-1214 待 Artificial Analysis 正式出分"
+ ],
+ "updates": [
+  {
+   "product": "ChatGPT",
+   "text": "合并Chat与Work标签页，支持自动切换高推理与云端文件浏览，ChatGPT与Codex改共享单一额度。",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "name": "OpenAI Help Center",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjUUJsNMuKZipU-Vz0FRWYhPe8hgg-dFe91zvwrBFLMgZplASZnTqitm_S_WKpjeTczdrmtnelDpNM4w2pq0BJmX35A8I9Gy4ifyjvPUHx8jh_ZgMzv_4409lIwYiGXHKnU_3CatRVMj1G1KcKYAL2BnrAsx5-"
+    }
+   ]
+  },
+  {
+   "product": "Claude",
+   "text": "移动App（Pro/Max/Ultra）开启测试：可直接在对话中让Claude生成个人桌面小组件并后台更新。",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "name": "Claude 官方更新日志",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoFmypVUIuLP3bvv7r-ZiVEeCX80GpzncbZxskygK3hz7OyM8x-Mv81IgSSJRv5G8nkhp0CG11gyZWvxvuliy9phu65zirV-KGSCDi0bbSFBtmPU9Pxp3flRpavbau8yW9X737U-2CygPZAhsmHbVyzoY="
+    }
+   ]
+  },
+  {
+   "product": "Claude",
+   "text": "企业版公测Auto模型路由，按首条消息自动匹配Haiku、Sonnet或Opus 5.5与推理强度。",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "name": "Claude 官方更新日志",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUnOTugPXPceMt1svPz1BidehH9cM7WmVkpf2HuLxiW7tnZ0Sc0jioHA7fOfYJTs_M3BdOrkHTXGBJ0ddmDXz05eS3CXKMyOz8lR5gD8jbnO1lFxIA1JEs0SsjTpQiq3zCENgkyzZrzvc="
+    }
+   ]
+  },
+  {
+   "product": "Claude Code",
+   "text": "VS Code插件可直接读取集成终端近期命令输出与已开标签页，排查构建报错无需手动复制。",
+   "date": "2026-12-13",
+   "sources": [
+    {
+     "name": "Claude 官方更新日志",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgkXAj-2vRPo0bqzxa7F8ka3SIuc2WDUuDiQSZR-8frdrdG7z_Su4EZEh_ju6469I-f3cfGcR6AZRIhNV-KXS3uxgQfOsV6ernJseh7Wiz-Pc0YQiiPp_kVuBJRzVZXKKSFZwahgH9jTwc3zgOwXQDY-4="
+    }
+   ]
+  }
+ ]
+}
