@@ -1,0 +1,275 @@
+{
+ "key": "2026-12-16-1morning",
+ "date": "2026-12-16",
+ "edition": "morning",
+ "createdAt": "2026-12-16T00:15:45+08:00",
+ "headline": "OpenAI发Skydive，苹果AI入华",
+ "items": [
+  {
+   "cat": "product",
+   "title": "OpenAI发Skydive，语音实时控Mac提速逾十倍",
+   "body": "OpenAI 于美东 12 月 14 日在 ChatGPT macOS 桌面端推出实时桌面操控功能 Skydive，默认由 GPT-6.1 Terra 驱动，用户可通过语音或文字指挥其跨应用点击、输入与操作，并支持在屏幕叠加涂鸦标注指导软件用法。与此前逐帧截屏模式不同，Skydive 改为向模型传输实时桌面视频流，不仅能在用户尚未说完指令时率先响应，单步点击响应速度更较旧版提升 17 倍，OSWorld 2.1 基准单任务平均耗时由约 11 分钟缩至约 2 分钟。该功能正面向欧洲经济区、英国及瑞士以外的 ChatGPT Pro 用户及全球 Business Premium 用户推送，计入现有 ChatGPT 与 Codex 共享额度；OpenAI 称不存储屏幕视频与麦克风音频，Windows 版即将推出。",
+   "score": 8,
+   "tier": "lead",
+   "summary": "OpenAI发布Skydive，借实时桌面视频流实现语音高速操控Mac。",
+   "sources": [
+    {
+     "name": "OpenAI 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwG59za195a8yOXVVE9SNctHy9qtyXydR0YjJqKsUfwUQEqcTwaFPwfyNzcsLKWxL9RbVyExevUp5VeRh0gxL0pfdxSdKCT8_Y3sVlKZ_3O9iKEoJ_VNB-EXLFow=="
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBVkHpZg8twXrsJnn_5gkEYcXI6z0KRA2Hn91isvxaQPEn-dLbrx6TlfaRJToyFy54ibWfOfS7awDSjCUKPS-oZp2g_KUqovPKY00huYo2e93HzrguEnBd9u-sUiI1VvabZ-P_wEIBWOxj6fzbK4_D1uh7_1xnJe5DSx0g-Xkln83TfrrS3HMLOWeodNKhi7l-zy085nUg"
+    },
+    {
+     "name": "9to5Mac",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxFl1bWg3L9mANCMuNab2R-XWXZOi7NEycE5eVeFCG5wk_y28Zl_wKd7qysT4BX51taZmNeXdcG79549DoUZsNj_rCm8XG5urhtFOChRhOGtRHq2OIOJYNkKIqxHlREv_kZawOQrr46IWrjff_44CZfbt7wrIpqwdghH-27dXOjmDeLB2AWcW2XPgx2Fc2yLPTjtICd2nrnyGpDde3xEdx"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG0KZr-1AVL08Q9QuU33ps1dhZvxs1mvchtUR297_focJubC4AX0EVaF1CmjWsI1SjHen_icL0IE3tHxcgeuj3TMCnjmmji3_qtqoLTbGZM_wtr4jcA5xDblmTNX94cdimC8zNtTN72NXjpTLePqSHuEEM_81UoIogj9v7xX_nsAOLy3ikWQfAwYAaBGlKl33wuuvZXA=="
+    }
+   ]
+  },
+  {
+   "cat": "china",
+   "title": "Apple智能正式登陆中国大陆，集成阿里千问",
+   "body": "苹果于北京时间 12 月 15 日随 iOS 27.3、iPadOS 27.3 及 macOS Golden Gate 27.3 更新，正式面向中国大陆用户上线首批 Apple 智能（Apple Intelligence）核心功能，涵盖实时翻译、写作工具、视觉智能、照片消除工具、智绘表情及邮件与通话摘要等。经与阿里巴巴合作并通过监管审批，中国用户可直接在 Siri、写作工具及视觉智能中调用阿里千问（Qwen）模型进行文本生成、图像理解与文档问答，支持通过千问账号或 Apple 账号登录。首批支持设备包括 iPhone 15 Pro 及后续机型、A17 Pro 版 iPad mini 及 M 系列 iPad 与 Mac，但苹果明确表示此次更新暂不包含今年 WWDC 发布的新一代 Siri AI 等功能。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "Apple Newsroom（中国大陆）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET2gcxFwYWTV7j2JW7nInC_s5Lkl0mHW2LvlcKoqHnaCDLWgMWVNT2xLnz5n_lpdINtCgqk6fuBETcd8RvT-24IXMgGoZokrxV1yVN_yIGzonBcA-q1BWfCxytE4MnBqaoz9_ndanP79eltniYYBiau3Ok94tgpekboB5obxrHt7ftUVnZAW7jHGmJ_NNdpzkmP4uicKlj6SMmxhc=="
+    },
+    {
+     "name": "MacRumors",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD7dS5L2P2yUubv0qGE9jLiK_imgyhrYd3aodSTqdGP-r01lPsWiDrJYpdB7W5ouD4K4kHemTP9W8qXOWdvoVN6vjRplQ11ppXDyfLm74Zp2wG5_Tjp0H7omAmUrMOql66ZJCp_wvCDgiam2h5ZzNmhVzwfJG2d3RtVR83Ct-3"
+    },
+    {
+     "name": "TechNode",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQIaaWZYQnfLcvqVlOJVc8AiBxOt1z4cqSg-ZPy-sPiwFWO7R-01TfKoNBOoAcQuHd0Wb-_MocTrJLQp1huDAtVlAreD7haVmiPslxGh9XZR_yV25p1fA0DJa_DnX3za8k1F4L3rS0eyCQRJFKCQz8mLLmQBYaXwo58ie2liY6L638xft2xB-Cw7-EegHkpU4l69Vwr5wqurA=="
+    },
+    {
+     "name": "36氪",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHZm0ct1xnAOVlmg5ASfKVJyHNWcNfzd7HJEfXLIYkzXSMh0a8Yo9siL5AitlooEKifXf4KEilhZfcf2KehX909AUql9SzdfpMC_HFbE5vI5aqEgnDUphPUog7JwoVBA=="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "美生效量子与芯片全球管制，众院推进涉华芯片法案",
+   "body": "美国商务部工业与安全局（BIS）于美东 12 月 15 日正式生效暂行最终规则，增设四项并修订四项出口管制分类编码，对四大前沿量子与半导体技术实施全球许可管控，包括用于先进 AI 芯片的背面供电（BSPD）软件与技术、低温芯片设计软件（Cryo-ECAD）、4.5K 下制冷量达 1500 瓦的大型氦制冷系统及超稳光学谐振腔。此前一晚，美国众议院规则委员会以 8 比 3 的党派划线票数通过 1.15 万亿美元 FY2027 国防授权法案（NDAA）辩论规则，将其送交 12 月 15 日全院表决。法案保留了严控对华 AI 芯片与盟国光刻设备维护的 AI Overwatch、MATCH 及 Chip Security 条款，消息拖累 ASML、泛林与科磊等芯片设备股周一普跌 3% 至 5%。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "美国联邦公报（BIS 暂行最终规则）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHEIqgdExX5JyDec_dmOVGM1d8uQMSvY9mHAmSSbZrRrUwLXnbtqrwpoQVyNVKTW9A5fVxQjHXH-MfOzkVf0g6Z7dMWMeJ2RckyL27thWiECyNL4mvOEnWXQ01gzBQOdb_tojDVh4kXYfD193WkRi1cYHKXqkxCLfwdzmQHZDUZcYm_bXUXG6xkJEvixun4K2_QPYEMG-1RRlS84g6j56pNs_8UvEbQoYZ24mmgfTTlhgSexr7Olr3epG3AkTxxCVP2LIWkrifkE6fnQ=="
+    },
+    {
+     "name": "CyberScoop",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQid4leBKtMCPWz-oJK3VRLM867e8GqHmYlLjcqDwjHrnwgMjp71bhmJ2rBgaEXaxrDhNakNo0LVwACXg9urZiH7b-PsR5G_tEnJkVEHYj7UudOj-S4hDGgSYhSfM6fNzPBYBDln3qv8Nz8nlSty3QEaV4dBcpa2wO8XlBPDGaDJ1P3TmBeh9I_El4EvKxDXhV"
+    },
+    {
+     "name": "24/7 Wall St.",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEruxWKEOl85o7LPkjiR_4765_zm-IAQi59xeH7uDxKwlRs1_mnRRo8Npo7LtXIeD1QHa3MXZkCY9gd0J1LGnonI7JNy5g6i8Ok3IQSe4ofPZKjHFgHGfvtdPkp28PDLlY86AAOR3_uYw8o8WjuxlXKvQuAHwqzuCN4ugLxOCFxOqvugvezv6NarDopvMumeyh-CW8cVpcuuUcV4HUtOp7OL6Ta8tH6_KwLSRaIGX5AayxiRcGxLQWuD5Y=="
+    }
+   ]
+  },
+  {
+   "cat": "research",
+   "title": "Anthropic与谷歌发报告：美CS招生降两成",
+   "body": "Anthropic 于 12 月 15 日发布经济指数报告《Undercurrents》并改为按月披露数据，指出 2025 年以来美 IT 与金融等高 AI 暴露度行业的劳动生产率年增速比其他行业高出 6 个百分点，失业率与薪资差距暂未见明显变化，但美国四年制高校计算机相关专业招生人数已较 2024 年峰值下滑近 20%。同日 Anthropic 另一份报告披露，其内部同步运行的 AI 智能体达约 4.3 万个，远超约 5300 名员工规模，且耗时一周以上的开放式任务占比由 3 月的 4% 跃升至 10 月的约 70%。谷歌同日亦发布涵盖 151 国 6000 万次对话的 ATLAS 2.0 及联合 MIT FutureTech 的科研 AI 报告，显示九成日常对话属非工作用途，而在 1600 余名受访科学家中，半数须耗费超四分之一省下时间核验 AI 输出，36% 称物理实验与验证已成新瓶颈。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "Anthropic 官方报告（Undercurrents）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2iOWVOwkXo4CjjvtqO_DB07pyrGfGCvkhUHTRfK9goXetvsltdIZeJujny0LPNx0nagDE034CvGf7rrr3dQCG8VvpATANBKL9Sf1EeZukXghMXsnl2xYNFAmi4yQRcWIH9TMFu-gCia0V94LEA15iArIYgovMcNy-o14=="
+    },
+    {
+     "name": "Anthropic 官方报告（Scaling Agents）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1Xyx-zwptImxZx-l-v1S2oAdbAmNbzA-nLdTRgYEnmsQ1Kzyn40SRYha5dHNZdXQu3e2lWnYFQbQDxpNEqlPFgXi2XL6YCGNFvyan7SfU7HyFXR1juIiLmMVzGJsbTJS_ymkRZcDBjw=="
+    },
+    {
+     "name": "Google 官方博客（科研 AI 报告）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETT4kU0MitKG5Lc6KNkbuofAClAJ9pyDHLYCDfmtJ1FkRIN0lbbxA864BwHYnPMEDCEnP5YwFctzVwytDPAvwBqI39tUWgkzV4mCopDdQVWAH1rxA2wF2npR7ribx8ESeRvyoUpbbYIsPDufj6ySfSx52fOKoDMUm3ZiwBf_LJc1erO68h3VIxyqS2jA=="
+    },
+    {
+     "name": "Google 官方博客（ATLAS 2.0）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCwtLQW61FajSUalkwKiKjLGKoV2gfcQhJGVbPKqBc1metJTajmpAYCDIgozJrrL37kImoz1xUYXAzqPNE955KCx9TAcMfxE7Zi-HTwHYwAsRW4PMN542NT0iNlawr2YeX0CtLVw-oLuQmBesUWJiimKURxJ1c7g_4MECiePyfexioDVYKzmMUaQ=="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "甲骨文AI云营收暴增146%，称至2030年资金已备齐",
+   "body": "甲骨文（Oracle）于美东 12 月 14 日盘后公布 2027 财年第二季度财报，季度营收同比大增 38% 至 220.9 亿美元并超市场预期，其中云基础设施（OCI）营收同比暴涨 146% 至 100.4 亿美元，GPU 集群利用率高达 98%，单季新签云合同 420 亿美元，未履约订单（RPO）维持在 6380 亿美元高位。公司同时宣布提前建成得州阿比林吉瓦级 AI 数据中心园区，并披露已与谷歌达成 GPU 集群租赁合作。为回应市场对资本开支的担忧，甲骨文称完成 200 亿美元股债融资后，2027 至 2030 财年投资周期资金已全部落实（不含存量债再融资），但本财年资本支出仍高达 900 亿至 950 亿美元，下半财年自由现金流预计约为负 50 亿美元。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Oracle 官方财报新闻稿",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_uYL_psQ8c8apB8DeeWbF11sdZ9Q26jTSw7uisIl-r799FL9yXWGrvRNBjc5WYu1EXy32T4BL61GeC3crqrEe79gzuXXjyogkQ5fMkyaT3P1sxC39KA2OUDTC9HcafG2_F3OmIc_OUhjMv0DhmJjIL_yCWix2V9nmS3umxS9Fj5dO"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTMqCNWOdrservrbZ-N6E-WKxR5YvOE2Ipk3mxRSrv8D07-PXIvLjwhABi-rxL5pznSgxX__8lyJPrdqD7xP6sZFHt2qcKRqWbV-GtwkF1cWPryCJgTWVUdumjWwU-m6P80-a76JCsn9QYMUc1Knw524ZeOEBF0s_2UgYbAfSy2MPzjQ1AuXh2ESZ_JqtgLUhQfSTqbYiTxX1zJ_adRi-iY0cjyxwA5hSYkn5YQegatsbj"
+    },
+    {
+     "name": "The Motley Fool（财报电话会实录）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1TJMp07A4tPg96cWYPNqlSevMDcax0LEZNw-gAs9vXJO0j8maZrh5F5a8DFSCvSfL2bcUw_53LCgNLey_gwlkK18jL2l6TaZEcukBIvn8LBZchVioKlIdi3PqOofGwtp4Ru_R3hV-rF_ieyogv6LfH29JpYykKFb2Hah80HHdNxhhvO6m4GBwQTr4bnyDLz2xQi8MvZBK74-O9wow"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "G20迈阿密峰会激辩AI安全，英推2027全球协议",
+   "body": "在美东 12 月 14 日开幕的迈阿密 G20 领导人峰会上，多国首脑围绕前沿 AI 风险集中呼吁加强国际监管，与东道主特朗普力主放松管制、倚重企业自律的立场形成鲜明反差。即将接任 2027 年 G20 主席国的英国首相 Andy Burnham 表示，英国计划于明年初力推涵盖中美等主要大国的 AI 安全框架，争取在明年 11 月曼彻斯特峰会上正式达成国际协议。芬兰总统斯图布更在首日会场警告称，失控智能体或网络攻击恐在六个月内引发某种 AI 灾难；法国总统马克龙与巴西总统卢拉强调缺失监管将损害信任，中国国家主席习近平则呼吁在以科技创新促增长的同时防范化解新兴技术风险。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "联合早报（引述 Reuters/AFP）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnzcqtmOooyvyqjWF7SrTRU2OEqBYfCyvkUIvvcmfe4THDQqS9YcWPMvPG55rsUrfhOUBdxZeuQSSKGI78Q31iKkEO3CpPyDA4bVTZG3v2iVIpLzXk1ZyjWQmO-widWXsrm88XZoR6Fk388hHnVfaIhRafAuhCreoCMpPIEgvJjis_UNVXIrb-oBaokRd1S3jqJzKTK7XDd1-PQATJQCCSpm_jeuE13w=="
+    },
+    {
+     "name": "CBS News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfrmg0hmeLfhChat7RVrrYaEzGPQP5Hx9OxEkjVhc5GuD50kJ8hNKXT_ZoRCw4EGRMtVuNtOi0vS9o3VMmrn1U-pfgPrJdijWRSnvFxHuxvAtvoziD7IjT-7ZIY4yTMC7WCQaLJ9yHicQx8NH7XLOoq5xFKDZopCMvdVjyLDptEzrS0SsrnHVSCjZKrQwYbOw9aPbkR6rhQA=="
+    },
+    {
+     "name": "Mint",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1C6cg5tddgY9sIkSFnBqE9JEyXBlrHTe7WkmhZb3n_kBQdLDOsZSy6B4m7PT9bRWJjEYOczykOibkruAc7HGIgMVKTlPvLV1NA0LYezJOUzbTNnJN7AT1JqFIaI7gOggJn_7RYWxOS1Gvp0_8eRhhk7I3hc92zJ8gwdaLEuB7Wrkb1x_YtNU15nxN4zTdbibuQTRqTzRMqyiW2oB4RcBQGzXbifUvRacK1mmZKMY7r27mEdw5sjIXbWpxuHdSaHryRd4t"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "佛州总检察长传唤Meta，追查Muse智能体越权读私信",
+   "body": "据路透社报道并经 TNW 与 MLQ.ai 转述，佛罗里达州总检察长 James Uthmeier 于美东 12 月 14 日宣布向 Meta 发出传票，就其个人 AI 智能体 Muse 涉嫌未经明确授权读取用户私人短信及泄露个人信息展开调查。此前路透社于上月联合 Signal 等机构实测发现，Muse 在 Android 端可经推送通知抓取私信内容、在 macOS 端则借辅助功能与截屏权限获取信息，蒙大拿州已牵头多州启动联合调查，核查其是否采集未注册联系人资料及年龄验证漏洞。Meta 回应称已通过红队测试与漏洞赏金计划强化安全，并将向佛州检方提供更多信息。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "TNW（引述 Reuters）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYBru_7MFfvtnVfqPiVikjcAfiBz8qy86muzq8NHoAD4wb7ymhuSalWOeiq_-2-I2d5TN1Hr7vIKM1xhMDrZ1fla3Qy_u1bkCXVJoWMYL7TTQFlwwb1DwVBc3pEDPgByo4gLBUL3-pUpX4I67xiSSrU7T1"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF623uDnoLpaQdfJCF2bjlYkXKI-Nl3LxehGsgDXpXtlOsc-EyrlxL11oCGj9PL5qleOGEUM8Usbnkte8IbEIfZpJykZYfhkTCkccdMA8wv22WG9IAwYYHB9Bogu_LwmVCd6ZiFARGfyrbG3_aOJXqRCNzOYK-6uhaWmBG4r0PFPaO3Lh_ec_Vn-gUkCj2QRu0-qjtKhg=="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "英被曝暗改学签标准拒签飙升，美印籍研究生大降34%",
+   "body": "国际教育媒体 The PIE News 于 12 月 14 日引述《金融时报》信息公开调查报道称，英国内政部早在 2025 年下半年便向签证官下发了新版学生签证审理指引，随后英国学签拒签率暴增 66%、撤回率飙升近 370%，但内政部以防“钻空子”为由拒绝向高校公开标准。由于英国同时将高校保牌拒签红线从 10% 收紧至 5%（白金汉郡新大学本月初刚遭吊销担保资质），多所高校被迫提前撤回录取通知。另据 The PIE News 12 月 15 日对美国 Open Doors 数据的分析，2025/26 学年美国国际研究生减少逾 6.5 万人，其中印度籍锐减 34.4%（占净降幅近 94%），主要受签证面签暂停、社媒审查加码及留美工签前景不明拖累。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "The PIE News（引述 Financial Times）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpCcQuYp11xoRi7tGUTUiiGwJNuth9KF82dQPlt7Cz6Iw0jvSM88h99nLghbUfmX38iMeg0eIdw49o17wL1nc24cQqiBQdfss28RWDmbgcZi6n2XzNg0Vk1Gz0jIDEu8hHTl6gMUFBik2_dOEeGilsW38SyEe4UMg2pC1gMaBnOBdMKRpBVaubEi_L3AK__9WSJj3f99xyqNR6To29dX8nROXTaA=="
+    },
+    {
+     "name": "The PIE News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOmTA98IsvlAX-DY9yVHa_a69ZDvhAW0mlWQo5gXzususZQXJxeuPkH-iLFfdM0j7ysNZpg-geTUpACnM1zF2ITXev8ghlNhm3o5KiMdB7yMz8v03zZ8ChvvqFUfwYEy3g0E1JaTMYWkzL7Y3yp8rvYgTH96DJg21VWwtg-h0hSoh4fIiv8B6NXZ4J"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "新进展：53家美教育组织施压谷歌，促保留纯搜索开关",
+   "body": "继美八大教育组织早前致信谷歌后，教育科技媒体 EdSurge 于美东 12 月 14 日报道，反对谷歌在 K-12 校园强制将搜索与 AI 摘要捆绑的联署阵营已扩大至 53 家教育机构，涵盖国际教育技术协会（ISTE）、美国教师联合会及多地学区联盟，共代表近 500 万名教育工作者与 220 万名家长。联名信致信谷歌 CEO 皮查伊等高管，要求其在未来两个月暂停向 Google Workspace for Education 推送新功能变动，与师生家长举行听证磋商，并允许学区在保留传统谷歌搜索的同时独立关闭 AI 搜索结果；与此同时，美国参议院亦有议员发声要求就此启动国会及联邦调查。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "EdSurge",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmlNhe7fdSHdm22ZFNO7VJDG1Wu2hu-d1RxubzSlVmnaxmyE5zTpdXzPTyTonHkb-PV2Lt8SPtUvGwyhoXL2FzIIfcigZxZc8jvghWd35C8zznqlzJasptQc6NkF5MqxLTIfytI8OA9vO0Y2da6U-6Ggmw8bs1CFkXI0eioInVf3GlWLj4yINKJrb8MFQwlnGFdYg2BGo=="
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "苹果休斯顿厂启动Mac mini总装，主打AI智能体",
+   "body": "苹果于美东 12 月 15 日宣布，已首次在其得州休斯顿工厂启动搭载 M6 与 M5 Pro 芯片的新款 Mac mini 最终组装并开始发运，首批产品将于下周送达美国客户。苹果在公告中将新款 Mac mini 定位为“面向常驻智能体计算的领先桌面电脑”，并称零部件仍源自全球，此次扩产使其休斯顿基地规模翻倍——该基地已于去年起生产数据中心 AI 服务器，并配套开放面向中小企业的先进制造培训中心。此举系苹果 6000 亿美元美国投资承诺的一部分，其计划 2025 至 2028 年间仅在得州就投入超 600 亿美元。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Apple Newsroom",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB-9IqU_CoxjxTViNObO08MOBUNBKkOupsWQzMv3LU7Nm41v9aM4G_Nv9MlenskJf8uPLd98zFRa-8hCAot8V4rGLj4U8bsRGdfhTtexVXpRdOKspP10NCoQKvQwWUsmCYHnPZvwKGtDQNonGaZ-i_Jf1-yetM8Fjsq_UI09jwFsG9ktOG0Js8ShFPpQ=="
+    },
+    {
+     "name": "Seeking Alpha",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDNnNOga8cL4yclmJq4WFhlWDG-PIxGm3gbsO7YTZvFJIO06MGlSUr3sPFlAl_jUEPVU9_T1dPDHmfuHKXps4a_m1rqhPmJUsXo7CCizhEGEGyQfsKnb_pnjeNkWm9wGRU7fx5KXyfV0pUrABPMG7ApS9CaUsWSYT6_lP_fFKSlTNIaBDiPlCA_CQ=="
+    }
+   ]
+  }
+ ],
+ "scan": {
+  "checked": [
+   "OpenAI 官网博客、OpenAI Help Center 与 ChatGPT Learn 更新日志",
+   "Anthropic 官网经济研究院（The Anthropic Institute）、Claude 帮助中心与 Claude 状态页",
+   "Claude Platform 发布说明与 Claude Code 官方更新日志",
+   "Google 官方博客、Google DeepMind 与 Google Research 搜索",
+   "Meta Newsroom 与 AI at Meta 搜索",
+   "英伟达新闻室与博客搜索",
+   "Apple Newsroom（全球与中国大陆）与 MacRumors / 9to5Mac",
+   "SpaceX 官网发射日程与 Spaceflight Now",
+   "xAI / Grok 新闻页、Mistral 状态页与 Hugging Face 博客",
+   "美国联邦公报（BIS 出口管制规则）与英国政府官网（GOV.UK）",
+   "中华人民共和国教育部官网与中国教育报",
+   "EdSurge / Inside Higher Ed / The PIE News / ChatGPT Edu / Claude for Education 搜索",
+   "X 官方账号搜索（site:x.com）",
+   "TechCrunch / The Decoder / CyberScoop / TNW / TechNode / MLQ.ai / 24/7 Wall St.",
+   "Oracle 官网财报新闻稿、CBS News / Seeking Alpha / The Motley Fool / 联合早报 / Mint / 36氪 / 财新网",
+   "国内 AI 动态（DeepSeek / Qwen / Kimi / GLM / 豆包 / MiniMax 搜索）",
+   "Techmeme / Hacker News",
+   "Artificial Analysis 排行榜与模型评测页"
+  ],
+  "candidates": 142
+ },
+ "watch": [
+  "美国众议院美东 12/15 就 FY2027 NDAA（含涉华 AI 芯片与设备严管条款）展开全院表决；迈阿密 G20 峰会 12/15 闭幕，特朗普与习近平将举行双边会晤",
+  "SpaceX 猎鹰 9 号 USSF-491 定于美西 12/16 发射，星舰第 16 次试飞最早 12/20 升空；Anthropic 将于 12/21 开盘前正式纳入纳斯达克 100 指数",
+  "独立版 Claude Science 桌面端 12/16 停服并入主站，Claude Duet 12/17 向 Team 版默认启用，Sonnet 4.6 同日退出个人版模型列表；DeepSeek-V4.1-Flash-1214 待 Artificial Analysis 出分"
+ ],
+ "updates": [
+  {
+   "product": "Claude Code",
+   "text": "v2.1.347公测/eval-builder命令，可用历史PR测试代码审查规则，并新增自动模式拦截放行提示。",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "name": "Claude Code 官方更新日志",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX3NT0JKsBIVJeQ94tgemNoEQ0RCdvSGC9d8ZdmK9bbaB2helxYa8H8q4zBGyRRDM1G3CDLwiegtshHoyGdJBfUjix1ogZFUjqhydk9IypeuKsH7-Ca3s2R-zymTW7"
+    }
+   ]
+  },
+  {
+   "product": "Claude",
+   "text": "Claude Docs开放免登录查看，美西12/14后新建的分享文档可直接打开（暂不显示评论与图表）。",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "name": "Claude 帮助中心",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSgdZFhuWLrkzsSB00G5ff9qTO7opMwVypdsVtzkmNUUvZut5R0BAXPQoUTagdhPv-H1PRjK5JpDB6OGgHxIF-Evatjjs490RZJ5S6AFQHwiaAUEhmR6YB7sIDC9vpKCezU75TW1-yCWOOvqY7XMNS5G7BawV8j7ugU-WXPT4qtXeR"
+    }
+   ]
+  },
+  {
+   "product": "Claude",
+   "text": "独立站claude.ai/design正式关闭并入主站，现有设计项目可在主站Artifacts页迁移或下载。",
+   "date": "2026-12-14",
+   "sources": [
+    {
+     "name": "Claude 帮助中心",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuomCqYvOXJsNyimCyBLp-TikrJl4QCL08y9p-HosiO5z1YUJ4U_T4wCbsGdI3H4TM0oO_7RSmvTI4UPgsSpbhpbRq9XU3eX_jrc4DFzgtOgD0f4Dh9ydibi5uz-29IUw54M0uyQK9PSE4QYFszMIVmIY8ZspcFEEqkok4XsNSNmL1ZxK5FHzvE4Tv2OGtvGH1ig=="
+    }
+   ]
+  }
+ ]
+}

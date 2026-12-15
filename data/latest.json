@@ -1,37 +1,37 @@
 {
- "date": "2026-12-15",
- "headline": "谷歌发个人智能体，苹果扩Siri AI",
- "updatedAt": "2026-12-15T02:58:43+08:00",
+ "date": "2026-12-16",
+ "headline": "OpenAI发Skydive，苹果AI入华",
+ "updatedAt": "2026-12-16T00:15:45+08:00",
  "count": 10,
  "lead": {
   "cat": "product",
-  "title": "谷歌推免费个人Gemini智能体，升级Live",
-  "summary": "谷歌推免费个人Gemini智能体并升级Live，支持挂断后后台执行任务。"
+  "title": "OpenAI发Skydive，语音实时控Mac提速逾十倍",
+  "summary": "OpenAI发布Skydive，借实时桌面视频流实现语音高速操控Mac。"
  },
  "items": [
   {
-   "cat": "product",
-   "title": "苹果推27.3更新扩Siri AI，手表录音延期",
-   "tier": "must"
-  },
-  {
    "cat": "china",
-   "title": "DeepSeek开源V4.1-Flash新版，增桌控",
+   "title": "Apple智能正式登陆中国大陆，集成阿里千问",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "英监管发临时令，禁Meta在WhatsApp封AI对手",
+   "title": "美生效量子与芯片全球管制，众院推进涉华芯片法案",
    "tier": "must"
   },
   {
-   "cat": "policy",
-   "title": "AI网攻工具Artex半日攻破81台美政府服务器",
-   "tier": "brief"
+   "cat": "research",
+   "title": "Anthropic与谷歌发报告：美CS招生降两成",
+   "tier": "must"
   },
   {
    "cat": "biz",
-   "title": "阿莫代伊登《60分钟》：否认有模型危险到不能发",
+   "title": "甲骨文AI云营收暴增146%，称至2030年资金已备齐",
+   "tier": "brief"
+  },
+  {
+   "cat": "policy",
+   "title": "G20迈阿密峰会激辩AI安全，英推2027全球协议",
    "tier": "brief"
   }
  ]
