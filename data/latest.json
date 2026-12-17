@@ -1,37 +1,37 @@
 {
- "date": "2026-12-16",
- "headline": "OpenAI发Skydive，苹果AI入华",
- "updatedAt": "2026-12-16T00:15:45+08:00",
+ "date": "2026-12-17",
+ "headline": "美四州起诉九大AI企，谷歌10亿和解",
+ "updatedAt": "2026-12-17T10:51:11+08:00",
  "count": 10,
  "lead": {
-  "cat": "product",
-  "title": "OpenAI发Skydive，语音实时控Mac提速逾十倍",
-  "summary": "OpenAI发布Skydive，借实时桌面视频流实现语音高速操控Mac。"
+  "cat": "policy",
+  "title": "美四州起诉九家中美AI巨头，要求叫停高风险模型",
+  "summary": "美四州起诉OpenAI等九家中美AI巨头，促在独立核验前叫停高风险模型。"
  },
  "items": [
   {
-   "cat": "china",
-   "title": "Apple智能正式登陆中国大陆，集成阿里千问",
+   "cat": "policy",
+   "title": "新进展：谷歌10亿美元与FTC和解，允校园关AI搜索",
+   "tier": "must"
+  },
+  {
+   "cat": "model",
+   "title": "谷歌发网安模型Titanium与全双工语音Duplex 1",
    "tier": "must"
   },
   {
    "cat": "policy",
-   "title": "美生效量子与芯片全球管制，众院推进涉华芯片法案",
+   "title": "新进展：美众院再否NDAA，英伟达停对华合规芯片",
    "tier": "must"
   },
   {
-   "cat": "research",
-   "title": "Anthropic与谷歌发报告：美CS招生降两成",
-   "tier": "must"
-  },
-  {
-   "cat": "biz",
-   "title": "甲骨文AI云营收暴增146%，称至2030年资金已备齐",
+   "cat": "product",
+   "title": "Meta推Muse视频图像2代，智能体登陆AI眼镜",
    "tier": "brief"
   },
   {
-   "cat": "policy",
-   "title": "G20迈阿密峰会激辩AI安全，英推2027全球协议",
+   "cat": "biz",
+   "title": "OpenAI据报拟最快2月公开IPO文件，扩信贷遇阻",
    "tier": "brief"
   }
  ]

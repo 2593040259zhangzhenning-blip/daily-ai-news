@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T16:19:19+00:00",
+ "generatedAt": "2026-12-17T02:55:49+00:00",
  "dates": [
   {
    "date": "2026-09-22",
@@ -559,6 +559,14 @@
    "date": "2026-12-16",
    "headline": "OpenAI发Skydive，苹果AI入华",
    "updatedAt": "2026-12-16T00:15:45+08:00",
+   "count": 10,
+   "specials": [],
+   "models": []
+  },
+  {
+   "date": "2026-12-17",
+   "headline": "美四州起诉九大AI企，谷歌10亿和解",
+   "updatedAt": "2026-12-17T10:51:11+08:00",
    "count": 10,
    "specials": [],
    "models": []

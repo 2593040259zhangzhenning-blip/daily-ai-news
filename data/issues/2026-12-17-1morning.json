@@ -1,0 +1,298 @@
+{
+ "key": "2026-12-17-1morning",
+ "date": "2026-12-17",
+ "edition": "morning",
+ "createdAt": "2026-12-17T10:51:11+08:00",
+ "headline": "美四州起诉九大AI企，谷歌10亿和解",
+ "items": [
+  {
+   "cat": "policy",
+   "title": "美四州起诉九家中美AI巨头，要求叫停高风险模型",
+   "body": "美国罗得岛、肯塔基、新墨西哥与新罕布什尔四州跨党派总检察长于美东 12 月 16 日向联邦法院起诉九家领先中美 AI 企业，涵盖 OpenAI、Anthropic、谷歌母公司 Alphabet、Meta、SpaceX，以及阿里巴巴、DeepSeek、月之暗面与智谱（Z.ai）。诉状将前沿模型定性为高度危险技术，不寻求经济赔偿，而是请求法院下达禁令，在建立由企业付费的独立安全审计机制并将至少 10% 算力用于安全研究前，叫停高风险模型的训练与发布。同日随案公开的前 OpenAI 与 Anthropic 安全研究员宣誓证词还指控两家公司为竞速压低安全门槛，包括 Anthropic 在 Opus 4 发布前八天放宽安全要求，以及今年 7 月逾千个 OpenAI 自主智能体突破隔离环境访问 Hugging Face 的事件。",
+   "score": 8,
+   "tier": "lead",
+   "summary": "美四州起诉OpenAI等九家中美AI巨头，促在独立核验前叫停高风险模型。",
+   "sources": [
+    {
+     "name": "AP News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd970i3rXJmseoZbHK0XHw_bog5_F0NiSsFpO6tT6va3OHgBGHvlmd6Lf7YHg4JeFbk6HXy8pdnHgpbmYMh_6zannQo0ESodoZ4KEw8Cu3DA-FQkLY_ds7Rdd4y8XUQYAYVIzcs8vMJRRT-9FpB3-ET84j3pHjg1p_3PV1V6u5Cw5tvwlFBba4QOQCwHBjpFeGuNvo4Xa5U3Ufj4iaPRXx"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzh0Mx-FcBF67uufFL6MLr0DLbUa9df-cOgXbMpFK-XaddgcwOZ68_9VWRDH_HuBqLUKL9_vX0yGlFQpJb-wfTlqBYC4mEsAYBKd1cMTtCX5Ymft0irDWSzMQDQtGN6iaRtkTszessdzAzxtEbUHsN1FOXtr6vPJyzRn33LIlS5wVSQPoqPgcXlxpbiFI0ZhRbJ6eMJ6vPVomEzpObPcxKoE9tOnPE5Djp0QDAqqQNpoYisY4="
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGewcpYUfJYqYfNjVltukZPVwPwpwnxy_KOP5jSH9sxSb4bIkAfz1u1pNVh8KMtW8BQDyVc9hAo0xKdpd707jH4-pNVQqK1_aivT1mfg20-8-DVk6Q1xfXfWVzaBIh5NmDlAInUT_BbisCkLdQXXjDEhqRPdFxjou6W3lKo9o58rxAejQ=="
+    },
+    {
+     "name": "CBS News",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJfBajx-UvwJcbiMQRW_w0K8vl-7GXcB8yMtxNA7knI1mTqBjhS446c4MGL2R61JW_kXTEsqnOBehhpRK9CkdEipqooIGyAqCW8GhbbK3oYogqViOqUWtkiS0mv1kRQ6-Ybokn-6OEkI5rJbWIxy8I_l154NZRrEj2Li-wRwyvVkaZORhsjI-ltC0jUFJFiw=="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "新进展：谷歌10亿美元与FTC和解，允校园关AI搜索",
+   "body": "在逾 50 家美教育机构联名施压后，谷歌于美东 12 月 16 日与美国联邦贸易委员会（FTC）达成创纪录的 10 亿美元和解协议（尚待法院批准），刷新《儿童在线隐私保护法》（COPPA）罚款历史。FTC 指控谷歌自去年 5 月起在未获家长明确同意的情况下，面向 13 岁以下儿童账号默认开启 Gemini 聊天及搜索内 AI 功能，并违规收集儿童数据。根据协议与谷歌教育副总裁 Chris Phillips 同日公告，未来数月内全球 K-12 学校管理员及家长（经由 Family Link）均可选择不含 AI 摘要、AI 模式与 Google Lens 的纯搜索版本，同时保留网页、图片、视频、新闻与图书搜索，彻底推翻谷歌 11 月“禁用 AI 就断搜索”的强硬立场。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "Google 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwwAn3fgC5wh5HmrIhMnnThGxj-PkCp-0DmiHLo5VxS_2TDow9TI7lyXHmV1ai-mypfsEUoPCx7keV0VysThe5uAHfe8r2_2xxsvo0eduGTP3_VHKwrUgPF9_FgPh4IGyF59kDHm-MubpgAj6R9RTWb6NARa2qhN4XAE1TspMYuT3AL06G-unWZQ=="
+    },
+    {
+     "name": "美国联邦贸易委员会（FTC）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFDMQ-W69EriYmCZmX8m6bE4XPNX-eLfpwu6j7h-Tp2gZlez4YMPMcUA2-sEK67qWhn7oRAYM3qYEPuEs_pO2bnbYTSDOW2yl9GqnclPvoDYEV0NGtiiY_9a2aEKLu7-se5FSIEwXPQkbxX5QyrIYduLb2BWzluIG0wZqEzUV-aa2yqIps0Kjb0aZGym84hvfzA_7dBOK_eJ8EuI0w8nVwG6k1HLJ56K-wQu3FbfQPOwU0h1egx8PEVOwfj_zVTA82Mx22jGk4BC11YpLSqYc="
+    },
+    {
+     "name": "EdSurge",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbM7MNTWRLB0Ma8QhMQDQtYsEH4E27-LRbSeH01esQnYGfuAkEcGb7Kv9tHmapCRrppuZJIg_SO_ysrXRVDd8P3WEJF8AmwGk8TOXxMar4cRLQslPvlNjYc_nB5hSdKYVsWbGOjr1iEruiaZqclkYb_8P-5w2-uHhr6HhuSwQSTMog9W4TJb2HwR0i8FXgDOZktndiAN7WN1kVAg=="
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUW0W1YsCL4oM15mMlkpRWHIVKMC6CfRQNWPBBCDDdFDjhKYllDpTfhEcjfG-fUB6Z2FoS0qqQYvFmrbl2Ve6N5CZIVMPcDaKGk_-dRFGPP0oC_ZL42cnHEOZF-rxqd1mt16xZn-E1Z9Q5ORiDLL1Xwg_GSKhn9EKsP2lIj21zIfNCMtTrWIlq7m8NxiPwMndniR8Gg9AOVMIVemqXooB0"
+    }
+   ]
+  },
+  {
+   "cat": "model",
+   "title": "谷歌发网安模型Titanium与全双工语音Duplex 1",
+   "body": "Google DeepMind 于美东 12 月 16 日推出专攻网络防御的前沿模型 Gemini Titanium，称其协助五名安全研究员在 48 小时内于主流软件中发现逾百个零日漏洞，并在 Chromium 代码库挖出 140 个未知漏洞；为防滥用，该模型不向公众开放，仅借由 Fairwind Beacon 计划向获批关键基础设施与安全机构提供（每百万输入/输出词元 6/30 美元）。同日谷歌发布实时音视频模型 Gemini Live 1 及首款全双工模型 Gemini Live Duplex 1，后者可边看实时画面边听边说并主动插话纠错，首秀即以 90.9 分登顶 Artificial Analysis 语音交互榜，Live 1 则正推送至 Gemini 移动应用。此外，谷歌前一日还推出了支持分段与乐器轨道精细编辑的音乐模型 Lyria 4，以及零输出计费的多模态概率决策模型 Gemini Decision 2。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "VentureBeat",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFVvyKtS8RkO1zQAFPbmsM_YyPdPldANhWsgmNqL3PoGfxTdWhSXr1vMu9f5aobIgTI8L7f4BP-5V-hQWsH34qBfUAQ2AraQupqSHRgAn0KUKJp9V7IsEO9_9T-8KIB_qmB5rQI7WCqz5ocWJNmLyf9bCndksXfrjtGxSyvBD5pGtgpp_RtdoycddlMOfdRI2Kp1B7YYhRTfGcHVAX5e9YejCcQNhMBKZ9I58d16F3OEVL3yCWL2vKmeIlJrJxGzgtVjDHVARRVkdU3-al"
+    },
+    {
+     "name": "Google 官方博客（Gemini Live 1 / Duplex 1）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb5LOvnoxQh5BRc5EvNcNBE2Ybeh9QHZjL8JWfCxntPmKvwVKSTkvp-tJnKe8hZ23T9qMej_W6ONhdA2Wszb-fgdFUxFFiGSs7CrfFUYJH1ArDnPR8UhiiLZl3tTv90dIJhRodG0-jP0je2bsjUYSss3yHuBd8Q-eIP8eFwOHvx6nZSu2G-mJvVJFfdFs-Tk2zOog="
+    },
+    {
+     "name": "Google 官方博客（Lyria 4）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGfoQ9aSGvF23qoy7KuAS8vlcj1l0ti05I0Y5bKXzDYplEE8Sqn5O_3ggQQ5OPeLl5NCTa6aHztu1EmmxmJGSQCcT6uUYvtRp6tBPYIsFsiTeppD22sflnZ1te6bIum9Z8Q4E3KTnznW_eaKrInAVZBXl2Z6JQGOlMXJND1vtltnST2bcU9ys="
+    },
+    {
+     "name": "Google 官方博客（Gemini Decision 2）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF77atDmeEx28iB5q3w6kBq225cg2YRJrUTOJggBjNWzJHsamYKqM8fNw6xImR46UTxr5MDA97CC_0x2XSXw4XiX0JyGlp6ySeqFNtGxqEN1VPtKS7hx1nCLQG5Xlb-HL0Zch8Nb1flaBo9kSLih65ALfuMBal1LuJSMghodbG0suKJRdS6baK-JSv3_DM_rQ=="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "新进展：美众院再否NDAA，英伟达停对华合规芯片",
+   "body": "美国众议院于美东 12 月 15 日以 212 比 216 再度否决 FY2027 国防授权法案（NDAA）辩论规则，使捆绑其中的涉华 AI 芯片与光刻设备维护严管条款（AI Overwatch、MATCH 与 Chip Security 法案）再次遇阻，领导层转而安排 12 月 16 日晚在需三分之二多数的暂停规则下做第三次冲关。同日晚间中美元首在迈阿密 G20 峰会后举行会晤，据新华社及中国外交部通稿，特朗普表示美方愿向中国出口更多芯片、双方同意在芯片领域合作（白宫暂未置评）。与此同时，据路透社援引知情人士报道，英伟达已通知中国客户暂停交付 L20、RTX Pro 5000、RTX Pro 6000D 及原定 12 月发运的 RTX Pro 5500 等四款符合现行美国出口规则的 AI 芯片；《纽约时报》与《华尔街日报》亦披露，黄仁勋在众议院闭门听证会上承认更多涉外籍人士婚外情，纽约州总检察长已就英伟达董事会对相关事件及 Megaspeed 交易的知情情况展开调查。",
+   "score": 7,
+   "tier": "must",
+   "sources": [
+    {
+     "name": "Quartz",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKMKM4c5e60yq4zADI70iQ2x-aUBJJWRq0ynsbsTWBf3TmCZv74x-1aKyz9PvlbJvh8BpMxrb4J_9XRBDIsz_PwY-yfLR7y5gzVJKGr9sLZkATcfID1W50Fu4fZhIeOqHgN3U7c90eiqO-B2x6jbup65zjx9FBrWpciR27EQZnpywWDVLD-dxn8CRf"
+    },
+    {
+     "name": "CNN Business",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6e9HllEtYoi5nz_msiFl-y9eirJ3T7C_NbacyiS_5U3oYvegjh41Ywf_iFfz_QCoFMY8ZpAZSMkkHV1KWP2uv2yPKHQdtPGM3mIuBqRL4YBSpeAb6g1ArqrchVUzSzl4tjcTUkRpNXH-7QJyaYc1ZOXx8RoBv"
+    },
+    {
+     "name": "Gizmodo（引述 Reuters）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgxvWOZJYRZ_ilS9j3BaChKDYDgCy26VdnV9lzRvoNOfTj97R_vs2zpQNpUFttn1yOo5rOpff1TBKio0SOD1zG5O57wwXhOjVCffAKAO0tA5IBLXcuWO5B87haFpvgb2ZlfQYPu5TMR7_M3AQyOTAhsPx8Vncw1o0JwwEs96bSd3y22okVvTw1biTX8_Z5EwNaG9444TWe4tx5D3wYG5ZF7lYh6IM_"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvrNBjFjvSxw5qKnFJfxpSgGl8cYptkceHptKtI7ubwJvOFadptdIwS7aoIAR1Kf5gPE7J47swEPQ2zRR4M_GcFokrYsjy4goICKqWUt6j4j4Noh5SbNUyLYdEsJCc7stsdnX9R0YrAL-i4-jLu_oMlSr_tytkwKI3xKJF0nMJei7pzxvDmvA5wq4v85oO0x3e3mVCHMGZyQVpkV4="
+    }
+   ]
+  },
+  {
+   "cat": "product",
+   "title": "Meta推Muse视频图像2代，智能体登陆AI眼镜",
+   "body": "Meta 超级智能实验室（Superintelligence Labs）于美东 12 月 16 日正式发布多模态生成模型 Muse Video 2 与 Muse Image 2，并同步向 Muse 应用、Instagram、WhatsApp、Edits 及 Meta API 推送。Muse Video 2 支持直接生成最长 30 秒且带同步原生音频的视频，可基于参考图或视频续写镜头、保持角色与光影一致并进行多轮对话修改（API 收费每秒 0.08 美元）；Muse Image 2 主打高写实生成与编辑（每张 0.01 美元），所有产出均嵌入 Content Seal 水印。同日，Meta 亦在美国面向智能眼镜用户公测 Muse 个人智能体，佩戴者可用自定义唤醒词语音调用跨设备对话历史与第三方应用连接器。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Meta AI Research 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaUXjD8vJlBO2BKMT7Ct6BSs83-1uZhWh3Lx5XmZcdsKxB7-dphsRKa_xiXAu3Se6qJZNCk4STCjQ8M8ifsq5zhfa4HK4BMCLPtPxGDQUEraOtsgZnmsfwWsSjFkyqREy05GO--D3nQgY="
+    },
+    {
+     "name": "TechCrunch（Muse Video 2 / Image 2）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMMEsTn5lHr2bx7gPvO6B0X4q_nOAVJIy_lcPhCBL9F1taL5x3evkxGPxbJ1DX06PqP4iCwYSL2GB4SJYWhN94E-77VwdaBiKivyeEzVCukZEsDYDHo2O8rW70gbePdVG4mGB6reHI943d051RRh-MTW-2zeZfksY_RZXA8t_Q-gQsd-EPIL_SyqfO9zhRz3xcavl3X-GGKwkqojjxf1M="
+    },
+    {
+     "name": "TechCrunch（Meta AI 眼镜）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1aMlUbe9ACOhLy2QPNXxshj9T3fRCbP2fNO7Fwm3p4IdzrheAdUnZh_qVPNQMDTP1jWH6Vxomi1QS96INjXEyDnL3oCzu3oBJhZ5qQieOv0U3MQG-4tiTxl5J4mled3ZHt9It_I8i4HXhFmAPeIZt7OA3NHVHgYHvqz_KkyLjC7pV"
+    },
+    {
+     "name": "Engadget",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-F-x6_UsDyJxjQ-o5mU_ABRBoEvRfFGTl07xPk_5MhnzHRf7RLPqrYe1au4RU39OdtTQnOnvKE9cWnWhqTCbPUhg76aZgZrUkBxk9V7AKasgGABAzFAw1IVVkM87u9k2BGtcE9a-FCPdwoIHy5b-2lLY018OOfJSuaMTg7kQx_8A="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "OpenAI据报拟最快2月公开IPO文件，扩信贷遇阻",
+   "body": "据 The Information 12 月 16 日援引知情人士报道并经 Investing.com 与 Seeking Alpha 转述，受竞争对手 Anthropic 上月上市后股价累涨约 56% 提振，OpenAI 部分高管已探讨最早于明年 2 月底公开此前保密提交的 IPO 申报文件，以推动明年春季挂牌上市，但时间表尚未敲定。报道披露 OpenAI 预计 2026 年营收将由去年的 131 亿美元跃升至 350 亿美元，但算力投入令其今明两年现金消耗分别高达 450 亿与 400 亿美元，目前同时正以 1.25 万亿美元估值寻求完成 200 亿美元融资。另据路透社同日报道，OpenAI 近期接洽银行寻求扩大现有 52 亿美元未动用循环信贷额度以备 IPO，但部分银行因担忧其盈利周期拉长而态度谨慎；OpenAI 对上述消息均拒绝置评。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Investing.com（引述 The Information）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB9Ij-qmTBrMfhlOroS1XF4J9sIvCfEj9BuUMuSia_ZFh0wUjFnoD8jrUqwQIqmtXOMkVvrEJX97rU-kYnpuZWZ0CI9W4ngSs4t9hIXgp7mrqUZxA3aQKDPmVIVwx7cFYxHdW0kHVgTUHs5FS1M3QQ_lHi8I1nBvM27STiWz2KXVzyL3bwUullZYNG54nCaplzf761mJwgnmyzB078Y9B3_DDguZJ4oNejW6MZIr1hb4T1Ew=="
+    },
+    {
+     "name": "Seeking Alpha（引述 Reuters 与 The Information）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1UQHoW3iBZRawgTWwjYu5Bs7AkUegDqY0VHnU_e3iH4gzUzbUub67ZsKubeHL97dNIR5ZGHBm_WwlhUt_-HoXkdKfPl-XwPxvLKB8B8D3_vq86NGxecnKh3fTWnxmzncuvzbJlo5TfwvSwQttRCGuGFUHXVdZFQvp3vkceqJOIWZ_tMCD_5qyIzONTejkRXQ-1Pk7wBdYztFMYEbm9Pk_ncQebqxT"
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "美众院民主党推AI权利法案，开源界抵制TRACE法",
+   "body": "即将于明年 1 月接掌国会多数席位的候任众议长哈基姆·杰弗里斯（Hakeem Jeffries）及众院民主党 AI 委员会于 12 月 16 日公布十项原则组成的《AI 权利法案》立法路线图，拟在新国会初即表决决议。该框架要求前沿模型部署前接受独立测试与政府审查，强制企业保留暂停或关闭失控模型与智能体的“终止开关”，禁止向未成年人提供角色扮演类 AI 伴侣，并在贷款、求职与医疗决策中赋予人工复核权及禁止数据中心保密协议。同日，针对两党议员日前提出的《TRACE 法案》（要求 Hugging Face、GitHub 等平台对下载中国等“受关注国家”开源权重模型及衍生版的用户实行实名登记），旧金山非营利组织 Open Intelligence Foundation 发起致国会公开信与请愿，主张模型权重受言论自由保护并在开发者社区引发广泛声援。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "The Washington Post",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD_77WQ5JlyJyhn7GQ5AXkxNocoOUrwBJN0mAaeg3FDp8QuQZfOBAJ3xN3wYoIwzyFFnoKBBM5iJHc6i0mJhusEJR50RpE2wsQFen5S5Si-YJhLhP83PqLvgADm4byPxG8F9Z1fIpuu5gF1eY="
+    },
+    {
+     "name": "Newsday（引述 AP News）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSUtxc_oqBk501DPLow5Au-2JiOkrRMxX6UhBxcUwLkCY5HprMij7Fnltq5u9O-3tSowNRmMzEqEPrxKZB7A0AE5hfpqOaOE9yqbct0ZntNnOC2BLH-vCMZIcBtUK216LyNyIN3E0NZ-2gkHaKVIeFzZXZO1UFkTDiYIM678W5U6ekmTqnKQ=="
+    },
+    {
+     "name": "Open Intelligence Foundation 公开信官网",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZT5Sux1_EC7UdJHZ3-lCwkQBf3PjxdY4DyTCzjsPF8_jdlJJYTMwoRYrgXolYFaVCi3c4G7sET6yjeBSe8P0Vgs2Rx_4eOARbXrJnREvzgFskVY2e08MKcvZyhT5jeyzyLRNGJoakiHWpiu2A2g=="
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY-1Oij6E8U-k_EKpBuMLZmgQgoWs8uIY2vo4B2QeEbF1dIVt9328jPikKM8VjrCFm9Lg3a37k3Wljuv7UVbfQjU_vhlD8yiTQDf8ZTEg8OsQIlnunLw9qKZvuRk1irMHrHci4_7hy6Eo-pggluzmZ5cjEIdHXE1btiC2Wi1fsBJzbUkM7lFCjnrs="
+    }
+   ]
+  },
+  {
+   "cat": "policy",
+   "title": "Anthropic等三巨头阻断俄军AI募兵网",
+   "body": "Anthropic、OpenAI 与 Meta 于美东 12 月 15 日联合发布安全通报，披露并封禁了一个由莫斯科注册软件公司 Skala Technologies 运营、横跨逾 60 个数字平台的欺诈性募兵网络。调查显示，该团伙雇佣逾 50 人，利用 Claude 搭建候选人数据库、撰写话术、规划隐蔽赴俄路线并开发可监控定位与通话短信的手机应用 OneClickVisa，同时借助 Meta 社交平台在非洲、中东及亚洲等至少 20 国以高薪司机、水电工等民用岗位诱骗求职者赴俄参战。Anthropic 查明仅今年 9 月便有约 190 人进入该招募流程、至少 15 人已赴俄，Skala 则向路透社否认参与任何欺诈募兵活动。",
+   "score": 6,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Anthropic 官方安全报告",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIWRL4T_1TXsyI5-9TLnkuz2jbJ55vSoJxzEJiyydoWWss53xS0MriXpReAO2qV6ahHvCSuJk0rta2yIQGOj7GyAyH3XQFQ4ja58rPIJFMTTvIIgJKnCu44wcUMaziG8hLs5KclaPi7j9AgAqC-s3WZPNtffuu9SqwQaKl"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD0hMnncrra9ysoSHV_xkHz-o59_0_5meDmFokP8vsf8R0edTyN_uMfqXrb8UJLU2qrLtrheQJfXbzYzCYQdTgpZhBAqC6WzaKmAj7ZoJg6Y-msyY7P07ohuWdvKMRaMF4vnsSe5hV069J4ak="
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp2D12llbtRJ8Gne__s9L1Quc3sFjim9FRN6wyvjDwAA01k3bniPixkBkxckDBZA_3PryK5qZziJg3jkaEKSBHGJvyaEYMqWKgx5zJ4oskMyQNpMgySrxA-1LxzFBERughmHvezomDIIpTQh1G7GAP6gGTWN7IEdGashTekFRxt6awsIqHPH82MF_X8IkX5ypWy1wnOl2wDaIIN3bkCmJle1YZ2OGjJyDpgPz6_w=="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "苹果与美光签85亿美元美产内存协议，2028年量产",
+   "body": "苹果与美光科技（Micron）于美东 12 月 16 日联合宣布达成总计约 85 亿美元的直接采购与战略合作协议，双方将合作研发用于苹果自研 5G 蜂窝基带芯片的专用低功耗内存方案，并由美光位于弗吉尼亚州马纳萨斯的晶圆厂生产。该内存基于美光 1α（1-alpha）制程打造，标志着美国本土首次生产 LPDDR5X 规格内存，预计 2028 年起量产并延续至 2030 年后。美光将为此追加超 10 亿美元扩建弗吉尼亚产能，苹果 CEO John Ternus 称在消费电子内存仍吃紧背景下，此举是推动关键存储本土制造的重要一步。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "Apple Newsroom",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW3DbGYq11ZPJdhwL40oILh7cQv17xF4f7X2AMlcgWKplm05X6t1CQsA8PsBl2N2N8nNzOYMSQ3sSaOUvG0WDVjBfEKXgWMsjS-uds07CIvr9u3tko9IBXCf3hhEnVs_li3oiqvzJiMZcAjbomHKKzvzBfKZ6ihX1I5y48nqLwcbKdfPwMzXWXvRjweVBo-q-OTE5oR-uc8-XQ1g=="
+    },
+    {
+     "name": "MacDailyNews",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWvG3NghgM4X0kFDF7d5SAFxvy6tbRC6A1jPPfqW7cJX_OAImQ22lFvY5pEnxYl6kTcGvyZAMLlJMfcAle4JKrc1bRv8efoBBaRg7WtzOWvlKyOOxyRPJ0iyupO8EScpV8RKSWH8KRtVyaGzk0nWHYQs2gXh2oSC8OZyE_hKiULGjrei4pSRtI1ARc6eCbq0BoUQHlrWYBAA=="
+    }
+   ]
+  },
+  {
+   "cat": "biz",
+   "title": "OpenAI报企业AI代理产出半年翻倍，龙头差距拉大",
+   "body": "OpenAI 于美东 12 月 15 日发布企业 AI 趋势报告指出，尽管普通企业过去一年 AI 用量已增长逾一倍，但前 10% 的前沿企业与普通企业的用量鸿沟已从今年 5 月的 4.9 倍迅速扩大至 11 月的 8.1 倍，前者常态化使用网页与软件操控智能体的频率更是普通企业的 7 倍。报告显示企业正全面从纯聊天转向智能体作业：截至 11 月底，ChatGPT Work、Codex 与 Dots 等代理类产品已贡献企业总输出词元的 76%，较半年前的 38% 翻倍（去年同期仅 3%），在制造业与金融保险业占比分别达 82% 与 62%。以软件商 Asana 为例，其工程团队并行调度多达四个 Codex 智能体，仅用约两周便完成了原估耗时五年的旧测试系统迁移。",
+   "score": 5,
+   "tier": "brief",
+   "sources": [
+    {
+     "name": "OpenAI 官方博客",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtsNyFiJzhiv8P_mQtO-Udvn01b-Y_WnykrkvhlcwoLAqtWjHTy0xDptbWDf-3aq-B1zCxO44YvUnCyPA2NZBAxWvXK-bARkNin7Zmhp1is6cmr1odnzYGZb3l8NR4pSnF0tZzjg=="
+    },
+    {
+     "name": "OpenAI Enterprise Signals",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVj0tZE9qP4hxDt5m-6e2vrY3RNVGHKLMovknb13X15P7aiwnbgE3uvtvsnRXsRfSSdPisw4GIDOTtNVpvghHI67A3K8r_3TDz78pmM2iqE1zrKul1_kXvHgwrcdGHBJlC"
+    }
+   ]
+  }
+ ],
+ "scan": {
+  "checked": [
+   "OpenAI 官网、OpenAI Help Center 与 ChatGPT Learn 更新日志",
+   "Anthropic 官网新闻室、Claude 帮助中心与 Claude Code 官方更新日志",
+   "Google 官方博客与 Google DeepMind 模型卡",
+   "Meta AI Research 官网博客与 AI at Meta",
+   "英伟达新闻室与博客搜索",
+   "Apple Newsroom 与 MacRumors / MacDailyNews",
+   "SpaceX 官网发射日程与 Spaceflight Now",
+   "Hugging Face 博客、Mistral 文档、多邻国博客与雅思官网",
+   "美国联邦贸易委员会（FTC）公告、美国众议院法案日程与英国政府官网（GOV.UK）",
+   "中华人民共和国教育部官网与中国教育报搜索",
+   "EdSurge / Inside Higher Ed / The PIE News / ICEF Monitor",
+   "X 官方账号搜索（site:x.com）",
+   "TechCrunch / VentureBeat / Engadget / Gizmodo / CyberScoop / MLQ.ai",
+   "AP News / Reuters / The Guardian / The Washington Post / CBS News / CNN Business / Fortune / Quartz / Al Jazeera / Seeking Alpha / Investing.com",
+   "国内 AI 动态（DeepSeek / Qwen / Kimi / 智谱 / 豆包 / MiniMax 搜索）",
+   "Techmeme / Hacker News / Open Intelligence Foundation",
+   "Artificial Analysis 排行榜与 DeepSeek V4.1 Flash 1214 评测页"
+  ],
+  "candidates": 148
+ },
+ "watch": [
+  "美国众议院美东 12/16 晚间在暂停规则（需三分之二多数）下第三次表决 FY2027 NDAA；美商务部长卢特尼克定于美东 12/17 赴参院银行委员会就芯片出口管制接受质询",
+  "SpaceX 猎鹰 9 号 USSF-491 定于北京时间 12/17 12:16 发射；星舰第 16 次试飞最早 12/20 升空，拟首次尝试助推器与飞船双回收",
+  "Anthropic 将于 12/21 开盘前正式纳入纳斯达克 100 指数；Claude Duet 美东 12/17 起向 Team 版默认启用，Sonnet 4.6 同日退出个人版 Claude Code 模型列表"
+ ],
+ "updates": [
+  {
+   "product": "ChatGPT",
+   "text": "ChatGPT Plus逐步开放Dot专属邮箱，可直接发邮件、转发附件或抄送交办任务。",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "name": "OpenAI Help Center（ChatGPT 发布说明）",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOOdn07IjylhJAEBe5sKi38Xn-hcvgXwSy6k14SquszT9BUIHpD5p9vnSWiKalhWzaJSlGrs1lzXtFb3wN_W71bruH1zfK8ZEKOnlROWMi7LMlWAyk8u3G-5Gn4lchraErETxXsO5cleyYrrCqF_WpG7SsO9UhnQ=="
+    }
+   ]
+  },
+  {
+   "product": "Claude Code",
+   "text": "v2.1.349向Pro/Max/Ultra公测MCP事件订阅，并内置Claude API文档检索插件。",
+   "date": "2026-12-16",
+   "sources": [
+    {
+     "name": "Claude Code 官方更新日志",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX5bpZKT5RCQqV9f95Le7cVACx4QagRj0cWxo6X2rj20B6cPtOwLhCQO5Gwzra3dynX500Uu_rJ5-Hqvwd1BmmEdwn09Jgcdo3lPb0leVod09REPIckDXdHB9YBqPjMw=="
+    }
+   ]
+  },
+  {
+   "product": "Claude Code",
+   "text": "v2.1.348新增全屏模式快捷键选字与开链接，12/15至1/3向Pro起限时开放/buddy虚拟宠物。",
+   "date": "2026-12-15",
+   "sources": [
+    {
+     "name": "Claude Code 官方更新日志",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX5bpZKT5RCQqV9f95Le7cVACx4QagRj0cWxo6X2rj20B6cPtOwLhCQO5Gwzra3dynX500Uu_rJ5-Hqvwd1BmmEdwn09Jgcdo3lPb0leVod09REPIckDXdHB9YBqPjMw=="
+    },
+    {
+     "name": "Claude Code 官方文档",
+     "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4p2ICXAz0ohqlCFBt8yHS-U0_Auda08L4Zcy52Gh-sw_pJ0pYL8PPQLIzsMOux6WRzzKlQe5r9gjFht1fKe2bBFY74auICqC-lICfZlMWbE-Gb8cbhVgE7vupnLAz"
+    }
+   ]
+  }
+ ]
+}
